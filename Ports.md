@@ -26,7 +26,12 @@ https://apps.fedoraproject.org/packages/s/nuspell
 https://access.redhat.com/search/#/?q=nuspell
 
 
-### 1.5 Gentoo
+### 1.5 openSUSE
+
+https://software.opensuse.org/search?utf8=✓&q=nuspell
+
+
+### 1.6 Gentoo
 
 https://packages.gentoo.org/packages/search?q=nuspell
 
