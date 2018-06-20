@@ -15,6 +15,8 @@ https://packages.ubuntu.com/search?keywords=nuspell
 
 https://packages.debian.org/search?keywords=nuspell
 
+https://tracker.debian.org/pkg/hunspell
+
 
 ### 1.3 Fedora
 
