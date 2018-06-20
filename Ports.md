@@ -75,4 +75,4 @@ https://www.macports.org/ports.php?by=name&substr=nuspell
 
 ### 4.3 Fink
 
-pdb.finkproject.org/pdb/browse.php?summary=nuspell
+http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
