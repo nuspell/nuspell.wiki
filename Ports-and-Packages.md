@@ -1,4 +1,4 @@
-This page offers a way to quickly see which version of Nuspell is has been ported to operating systems.
+This page offers a way to quickly see which version of Nuspell is been ported to which operating systems and which version has been packaged.
 
 
 ## 1 Linux
