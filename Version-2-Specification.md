@@ -1,6 +1,6 @@
-That aim for Hunspell 2.0 is to recreate the most common functionality in Hunspell 1, and that is detection and correction of spelling errors.
+That aim for Nuspell (originally planned as Hunspell 2.0) is to recreate the most common functionality in Hunspell 1, and that is detection and correction of spelling errors.
 
-The second aim is to create code that is shorter, more readable, more maintainable, faster in execution and should fix some common pitfalls that arose using Hunspell 1. Version 2.0 should not add major new functionality, instead it should be a good base for new functionality in future versions. Version 1.x got to a point where it is very hard to add new functionalities.
+The second aim is to create code that is shorter, more readable, more maintainable, faster in execution and should fix some common pitfalls that arose using Hunspell 1. Nuspell should not add major new functionality, instead it should be a good base for new functionality in future versions. Version 1.x got to a point where it is very hard to add new functionalities.
 
 More rarely used features in v1 like stemming and morphological analysis will be left out of this project.
 
@@ -64,7 +64,7 @@ The issues that reflect these goals are tagged with the [milestone v2.0](../../m
 
 * Provide official language bindings for popular programming languages like Java, PHP, Python and C#.
     * This should ease the creation of web services.
-    * Attempt to move all languages bindings to the hunspell organisation in GitHub to improve maintenance and timing of releases
+    * Attempt to move all languages bindings to the nuspell organisation in GitHub to improve maintenance and timing of releases
 * Investigate reporting more than only correct/incorrect. Some words are correct but often an error and should trigger a warning.
 * Investigate optional additional information on errors and corrections such as url to official spelling rules
 * Investigate optimization by means of n-grams for correction and suggestion ordering

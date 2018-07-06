@@ -1,6 +1,6 @@
 # Introduction
 
-The static and shared library and the applications can be build using [autotools](https://www.gnu.org/software/automake/#documentation). Debugging can be done with [gdb](https://www.gnu.org/software/gdb/documentation/). However, some developers would like to work with an IDE. For Hunspell currently only the use of [Qt Creator](https://en.wikipedia.org/wiki/Qt_Creator) is supported/endorsed. This document describes how to install and configure this IDE to develop for Hunspell.
+The static and shared library and the applications can be build using [autotools](https://www.gnu.org/software/automake/#documentation). Debugging can be done with [gdb](https://www.gnu.org/software/gdb/documentation/). However, some developers would like to work with an IDE. For Nuspell currently only the use of [Qt Creator](https://en.wikipedia.org/wiki/Qt_Creator) is supported/endorsed. This document describes how to install and configure this IDE to develop for Nuspell.
 
 # Install and configure
 
@@ -61,110 +61,13 @@ Before committing, make sure you run `./clang-format.sh` in `src/nuspell` and/or
             CXXFLAGS='-g -O0 -Wall -Wextra'
     4. To get faster builds, In the **Make** build step under **Details**, add `-j` to the field **Arguments**.
 2. Click **Run** on the left,
-    1. Under **Run configuration:** enter for **Executable:** the value `src/tools/.libs/hunspell` or `src/nuspell/nuspell`. (Notice the .libs in the first)
+    1. Under **Run configuration:** enter for **Executable:** the value `src/nuspell/nuspell` or `src/tools/hunspell`.
     4. Tick **Run in terminal** (ABSOLUTELY NECESSARY)
-3. Below in the **Run environment** section, expand **Details**
+3. Optionally, only if you bild as shared library (currently disabled) below in the **Run environment** section, expand **Details**
     1. Click **Add**
     2. Set Variable to `LD_LIBRARY_PATH`
-    3. Set Value to `<full path to project>/src/hunspell/.libs`. Eg. `/home/user/workspace/hunspell/src/hunspell/.libs`
+    3. Set Value to `<full path to project>/src/nuspell/.libs`. Eg. `/home/user/workspace/hunspell/src/nuspell/.libs`
 4. Keep the new settings because during development you need debug builds very often. A practical addition is to set **Restore last session on startup** in the **Session Manager**. This will remember, amongst other this, the break points that have been set. Another pointer is to select **Always save files before build** in the **Save changes** dialog which appear when building.
-
-# Visual Studio Code
-
-Alternatively to QtCreator, you may use [Visual Studio Code](https://code.visualstudio.com/)
-
-1. Install it
-2. Open it and in it install the official C++ extension
-3. Add the following configuration. In the root create folder `.vscode` with 3 files.
-
-## .vscode/launch.json
-
-```
-{
-	// Use IntelliSense to learn about possible attributes.
-	// Hover to view descriptions of existing attributes.
-	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-	"version": "0.2.0",
-	"configurations": [
-		{
-			"name": "(gdb) Launch",
-			"type": "cppdbg",
-			"request": "launch",
-			"program": "${workspaceFolder}/src/tools/.libs/hunspell",
-			"args": [],
-			"stopAtEntry": true,
-			"cwd": "${workspaceFolder}",
-			"environment": [
-				{
-					"name": "LD_LIBRARY_PATH",
-					"value": "${workspaceFolder}/src/hunspell/.libs"
-				}
-			],
-			"externalConsole": true,
-			"MIMode": "gdb",
-			"setupCommands": [
-				{
-					"description": "Enable pretty-printing for gdb",
-					"text": "-enable-pretty-printing",
-					"ignoreFailures": true
-				}
-			]
-		}
-	]
-}
-```
-
-## .vscode/settings.json
-
-```
-{
-	"editor.tabSize": 8,
-	"editor.insertSpaces": false
-}
-```
-
-## .vscode/tasks.json
-
-```
-{
-	// See https://go.microsoft.com/fwlink/?LinkId=733558
-	// for the documentation about the tasks.json format
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "configure",
-			"type": "shell",
-			"command": "autoreconf -i && ./configure CXXFLAGS='-g -O0 -Wall -Wextra'",
-			"group": "build",
-			"problemMatcher": []
-		},
-		{
-			"label": "make",
-			"type": "shell",
-			"command": "make -j",
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			},
-			"problemMatcher": "$gcc"
-		},
-		{
-			"label": "clean",
-			"type": "shell",
-			"command": "make -j clean",
-			"group": "build",
-			"problemMatcher": []
-		},
-		{
-			"label": "test",
-			"type": "shell",
-			"command": "make -j check",
-			"group": "test",
-			"problemMatcher": []
-		}
-	]
-}
-```
 
 # Resources
 
