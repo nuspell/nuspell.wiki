@@ -11,14 +11,15 @@ This is an overview of legacy Myspell packages
 | ✓ Aragonese |              | `hunspell-an` |
 | ✓ Arabic |              | `hunspell-ar` |
 | ✓ Belarusian |              | `hunspell-be` |
-| Bulgarian | `myspell-bg`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709) | `hunspell-bg` |
+| ✓ Bulgarian | `myspell-bg` dummy trans. ~~[898709](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ | `hunspell-bg` |
 | ✓ Bengali |              | `hunspell-bn` |
 | ✓ Classical Tibetan |              | `hunspell-bo` |
 | ✓ Breton |              | `hunspell-br` |
 | ✓ Bosnian |              | `hunspell-bs` |
 | ✓ Catalan | `myspell-ca` dummy trans. | `hunspell-ca` |
-| Czech | `myspell-cs`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) | `hunspell-cs` |
-| Danish | `myspell-da`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) | `hunspell-da` |
+| Czech | `myspell-cs` [898710](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) | `hunspell-cs` |
+| Danish (DSDO) | `myspell-da` [898711](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |  |
+| Danish (Stavekontrolden) |  | `hunspell-da` [898711](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |
 | Austrian (German) | `myspell-de-at`† | `hunspell-de-at` |
 | ✓ German (Austria) frami |               | `hunspell-de-at-frami` |
 | German (Switzerland) | `myspell-de-ch`† | `hunspell-de-ch` |
@@ -50,7 +51,7 @@ This is an overview of legacy Myspell packages
 | ✓ French (modern) |  | `hunspell-fr-modern` |
 | ✓ French (revised) |  | `hunspell-fr-revised` |
 | Irish (Gaeilge) | `myspell-ga` |  |
-| Scottish | `myspell-gd`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) | `hunspell-gd` |
+| Scottish | `myspell-gd` [898717](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) | `hunspell-gd` |
 | ✓ Galician |  | `hunspell-gl` |
 | ✓ Galician |  | `hunspell-gl-es` |
 | ✓ Gujarati |  | `hunspell-gu` |
@@ -58,7 +59,7 @@ This is an overview of legacy Myspell packages
 | Manx Gaelic | `myspell-gv` |  |
 | Hebrew | `myspell-he`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898729) | `hunspell-he` |
 | ✓ Hindi |  | `hunspell-hi` |
-| Croatian | `myspell-hr`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898728) | `hunspell-hr` |
+| Croatian | `myspell-hr` ~~[898728](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898728)~~ | `hunspell-hr` |
 | Hungarian | `myspell-hu`† | `hunspell-hu` |
 | Armenian | `myspell-hy`‡ |  |
 | ✓ Icelandic |  | `hunspell-is` |
@@ -69,7 +70,7 @@ This is an overview of legacy Myspell packages
 | Kurmanji | `myspell-ku` dummy trans. | ? |
 | ✓ Laotian |  | `hunspell-lo` |
 | ✓ Lithuanian | `myspell-lt` dummy trans. | `hunspell-lt` |
-| Latvian | `myspell-lv`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898731) |  |
+| Latvian | `myspell-lv` dummy trans. ~~[898731](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898731)~~ |  |
 | ✓ Malayalam |  | `hunspell-ml` |
 | Norwegian Bokmål | `myspell-nb`‡ |  |
 | ✓ Nepalese |  | `hunspell-ne`† |
@@ -79,7 +80,7 @@ This is an overview of legacy Myspell packages
 | Ndebele | `myspell-nr` |  |
 | Northern Sotho | `myspell-ns` |  |
 | Occitan |  | `hunspell-oc` |
-| Polish | `myspell-pl`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898749) | `hunspell-pl` |
+| Polish | `myspell-pl` dummy trans. ~~[898749](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898749)~~ | `hunspell-pl` |
 | Portuguese | `myspell-pt`[‡](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898756) |  |
 | Brazilian Portuguese | `myspell-pt-br`† | `hunspell-pt-br` |
 | Portuguese | `myspell-pt-pt`† | `hunspell-pt-pt` |
@@ -87,7 +88,7 @@ This is an overview of legacy Myspell packages
 | Russian | `myspell-ru`[†](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898748) | `hunspell-ru` |
 | ✓ North Sámi |  | `hunspell-se` |
 | ✓ Sinhala |  | `hunspell-si` |
-| Slovak | `myspell-sk`[†]() | `hunspell-sk` |
+| Slovak | `myspell-sk`† | `hunspell-sk` |
 | ✓ Slovene | `myspell-sl` dummy trans. | `hunspell-sl` |
 | Albanian | `myspell-sq` |  |
 | Serbian |  | `hunspell-sr` |

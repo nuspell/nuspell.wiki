@@ -69,6 +69,10 @@ Before committing, make sure you run `./clang-format.sh` in `src/nuspell` and/or
     3. Set Value to `<full path to project>/src/nuspell/.libs`. Eg. `/home/user/workspace/hunspell/src/nuspell/.libs`
 4. Keep the new settings because during development you need debug builds very often. A practical addition is to set **Restore last session on startup** in the **Session Manager**. This will remember, amongst other this, the break points that have been set. Another pointer is to select **Always save files before build** in the **Save changes** dialog which appear when building.
 
+# Migrating
+
+In QtCreater, one can make run definitions in order to test and debug software. Sometimes a developer might move to another machine or might throw away the development directory and create a new one with `git clone`. For both situations, not that any run definition created is stored in a file called `Makefile.am.user` in the top-level `nuspell` directory. Make sure to backup important data and QtCreater has been closed before overwriting this file.
+
 # Resources
 
 * Reference style
