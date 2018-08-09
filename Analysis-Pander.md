@@ -889,3 +889,5 @@ aff_data.cxx:		auto r = regex(R"(\((..)\)([?*]?))");
 aff_data.cxx:		auto r = regex(R"(\(([0-9]+)\)([?*]?))");
 
 Look at all closed Nuspell issues
+
+when zipping, remove whitespace and comments
