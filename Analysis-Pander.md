@@ -891,3 +891,20 @@ aff_data.cxx:		auto r = regex(R"(\(([0-9]+)\)([?*]?))");
 Look at all closed Nuspell issues
 
 when zipping, remove whitespace and comments
+
+remove boost chrono if not needed anymore
+
+translation of strings for logging via https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1gnu__gettext.html
+
+do we need to use https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1util.html#ad9737569d0e2d6b08885b01aba308365 in main or other places?
+
+for sorting words according to locale, use https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/collate_8cpp-example.html
+
+
+## Boost Locale and ICU for parsing
+
+To mimic https://uniseg-python.readthedocs.io/en/latest/index.html see also https://bitbucket.org/emptypage/uniseg-python/src/e4077d17d026/uniseg/?at=default use:
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1utf.html
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/boundary_8cpp-example.html
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1boundary.html
+* http://site.icu-project.org/
