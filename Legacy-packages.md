@@ -8,7 +8,7 @@ This is an overview of legacy Myspell packages
 | Language | Myspell package | Hunspell package |
 |----------|---------|----------|
 | ✓ Afrikaans | `myspell-af` dummy trans. | `hunspell-af` |
-| ✓ Aragonese |              | `hunspell-an` |
+| ✓ Aragonese |              | `hunspell-an` [907973](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=907973) |
 | ✓ Arabic |              | `hunspell-ar` |
 | ✓ Belarusian |              | `hunspell-be` |
 | ✓ Bulgarian | `myspell-bg` dummy trans. ~~[898709](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ | `hunspell-bg` |
@@ -75,7 +75,7 @@ This is an overview of legacy Myspell packages
 | Norwegian Bokmål | `myspell-nb`‡ |  |
 | ✓ Nepalese |  | `hunspell-ne`† |
 | Dutch | `myspell-nl`† | `hunspell-nl` |
-| ✓ Norwegian (Bokmål & Nynorsk) |  | `hunspell-no` |
+| ✓ Norwegian (Bokmål & Nynorsk) |  | `hunspell-no` [119696](https://bugs.documentfoundation.org/show_bug.cgi?id=119696) |
 | Norwegian Nynorsk | `myspell-nn`† |  |
 | Ndebele | `myspell-nr` |  |
 | Northern Sotho | `myspell-ns` |  |
