@@ -1,3 +1,19 @@
+# Description
+
+Nuspell(5)  Nuspell needs at least two files to do spell checking for a
+certain language.  One is a dictionary file containing words with optional
+flags.  The other is an affix file containing some general settings and
+definitions on how the flags affect the spell checking.  An optional file
+is the personal dictionary file.  These file formats are described below.
+
+# Personal dictionary file format
+
+# Dictionary file format
+
+Note: do not use a slash character `/` at the end of a word when that
+word does not have any flags. This interferes with the parsing of the flags
+and results in an error.
+
 # Affix file format
 
 Please see https://github.com/hunspell/hunspell/blob/master/docs/hunspell.5.md
@@ -125,7 +141,11 @@ Answer: no.
 
 ### CHECKSHARPS
 
+## MORPHOLOGICAL ANALYSIS
 
+Note: in the dictionary file, do not use a slash character `/` in the values
+of the morphological fields. This interferes with the parsing of the flags
+and results in error.
 
 
 
