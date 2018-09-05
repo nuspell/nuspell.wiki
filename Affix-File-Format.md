@@ -143,9 +143,11 @@ Answer: no.
 
 ## MORPHOLOGICAL ANALYSIS
 
-Note: in the dictionary file, do not use a slash character `/` in the values
-of the morphological fields. This interferes with the parsing of the flags
-and results in error.
+Morphological fields with the same key but different values can be added consecutively in the dictionary file:
+
+    walk po:noun po:verb
+
+Note: do not use a slash character `/` in these values as `po:noun / verb` will interfere with the parsing of the flags and result in an error. Also, do not combine in other ways such as `po:noun + verb`.
 
 
 
