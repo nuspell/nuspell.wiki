@@ -115,7 +115,7 @@ Adobe        | Photoshop, Illustrator, InDesign, FrameMaker, … | TODO    | TOD
 
 # 4 Word list contacts
 
-Word lists which are used for building dictionaries but also for performance and regression testing. The table below has been compiled from data found in Ubuntu packages. See also [[Word-List-Files]]
+Word lists which are used for building dictionaries but also for performance and regression testing. The table below has been compiled from data found in Ubuntu packages. See also [[Word-List-Files]].
 
 Debian | Upstream | Email | Issues | Ubuntu
 -------|----------|-------|--------|-------
