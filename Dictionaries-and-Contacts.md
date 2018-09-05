@@ -115,12 +115,12 @@ Adobe        | Photoshop, Illustrator, InDesign, FrameMaker, … | TODO    | TOD
 
 # 4 Word list contacts
 
-Word lists which are used for building dictionaries but also for performance and regression testing. The table below has been compiled from data found in Ubuntu packages.
+Word lists which are used for building dictionaries but also for performance and regression testing. The table below has been compiled from data found in Ubuntu packages. See also [[Word-List-Files]]
 
 Debian | Upstream | Email | Issues | Ubuntu
 -------|----------|-------|--------|-------
 [wamerican](https://packages.debian.org/stable/wamerican)                 | http://wordlist.aspell.net                          | kevina@gnu.org                    | OKAY | [scowl](https://launchpad.net/ubuntu/+source/scowl)
-[wbrazilian](https://packages.debian.org/stable/wbrazilian)               | http://www.ime.usp.br/~ueda/br.ispell               | ueda@ime.usp.br                   | [901232](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901232) | [br.ispell](https://launchpad.net/ubuntu/+source/br.ispell) 
+[wbrazilian](https://packages.debian.org/stable/wbrazilian)               | http://www.ime.usp.br/~ueda/br.ispell               | ueda@ime.usp.br                   | OKAY ~~[901232](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901232)~~ | [br.ispell](https://launchpad.net/ubuntu/+source/br.ispell) 
 [wbritish](https://packages.debian.org/stable/wbritish)                   | http://wordlist.aspell.net                          | kevina@gnu.org                    | OKAY | [scowl](https://launchpad.net/ubuntu/+source/scowl)
 [wbulgarian](https://packages.debian.org/stable/wbulgarian)               | http://bgoffice.sourceforge.net                     | radnev@yahoo.com                  | OKAY ~~[901233](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901233)~~ | [bgoffice](https://launchpad.net/ubuntu/+source/bgoffice)
 [wcanadian](https://packages.debian.org/stable/wcanadian)                 | http://wordlist.aspell.net                          | kevina@gnu.org                    | OKAY | [scowl](https://launchpad.net/ubuntu/+source/scowl)
@@ -128,7 +128,7 @@ Debian | Upstream | Email | Issues | Ubuntu
 [wdanish](https://packages.debian.org/stable/wdanish)                     | http://da.speling.org                               | sparre@speling.org                | ~~[901384](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901384)~~ | [dsdo](https://launchpad.net/ubuntu/+source/dsdo)
 [wdutch](https://packages.debian.org/stable/wdutch)                       | http://opentaal.org                                 | info@opentaal.org                 | TODO | [dutch](https://launchpad.net/ubuntu/+source/dutch)
 [wesperanto](https://packages.debian.org/testing/wesperanto)              |                                                     |                                   | OKAY ~~[901326](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901326)~~ | [eo-spell](https://launchpad.net/ubuntu/+source/eo-spell)
-[wfaroese](https://packages.debian.org/stable/wfaroese)                   |                                                     |                                   | [901234](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901234) | [ispell-fo](https://launchpad.net/ubuntu/+source/ispell-fo)
+[wfaroese](https://packages.debian.org/stable/wfaroese)                   |                                                     |                                   | OKAY ~~[901234](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901234)~~ | [ispell-fo](https://launchpad.net/ubuntu/+source/ispell-fo)
 [wfrench](https://packages.debian.org/stable/wfrench)                     |                                                     | pcl@ox.ac.uk                      | OKAY | [wfrench](https://launchpad.net/ubuntu/+source/wfrench)
 [wgaelic](https://packages.debian.org/stable/wgaelic)                     |                                                     | mckinstry@computer.org            | [901386](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901386) | [igaelic](https://launchpad.net/ubuntu/+source/igaelic)
 [wgalician-minimos](https://packages.debian.org/stable/wgalician-minimos) | http://ispell-gl.sourceforge.net                    | ramonflores@users.sourceforge.net | OKAY ~~[901400](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901400)~~ | [ispell-gl](https://launchpad.net/ubuntu/+source/ispell-gl)
