@@ -163,7 +163,7 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  | ~~[Liguistic: Hungarian dictionary contains invalid UTF-8 sequences](https://bugs.documentfoundation.org/show_bug.cgi?id=117324)~~ | [Hunspell: Hungarian dictionary contains invalid UTF-8 sequences](https://github.com/hunspell/hunspell/issues/559) |
 |  |  | [Linguistic: Remove unneed TRL and LTR marks in Arabic (ar) dictionary file and fix header and comments](https://bugs.documentfoundation.org/show_bug.cgi?id=117389) |  |
 |  |  | [Clean up dictionary file headers from licenses and whitespace](https://bugs.documentfoundation.org/show_bug.cgi?id=117408) |  |
-|  | [myspell-bg: Convert into dummy transitional package depending on hunspell-bg](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709) |  |  |
+|  | ~~[myspell-bg: Convert into dummy transitional package depending on hunspell-bg](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ |  |  |
 |  | [myspell-cs: Convert into dummy transitional package depending on hunspell-cs](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) |  |  |
 |  | [myspell-da: Convert into dummy transitional package depending on hunspell-da](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |  |  |
 |  | [myspell-el-gr: Convert into dummy transitional package depending on hunspell-el-gr](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898712) |  |  |
