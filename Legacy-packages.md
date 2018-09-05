@@ -61,7 +61,7 @@ This is an overview of legacy Myspell packages
 | ✓ Hindi |  | `hunspell-hi` |
 | Croatian | `myspell-hr` ~~[898728](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898728)~~ | `hunspell-hr` |
 | Hungarian | `myspell-hu`† | `hunspell-hu` |
-| Armenian | `myspell-hy`‡ |  |
+| Armenian | `myspell-hy`‡ (e-mail send) |  |
 | ✓ Icelandic |  | `hunspell-is` |
 | ✓ Italian | `myspell-it` dummy trans. | `hunspell-it` |
 | ✓ Kazakh |  | `hunspell-kk` |
