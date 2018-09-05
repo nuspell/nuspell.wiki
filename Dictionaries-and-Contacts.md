@@ -170,11 +170,14 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  | [myspell-en-au: Convert into dummy transitional package depending on hunspell-en-au](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898713) |  |  |
 |  | [myspell-es: Convert into dummy transitional package depending on hunspell-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898714) |  |  |
 |  | [myspell-gd: Convert into dummy transitional package depending on hunspell-gd](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) |  |  |
+|  | [myspell-hy: Convert into dummy transitional package depending on hunspell-hy](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=908041) |  |  |
 |  |  |  | ~~[hunspell-gd: Improvements for Gaelic spell checker](http://www.foramnagaidhlig.net/foram/viewtopic.php?f=28&t=3219)~~ |
 |  |  |  | ~~[Improvements for French spell checker in Hunspell](https://www.dicollecte.org/thread.php?prj=fr&t=729)~~ |
 |  |  |  | ~~[Hungarian:  Parameters for COMPOUNDWORDMAX](https://github.com/hunspell/hunspell/issues/576)~~ |
 |  |  | [Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343) |  |
 |  |  | [No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
+| | | | [hunspell-gl: 256](https://github.com/meixome/hunspell-gl/issues/256) |
+| | | | [hunspell-gl: 257](https://github.com/meixome/hunspell-gl/issues/257) |
 
 Related issues:
 * https://bugs.documentfoundation.org/show_bug.cgi?id=108728
