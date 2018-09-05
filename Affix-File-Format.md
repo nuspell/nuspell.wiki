@@ -10,7 +10,7 @@ is the personal dictionary file.  These file formats are described below.
 
 # Dictionary file format
 
-Note: do not use a slash character `/` at the end of a word when that
+Note: do **not** use a slash character `/` at the end of a word when that
 word does not have any flags. This interferes with the parsing of the flags
 and results in an error.
 
@@ -147,7 +147,7 @@ Morphological fields with the same key but different values can be added consecu
 
     walk po:noun po:verb
 
-Note: do not use a slash character `/` in these values as `po:noun / verb` will interfere with the parsing of the flags and result in an error. Also, do not combine in other ways such as `po:noun + verb`.
+Note: do **not** use a slash character `/` in these values as `po:noun / verb` will interfere with the parsing of the flags and result in an error. Also, do **not** combine in other ways such as `po:noun + verb`.
 
 
 
