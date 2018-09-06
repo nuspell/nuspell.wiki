@@ -31,21 +31,22 @@ After running Qt Creator, personal configuration files are stored in the folder 
 
 # Code style formatting
 
-1. Tools > Options > C++ (on the left)
-2. Click **Copy** on the Qt style and name it *Linux kernel* and click OK
-3. Click **Edit**
+1. Go to `Tools > Options > C++` (on the left)
+2. Click `Copy..` on the `Qt style` and name it `Linux kernel` and click `OK`
+3. Click `Edit..`
 4. Set:
-    - Tab polity = tabs only
-    - Tab size = 8
-    - Indent size = 8
-    - Align continuation lines = White space
-6. Open Tab Alignment
-    - Disable "Add extra padding..."
-7. OK
-8. Tools > Options > Beautifier
-9. Tick Enable auto format on save and select Clang Format
-10. Go to tab Clang format.
-11. Select Use predefined style: File.
+    - `Tab polity`: `Tabs Only`
+    - `Tab size`: `8`
+    - `Indent size`: `8`
+    - `Align continuation lines`: `White Spaces`
+6. Open Tab `Alignment`
+    - Disable `Add extra padding to conditions if they would align to the next line`
+7. Click `OK`
+8. Go to `Tools > Options > Beautifier`
+9. Tick `Enable auto format on save` and select for  `Tool`: `Clang Format`
+10. Go to tab `Clang Format`.
+11. Select for `Use predefined style`: `File`.
+12. Click `OK`
 
 Alternatively import the style as described in https://github.com/PanderMusubi/linux-kernel-code-style-formatters.
 
