@@ -18,6 +18,7 @@ The static and shared library and the applications can be build using [autotools
  6. Click `File > Open` and open `Makefile.am` in the root of the project.
  7. Set up code style, see below.
  8. Set up debugging, see below.
+ 9. Opening project, see below.
 
 Optionally:
 
@@ -50,7 +51,16 @@ After running Qt Creator, personal configuration files are stored in the folder 
 
 Alternatively import the style as described in https://github.com/PanderMusubi/linux-kernel-code-style-formatters.
 
-Before committing, make sure you run `./clang-format.sh` in `src/nuspell` and/or `tests` directories if you made any changes to those directories.
+# Opening project
+
+First, run on the command line in the top-level directory of nuspell:
+
+    autoreconf -vfi
+    ./configure --with-warnings CXXFLAGS='-g -O0 -Wall -Wextra'
+    make clean
+    make -j
+
+then open in Qt Creator via `Open File or Project… Ctrl+o` the file `Makefile.am`. Running commands is needed to generate the necessary configuration and project files for Qt Creator.
 
 # Debugging 
 
@@ -69,6 +79,10 @@ Before committing, make sure you run `./clang-format.sh` in `src/nuspell` and/or
     2. Set Variable to `LD_LIBRARY_PATH`
     3. Set Value to `<full path to project>/src/nuspell/.libs`. Eg. `/home/user/workspace/hunspell/src/nuspell/.libs`
 4. Keep the new settings because during development you need debug builds very often. A practical addition is to set **Restore last session on startup** in the **Session Manager**. This will remember, amongst other this, the break points that have been set. Another pointer is to select **Always save files before build** in the **Save changes** dialog which appear when building.
+
+# Committing
+
+Before committing via git, make sure you run `./clang-format.sh` in `src/nuspell` and/or `tests` directories if you have made any changes to those directories.
 
 # Migrating
 
