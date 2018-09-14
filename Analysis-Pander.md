@@ -890,6 +890,7 @@ aff_data.cxx:		auto r = regex(R"(\(([0-9]+)\)([?*]?))");
 
 Look at all closed Nuspell issues
 
+
 when zipping, remove whitespace and comments
 
 remove boost chrono if not needed anymore
@@ -908,3 +909,16 @@ To mimic https://uniseg-python.readthedocs.io/en/latest/index.html see also http
 * https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/boundary_8cpp-example.html
 * https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1boundary.html
 * http://site.icu-project.org/
+
+matrix with compilers and version supported
+
+API/ABI Hunspell and Aspell
+
+Adaptatin by Enchant
+
+performance also against aspell
+
+functionality also against microsoft
+
+Google Summer of Code
+
