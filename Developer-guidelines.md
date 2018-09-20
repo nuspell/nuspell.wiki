@@ -40,9 +40,10 @@ Nuspell is written in the kernel C++ coding style, which prefers a [format for c
     /*!
      * Appends postfix to a word.
      *
-     * \param word The word to which append the postfix.
-     * \param posfix The postfix to append to the word
-     * \return the word with the postfix appended to it.
+     * @param word the word to which append the postfix.
+     * @param posfix the postfix to append to the word.
+     * @throws name_of_exception
+     * @return The word with the postfix appended to it.
      */
     string append(string word, string postfix) {
             return word.append(postfix);
