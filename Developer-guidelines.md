@@ -146,3 +146,13 @@ A grammar has been defined for the affix file format and the dictionary file for
 Parsers can be generated from this grammar to do this the latter. From the grammar also visual representations with railroad diagrams can be generated in order to provide a graphical overview of the formats.
 
 More on this will follow later.
+
+# 11 Exceptions
+
+At the moment the following exceptions are thrown in Nuspell:
+
+| Exception | Usage |
+|-----------|-------|
+| [std::ios_base::failure](http://www.cplusplus.com/reference/ios/ios_base/failure/) | when paths or files cannot be found, e.g. affix or dictionary file |
+| [std::out_of_range](http://www.cplusplus.com/reference/stdexcept/out_of_range/) | when an index is provided that is out of range, e.g. the index of a string |
+| [invalid_argument](http://www.cplusplus.com/reference/stdexcept/invalid_argument/) | when invalid arguments are provided, e.g. errors in a regex |
