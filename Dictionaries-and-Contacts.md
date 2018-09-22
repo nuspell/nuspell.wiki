@@ -45,9 +45,10 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | ca\_ES-valencia | https://github.com/wooorm/dictionaries/tree/master/dictionaries/ca_ES-valencia               | tituswormer@gmail.com |
 | cs\_CZ          |                                                      | kendy@collabora.com, Pavel@Janik.cz   |
 | da\_DK          |https://extensions.libreoffice.org/extensions/stavekontrolden-danish-dictionary                                                      | http://listarchives.libreoffice.org/da/stavekontrol/ |
-| de\_AT          |                                                      | Karl.Zeiler@t-online.de               |
+| de\_AT          |                                                      | [Karl Zeiler](mailto:karl.zeiler@t-online.de) |
 | de\_CH          |                                                      | marco@by-night.ch                     |
-| de\_DE          |                                                      | karl.zeiler@t-online.de               |
+| de\_DE          |                                                      | [Karl Zeiler](mailto:karl.zeiler@t-online.de) |
+| de\_DE\_frami   |                                                      | [Franz Michael Baumann](mailto:f.m.baumann@smail.uni-koeln.de) |
 | el\_GR          | http://elspell.math.upatras.gr                       | evris@source.gr                       |
 | en\_AU          |                                                      |                                       |
 | en\_CA          |                                                      |                                       |
@@ -57,13 +58,13 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | es\_ES          | https://github.com/sbosio/rla-es                     | santiago.bosio@gmail.com              |
 | eu              |                                                      |                                       |
 | fo              | http://fo.speling.org                                | jacob@flug.fo                         |
-| fr              | https://www.dicollecte.org/home.php?prj=fr           | dicollecte@free.fr                    |
+| fr              | https://www.dicollecte.org/home.php?prj=fr           | [Olivier R.](mailto:dicollecte@free.fr) |
 | gd\_GB          |                                                      | kscanne@gmail.com                     |
 | gl\_ES          | https://github.com/meixome/hunspell-gl               |                                       |
-| gu\_IN          | http://www.utkarsh.org/dictionary                    | kartik.mistry@gmail.com               |
+| gu\_IN          | http://www.utkarsh.org/dictionary                    | [Kartik Mistry](mailto:kartik.mistry@gmail.com) |
 | he\_IL          | http://hspell.ivrix.org.il/                          | nyh@math.technion.ac.il, danken@cs.technion.ac.il |
-| hi\_IN          | http://www.janabhaaratii.org.in                      | janabhaaratii@ncst.ernet.in           |
-| hr\_HR          | https://www.github.com/krunose/hr-hunspell           | kruno.se@gmx.com                      |
+| hi\_IN          | http://www.janabhaaratii.org.in                      | [The janabhaaratii Team](mailto:janabhaaratii@ncst.ernet.in) |
+| hr\_HR          | https://www.github.com/krunose/hr-hunspell           | [Kruno](mailto:kruno.se@gmx.com) |
 | hu\_HU          | https://github.com/laszlonemeth/magyarispell         |                                       |
 | is\_IS          | http://is.wiktionary.org                             | http://www.lexis.hi.is/cgi-bin/ritmal/leitord.cgi?adg=innsl |
 | it\_IT          |                                                      |                                       |
@@ -75,7 +76,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | ml\_IN          |                                                      |                                       |
 | nb\_NO          |                                                      |                                       |
 | ne\_NP          |                                                      |                                       |
-| nl\_NL, Dutch   | http://opentaal.org                                  | info@opentaal.org                     |
+| nl\_NL, Dutch   | http://opentaal.org                                  | [OpenTaal](mailto:info@opentaal.org) |
 | nn\_NO          |                                                      |                                       |
 | oc\_FR          |                                                      |                                       |
 | pl\_PL          |                                                      |                                       |
