@@ -43,7 +43,10 @@ After that, we follow the standard  GitHub procedure for pull requests: fork, cl
 
 ## 2.1 API stability
 
-The public API, i.e. class Nuspell, will **NEVER** be modified. To keep API and ABI stability, Nuspell uses the [pimpl idiom](https://en.wikipedia.org/wiki/Opaque_pointer).
+- Attempts will be made to keep (source-level) backward compatibility of the API between major versions.
+- API compatibility will be kept among minor versions.
+- ABI compatibility will break between major versions and the soname will get updated.
+- ABI compatibility will be kept among minor versions. 
 
 
 # 3 Code of conduct
