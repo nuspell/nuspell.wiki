@@ -158,27 +158,27 @@ Note that bugs are not always reported upstream as community bug trackers might 
 
 | Ubuntu | Debian | LibreOffice | upstream |
 |--------|--------|-------------|----------|
-| [libreoffice-dictionaries: I'm not able to install galician language in Ubuntu 16.04](https://bugs.launchpad.net/ubuntu/+source/libreoffice-dictionaries/+bug/1578821) | [lo-dicts: merge hunspell-gl-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=824178) | [Linguistic: Please update Galician (gl) hunspell dictionariy](https://bugs.documentfoundation.org/show_bug.cgi?id=99826) |  |
-| [libreoffice-dictionaries: bg_BG uses wrong encoding](https://bugs.launchpad.net/ubuntu/+source/libreoffice-dictionaries/+bug/1675547) |  | [Linguistic: Fix encoding Bulgarian dictionary file](https://bugs.documentfoundation.org/show_bug.cgi?id=117392) | ~~[#6 File encoding](https://sourceforge.net/p/bgoffice/bugs/6/)~~ |
-| [ispell-fo: Refactor package name to hunspell-fo](https://bugs.launchpad.net/ubuntu/+source/ispell-fo/+bug/1768262) | [myspell-fo: Refactor package name to hunspell-fo](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=897274) |  |  |
-|  |  | ~~[Liguistic: Hungarian dictionary contains invalid UTF-8 sequences](https://bugs.documentfoundation.org/show_bug.cgi?id=117324)~~ | [Hunspell: Hungarian dictionary contains invalid UTF-8 sequences](https://github.com/hunspell/hunspell/issues/559) |
-|  |  | [Linguistic: Remove unneed TRL and LTR marks in Arabic (ar) dictionary file and fix header and comments](https://bugs.documentfoundation.org/show_bug.cgi?id=117389) |  |
-|  |  | [Clean up dictionary file headers from licenses and whitespace](https://bugs.documentfoundation.org/show_bug.cgi?id=117408) |  |
-|  | ~~[myspell-bg: Convert into dummy transitional package depending on hunspell-bg](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ |  |  |
-|  | [myspell-cs: Convert into dummy transitional package depending on hunspell-cs](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) |  |  |
-|  | [myspell-da: Convert into dummy transitional package depending on hunspell-da](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |  |  |
-|  | [myspell-el-gr: Convert into dummy transitional package depending on hunspell-el-gr](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898712) |  |  |
-|  | [myspell-en-au: Convert into dummy transitional package depending on hunspell-en-au](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898713) |  |  |
-|  | [myspell-es: Convert into dummy transitional package depending on hunspell-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898714) |  |  |
-|  | [myspell-gd: Convert into dummy transitional package depending on hunspell-gd](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) |  |  |
-|  | [myspell-hy: Convert into dummy transitional package depending on hunspell-hy](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=908041) |  |  |
-|  |  |  | ~~[hunspell-gd: Improvements for Gaelic spell checker](http://www.foramnagaidhlig.net/foram/viewtopic.php?f=28&t=3219)~~ |
-|  |  |  | ~~[Improvements for French spell checker in Hunspell](https://www.dicollecte.org/thread.php?prj=fr&t=729)~~ |
-|  |  |  | ~~[Hungarian:  Parameters for COMPOUNDWORDMAX](https://github.com/hunspell/hunspell/issues/576)~~ |
-|  |  | [Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343) |  |
-|  |  | [No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
-| | | | [hunspell-gl: 256](https://github.com/meixome/hunspell-gl/issues/256) |
-| | | | [hunspell-gl: 257](https://github.com/meixome/hunspell-gl/issues/257) |
+| [#1578821 libreoffice-dictionaries: I'm not able to install galician language in Ubuntu 16.04](https://bugs.launchpad.net/ubuntu/+source/libreoffice-dictionaries/+bug/1578821) | [#824178 lo-dicts: merge hunspell-gl-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=824178) | [#99826 Linguistic: Please update Galician (gl) hunspell dictionariy](https://bugs.documentfoundation.org/show_bug.cgi?id=99826) |  |
+| [libreoffice-dictionaries: bg_BG uses wrong encoding](https://bugs.launchpad.net/ubuntu/+source/libreoffice-dictionaries/+bug/1675547) |  | ~~[#117392 Linguistic: Fix encoding Bulgarian dictionary file](https://bugs.documentfoundation.org/show_bug.cgi?id=117392)~~ | ~~[#6 File encoding](https://sourceforge.net/p/bgoffice/bugs/6/)~~ |
+| [#1768262 ispell-fo: Refactor package name to hunspell-fo](https://bugs.launchpad.net/ubuntu/+source/ispell-fo/+bug/1768262) | [#897274 myspell-fo: Refactor package name to hunspell-fo](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=897274) |  |  |
+|  |  | ~~[#117324 Liguistic: Hungarian dictionary contains invalid UTF-8 sequences](https://bugs.documentfoundation.org/show_bug.cgi?id=117324)~~ | [#559 Hunspell: Hungarian dictionary contains invalid UTF-8 sequences](https://github.com/hunspell/hunspell/issues/559) |
+|  |  | [#117389 Linguistic: Remove unneed TRL and LTR marks in Arabic (ar) dictionary file and fix header and comments](https://bugs.documentfoundation.org/show_bug.cgi?id=117389) |  |
+|  |  | [#117408 Clean up dictionary file headers from licenses and whitespace](https://bugs.documentfoundation.org/show_bug.cgi?id=117408) |  |
+|  | ~~[#898709 myspell-bg: Convert into dummy transitional package depending on hunspell-bg](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ |  |  |
+|  | [#898710 myspell-cs: Convert into dummy transitional package depending on hunspell-cs](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) |  |  |
+|  | [#898711 myspell-da: Convert into dummy transitional package depending on hunspell-da](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |  |  |
+|  | [#898712 myspell-el-gr: Convert into dummy transitional package depending on hunspell-el-gr](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898712) |  |  |
+|  | [#898713 myspell-en-au: Convert into dummy transitional package depending on hunspell-en-au](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898713) |  |  |
+|  | [#898714 myspell-es: Convert into dummy transitional package depending on hunspell-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898714) |  |  |
+|  | [#898717 myspell-gd: Convert into dummy transitional package depending on hunspell-gd](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) |  |  |
+|  | [#908041 myspell-hy: Convert into dummy transitional package depending on hunspell-hy](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=908041) |  |  |
+|  |  |  | ~~[#3219 hunspell-gd: Improvements for Gaelic spell checker](http://www.foramnagaidhlig.net/foram/viewtopic.php?f=28&t=3219)~~ |
+|  |  |  | ~~[#729 Improvements for French spell checker in Hunspell](https://www.dicollecte.org/thread.php?prj=fr&t=729)~~ |
+|  |  |  | ~~[#576 Hungarian:  Parameters for COMPOUNDWORDMAX](https://github.com/hunspell/hunspell/issues/576)~~ |
+|  |  | [#118343 Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343) |  |
+|  |  | [#118344 No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
+| | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
+| | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
 
 Related issues:
 * https://bugs.documentfoundation.org/show_bug.cgi?id=108728
