@@ -56,7 +56,7 @@ Alternatively import the style as described in https://github.com/PanderMusubi/l
 First, run on the command line in the top-level directory of nuspell:
 
     autoreconf -vfi
-    ./configure --with-warnings CXXFLAGS='-g -O0 -Wall -Wextra'
+    ./configure --with-warnings CXXFLAGS='-g -O0 -Wall -Wextra -Werror'
     make clean
     make -j
 
@@ -69,7 +69,7 @@ then open in Qt Creator via `Open File or Project… Ctrl+o` the file `Makefile.
     2. Click **Build** on the left
     3. In the **Configure** build step click to expand **Details** and enter in the field **Arguments:** the following:
 
-            CXXFLAGS='-g -O0 -Wall -Wextra'
+            CXXFLAGS='-g -O0 -Wall -Wextra -Werror'
     4. To get faster builds, In the **Make** build step under **Details**, add `-j` to the field **Arguments**.
 2. Click **Run** on the left,
     1. Under **Run configuration:** enter for **Executable:** the value `src/nuspell/nuspell` or `src/tools/hunspell`.
