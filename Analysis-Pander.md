@@ -927,3 +927,5 @@ aff_data warnings and errors refer to line number, but not to filename, this is 
 Check if max word length (shrink and condition for test), max recursion, etc can be lowered by using test data
 
 Add @throws when 2.0 is final
+
+Automatically sort TRY, REP etc. by char frequency from dict file for faster and improved suggestions.
