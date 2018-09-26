@@ -56,7 +56,7 @@ Alternatively import the style as described in https://github.com/PanderMusubi/l
 First, run on the command line in the top-level directory of nuspell:
 
     autoreconf -vfi
-    ./configure --with-warnings CXXFLAGS='-g -O0 -Wall -Wextra -Werror'
+    ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror'
     make clean
     make -j
 
