@@ -157,7 +157,7 @@ At the moment the following exceptions are thrown in Nuspell:
 | [std::out_of_range](http://www.cplusplus.com/reference/stdexcept/out_of_range/) | when an index is provided that is out of range, e.g. the index of a string |
 | [invalid_argument](http://www.cplusplus.com/reference/stdexcept/invalid_argument/) | when invalid arguments are provided, e.g. errors in a regex |
 
-The description of an exception in `what` should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values of text.
+The description of an exception in a *what* should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values of text.
 
 # 12 Unit tests
 
@@ -174,3 +174,9 @@ It is also possible to report on the code coverage from the perspective of the u
     make -j code-coverage-capture
 
 The code coverage will be reported in HTML which is accessible from `nuspell-2.0.0-coverage/index.html` in the top-level directory. Note that `2.0.0` denotes the version number. The exact and absolute path will be given at the end of the output of `make -j code-coverage-capture`.
+
+All external and test files have been excluded from code coverage reports. In order to exclude part of a source file, use the following comments:
+
+    // LCOV_EXCL_START
+    ...
+    // LCOV_EXCL_STOP
