@@ -40,15 +40,6 @@ If you want to propose an actual code modification, we suggest first to open an 
 
 After that, we follow the standard  GitHub procedure for pull requests: fork, clone the fork, create new branch, commit in the new branch, push, and open the pull request. You should generally branch off master.
 
-
-## 2.1 API stability
-
-- Attempts will be made to keep (source-level) backward compatibility of the API between major versions.
-- API compatibility will be kept among minor versions.
-- ABI compatibility will break between major versions and the soname will get updated.
-- ABI compatibility will be kept among minor versions. 
-
-
 # 3 Code of conduct
 
 Code of conduct is a set of rules concerning the social behavior in a group. All contributors to Nuspell should follow the [GitHub community guidelines](https://help.github.com/articles/github-community-guidelines/).

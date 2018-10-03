@@ -36,45 +36,6 @@ The goals for version 2 are:
     * Contacts with dictionary developers.
     * Attracting new contributors.
 
-The issues that reflect these goals are tagged with the [milestone v2.0](../../milestone/2). As development goes, more of the opened issues will be moved to milestone v2.0.
-
-# Technical Goals
-
-* We should USE C++ standard library facilities as much as possible.
-* We should AVOID C style code and C standard library as much as possible.
-* Simply put, use `vector, string, map, unordered_map` instead `char *`, `mallocs`, custom written hash-tables etc.
-    * `malloc()` makes sense only if later `realloc()` has to be used.
-* Manual dynamic allocation is forbidden (no `new` and `malloc`), unless you can give formal proof that the allocation is always properly freed. If it must be used, it should be used in the pattern of RAII.
-* Minimize dynamic allocation, e.g. use `resize()` or `reserve()` before doing some major work.
-    * Do not construct objects inside loops. Construct them outside, and in the loops you can just clear their contents.
-* Code size should be at least two times smaller. Maintainability/readability must be easier.
-    * 80 characters per line.
-    * Stroustrup brace style using clang-format.
-    * 8 spaced tabs with actual TABS.
-    * Use pure functional methods (same input same output) where appropriate.
-
-# Version 2.1 Goals
-
-* Provide plain text language sensitive text parsing to handle various punctuation in various languages.
-    * This can allow abbreviations, English genitive (`'s`) and similar forms to be properly extracted from the text and be spell checked. For example, the parser should detect if the apostrophe is used in genitive form where it should not be ignored, or as a single quotation mark where it should be ignored (edge case 'Jones's').
-    * Make the parser interactive, so a host application can add data char by char.
-* Support for spell checking in multiple languages at the same time in the library. Use separate class.
-    * In v1 the user manually selects a single language.
-    * See bugs at Mozilla [69687](https://bugzilla.mozilla.org/show_bug.cgi?id=69687) [616108](https://bugzilla.mozilla.org/show_bug.cgi?id=616108) [676500](https://bugzilla.mozilla.org/show_bug.cgi?id=676500)
-
-* Provide official language bindings for popular programming languages like Java, PHP, Python and C#.
-    * This should ease the creation of web services.
-    * Attempt to move all languages bindings to the nuspell organisation in GitHub to improve maintenance and timing of releases
-* Investigate reporting more than only correct/incorrect. Some words are correct but often an error and should trigger a warning.
-* Investigate optional additional information on errors and corrections such as url to official spelling rules
-* Investigate optimization by means of n-grams for correction and suggestion ordering
-* Investigate non-default caching
-* Investigate ease of contributing personal dictionaries to upstream dictionary maintainers
-
 # Road map
 
 WBS, activity list, roadmap, time estimates etc. will be put in project management tool, and its file will be stored in a repository.
-
-# Facilitating dictionary improvements
-
-Could e.g. Firefox/Thunderbird add-on, Chrome/Chromium extension or LibreOffice/OpenOffice plugin ask the user four times per year which words from personal dictionary to contribute to which upstream dictionary maintainer?

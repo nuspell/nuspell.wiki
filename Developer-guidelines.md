@@ -1,43 +1,56 @@
-# 1 Documentation
+# Code style
 
-Documentation for a project, especially a long-running project such as Nuspell, is essential for its use and maintenance. Documentation can be aimed at yourself, for example a developer, at a later time such as days, weeks, months or years from when you wrote it.
+* We should USE C++ standard library facilities as much as possible.
+* We should AVOID C style code and C standard library as much as possible.
+* Simply put, use `vector, string, map, unordered_map` instead `char *`,
+  `mallocs`, custom written hash-tables etc.
+    * `malloc()` makes sense only if later `realloc()` has to be used.
+* Manual dynamic allocation is forbidden (no `new` and `malloc`), unless you
+  can give formal proof that the allocation is always properly freed.
+  If it must be used, it should be used in the pattern of RAII.
+* Minimize dynamic allocation, e.g. use `resize()` or `reserve()` before doing
+  some major work.
+    * Do not construct objects inside loops. Construct them outside, and in the
+    loops you can just clear their contents.
+* Code size should be at least two times smaller.
+  Maintainability/readability must be easier.
+* Use pure functional methods (same input same output) where appropriate.
 
-Even more important, it is aimed at other people who can be users, maintainers of dictionary and affix files, software packagers, experienced developers, beginning developers, project sponsors and others. All these different audiences have a different perspective, personal preferences and need different documentation. One person is more visually inclined while others prefer verbose texts.
+# Code formatting
 
-Between experienced developers, minimal documentation might suffice but it might not be very welcoming beginning developers or third party developers. Hence, different ways of representing information reflecting certain decisions and implementations are needed.
+Code formatting is based on the Linux kernel style with small modifications.
+That means
+    * indent with tabs
+    * 1 tab = 8 spaces.
+    * align with spaces
+    * mostly K&R braces (see bellow)
+    * 80 characters per line.
 
-This page attempts to provide an overview of the different kind of information available for Nuspell and how to further extend and maintain the documentation. All tools used are FOSS and enable diff and merge of the documentation for version management purposes.
+The differences are:
 
+* Stroustrup brace style (new line after `else`)
+* Pointer and reference symbols (`*` and `&`) stick to the type, not to the
+  name.
 
-# 2 Wiki
+Clang format is used to enforce this. Run `./checks/clang-format.sh` from root
+before commiting.
 
-The project on GitHub also has a wiki in which several pages of documentation can be found, including this page.
+# API stability
 
+- Attempts will be made to keep (source-level) backward compatibility of the API between major versions.
+- API compatibility will be kept among minor versions.
+- ABI compatibility will break between major versions and the soname will get updated.
+- ABI compatibility will be kept among minor versions. 
 
-# 3 Use of words
+# API docs using Doxygen
 
-The following use of words should be taken into consideration when writing specifications or documentation: https://tools.ietf.org/html/rfc2119 All too often requirements are formulated too politely. This prevents vague use of language such as: "It would be nice if this and that would be possible so when the user prefers it, it might be possible to do such and so."
+[Doxygen](https://en.wikipedia.org/wiki/Doxygen) is a documentation generator
+which in the world of FOSS is an industry standard. It analyses the source code
+and extends it with documentation found comments blocks. In order for Doxygen to
+pick up documentation for e.g. methods is written as is seen in the next
+trivial example:
 
-
-# 4 Algorithm
-
-Nuspell uses many algorithms. The requirements for, design of and implementation description of need to be documented in a way that is easily understood. At the moment we are looking into several tools. Some candidates are:
-* https://en.wikipedia.org/wiki/DRAKON with https://drakon-editor.com/
-* PlantUML Activity Diagrams, see below under UML diagrams
-* http://asciiflow.com/
-* pseudocode https://en.wikipedia.org/wiki/Pseudocode for example in:
-  * MarkDown
-  * https://en.wikipedia.org/wiki/Structured_English
-  * https://en.wikipedia.org/wiki/Flowchart
-
-
-# 5 Doxygen
-
-[Doxygen](https://en.wikipedia.org/wiki/Doxygen) is a documentation generator which in the world of FOSS is an industry standard. It analyses the source code and extends it with documentation found comments blocks. The comments are written specificly in order for Doxygen to interpret these
-
-Nuspell is written in the kernel C++ coding style, which prefers a [format for commenting](https://github.com/torvalds/linux/blob/master/Documentation/process/coding-style.rst#8-commenting). In order for Doxygen to pick up documentation for e.g. methods is written as is seen in the next trivial example:
-
-    /*!
+    /*@
      * Appends postfix to a word.
      *
      * @param word the word to which append the postfix.
@@ -49,117 +62,31 @@ Nuspell is written in the kernel C++ coding style, which prefers a [format for c
             return word.append(postfix);
     }
 
-It is also possible to use `@` instead of `\` and to use `/**` instead of `/*!`. Both are supported by Doxygen, but it is not the convention we choose for Nuspell.
+Doxygen can be installed on Linux with `sudo apt-get install doxygen`.
+Simply run in the root directory of this project `doxygen` and it will generate
+documentation in `doxygen/html`.This can be viewed by opening in a web browser
+`doxygen/html/index.html`.
 
-Doxygen can be installed on Linux with `sudo apt-get install doxygen`. Simply run in the root directory of this project `doxygen` and it will generate documentation in `doxygen/html`. This can be viewed by opening in a web browser `doxygen/html/index.html`.
+# Analysing old Hunspell code
 
-A lot of graphs are generated by Doxygen. For this it needs Graphviz which is on Linux automatically installed when installing Doxygen. If needed, Doxygen can operate without Graphviz installed. However, the graphs created by Graphviz are very insightful in the Doxygen documentation. A good example is in `doxygen/html/dic__data_8cxx.html`.
+* Generate call graphs with Doxygen
+    * Set Doxygen to index src/hunspell/*.cxx and *.hxx
+    * set it to generate call graphs
+    * re-run it
+* [Sourcetrail](https://www.sourcetrail.com) is a handy tool to analyze the code
+  of version 1.
 
-
-# 6 Documentation TODO
-
-Please read the following documentation:
-
-    sudo apt-get install hunspell libhunspell-dev
-    dpkg -L hunspell libhunspell-dev|grep man|grep gz$
-    man 1 hunspell
-    man 3 hunspell
-    man 5 hunspell
-    
-    sudo apt-get install aspell aspell-doc
-    dpkg -L aspell|grep man|grep gz$
-    man 1 aspell
-    dpkg -L aspell-doc|grep index.html
-    firefox /usr/share/doc/aspell-doc/aspell-dev.html/index.html
-    firefox /usr/share/doc/aspell-doc/aspell.html/index.html
-    
-    sudo apt-get install ispell
-    dpkg -L ispell|grep man|grep gz$
-    man 1 ispell
-    man 5 ispell
-
-    firefox ../hunspell/docs/grammar/index.html
-    firefox ../hunspell/docs/grammar/diagram.xhtml
-
-
-# 7 Analysing code version 1
-
-[Sourcetrail](https://www.sourcetrail.com) is a handy tool to analyze the code of version 1.
-
-
-# 8 UML diagrams
-
-Hunspell has also some documentation in [UML diagrams](https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams). These can be found in:
-* [`docs/uml-usecase-diagrams`](https://github.com/hunspell/hunspell/tree/master/docs/uml-usecase-diagrams)
-* [`docs/uml-state-diagrams`](https://github.com/hunspell/hunspell/tree/master/docs/uml-state-diagrams)
-
-Documentation in UML diagrams is mainly to provide an alternative way than the source code to describe the structure and workings of Hunspell.
-
-The source files are found in `docs/plantuml` and are processed with [PlantUML](https://en.wikipedia.org/wiki/PlantUML). PlantUML can generate more than only UML diagrams and is playing more and more a role in the FOSS industry when it comes to generating diagrams which describe software structure and behavior as can be seen in http://plantuml.com/running
-
-The directories and diagrams from the list above are generated by running the script `./generate.sh` in the `docs` directory. With `apt-get install plantuml` one can install PlantUML on Linux. If needed, manually upgrade `/usr/share/plantuml/plantuml.jar` to at least version 1.2018.1.
-
-
-# 9 PlantUML in Doxygen
-
-The following way of documenting is **NOT** used in Nuspell. This information is parked here for the time being.
-
-It is possible to automatically generate PlantUML diagrams inside of Doxygen generated documentation. This is done from C++ comments holding specific PlantUML code. When a diagram is needed to explain complex iterator, this might be useful.
-
-A simple example can be seen below:
-
-    /*!
-     * Prints misspelled words from an input stream to an output stream.
-     *
-     * \startuml
-     * start
-     * while (input stream has words?) is (yes)
-     *     :check spelling word;
-     *     if (word is misspelled?) then (yes)
-     *         :print word to output stream;
-     *     endif
-     * endwhile (no)
-     * stop
-     * \enduml
-     *
-     * \param in the input stream with a word on each line.
-     * \param out the output stream with on each line only misspelled words.
-     * \param dic the dictionary to use.
-     */
-    auto misspelled_word_loop(istream& in, ostream& out, Dictionary& dic)
-    {
-            auto word = string();
-            while (in >> word) {
-                    auto res = dic.spell(word, in.getloc());
-                    if (res == bad_word)
-                            out << word << endl;
-            }
-    }
-
-On Linux, PlantUML is installed with `sudo apt-get install plantuml`. When PlantUML is not installed, any PlantUML in C++ comments will simply be ignored by Doxygen and will not result in any errors.
-
-
-# 10 Grammar
-
-A grammar has been defined for the affix file format and the dictionary file format. The purpose is only to help document the formats and to provide an alternative way to independently check if files follow the format properly.
-
-Parsers can be generated from this grammar to do this the latter. From the grammar also visual representations with railroad diagrams can be generated in order to provide a graphical overview of the formats.
-
-More on this will follow later.
-
-# 11 Exceptions
+# Exceptions
 
 At the moment the following exceptions are thrown in Nuspell:
 
 | Exception | Usage |
 |-----------|-------|
 | [std::ios_base::failure](http://www.cplusplus.com/reference/ios/ios_base/failure/) | when paths or files cannot be found, e.g. affix or dictionary file |
-| [std::out_of_range](http://www.cplusplus.com/reference/stdexcept/out_of_range/) | when an index is provided that is out of range, e.g. the index of a string |
-| [invalid_argument](http://www.cplusplus.com/reference/stdexcept/invalid_argument/) | when invalid arguments are provided, e.g. errors in a regex |
 
 The description of an exception in a *what* should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values of text.
 
-# 12 Unit tests
+# Unit tests
 
 All essential code can be developed and tested with unit testing. Unit tests are found in `tests/*_test.cxx` and are using the [Catch](https://github.com/catchorg/Catch2) test framework. Tests can be run with `make check` in the top-level or `tests` directory.
 
@@ -180,3 +107,24 @@ All external files (such as standard library and Boost library) and test files (
     // LCOV_EXCL_START
     ...
     // LCOV_EXCL_STOP
+
+# C++ Resources
+
+* Reference style
+    * http://en.cppreference.com/w/cpp
+    * [C++ standards](https://github.com/timsong-cpp/cppwp)
+    * [C99 standard](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)
+
+* Tutorials
+    * [CppCon 2014 video on fast data sructures](https://www.youtube.com/watch?v=fHNmRkzxHWs)
+    * [CppCon 2015 video on measuring performance](https://www.youtube.com/watch?v=nXaxk27zwlk)
+    * [CppCon 2014 video on Unicode in C++](https://www.youtube.com/watch?v=n0GK-9f4dl8)
+    * [CppCon 2017 video on Unicode in C++](https://www.youtube.com/watch?v=ysh2B6ZgNXk)
+    * [CppCon 2017 video on designing libraries with advanced C++ feautures](https://www.youtube.com/watch?v=WsUnnYEKPnI). Key point is "All problems in computer science can be solved by another level of indirection".
+    * Wikibook [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms), e.g. see pimpl
+
+* Boost (C++ libraries)
+    * https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
+    * http://www.boost.org/doc/libs/1_66_0/
+    * http://www.boost.org/doc/libs/1_66_0/libs/locale/
+    * http://www.boost.org/doc/libs/1_66_0/doc/html/string_algo/
