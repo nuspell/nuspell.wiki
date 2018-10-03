@@ -157,6 +157,8 @@ At the moment the following exceptions are thrown in Nuspell:
 | [std::out_of_range](http://www.cplusplus.com/reference/stdexcept/out_of_range/) | when an index is provided that is out of range, e.g. the index of a string |
 | [invalid_argument](http://www.cplusplus.com/reference/stdexcept/invalid_argument/) | when invalid arguments are provided, e.g. errors in a regex |
 
+The description of an exception in `what` should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values of text.
+
 # 12 Unit tests
 
 All essential code can be developed and tested with unit testing. Unit tests are found in `tests/*_test.cxx` and are using the [Catch](https://github.com/catchorg/Catch2) test framework. Tests can be run with `make check` in the top-level or `tests` directory.
