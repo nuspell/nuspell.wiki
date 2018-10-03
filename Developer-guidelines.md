@@ -12,7 +12,7 @@
   some major work.
     * Do not construct objects inside loops. Construct them outside, and in the
     loops you can just clear their contents.
-* Code size should be at least two times smaller.
+* Code size should be at least two times smaller than old Hunspell code.
   Maintainability/readability must be easier.
 * Use pure functional methods (same input same output) where appropriate.
 
