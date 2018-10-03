@@ -156,3 +156,19 @@ At the moment the following exceptions are thrown in Nuspell:
 | [std::ios_base::failure](http://www.cplusplus.com/reference/ios/ios_base/failure/) | when paths or files cannot be found, e.g. affix or dictionary file |
 | [std::out_of_range](http://www.cplusplus.com/reference/stdexcept/out_of_range/) | when an index is provided that is out of range, e.g. the index of a string |
 | [invalid_argument](http://www.cplusplus.com/reference/stdexcept/invalid_argument/) | when invalid arguments are provided, e.g. errors in a regex |
+
+# 12 Unit tests
+
+All essential code can be developed and tested with unit testing. Unit tests are found in `tests/*_test.cxx` and are using the [Catch](https://github.com/catchorg/Catch2) test framework. Tests can be run with `make check` in the top-level or `tests` directory.
+
+Additionally, the unit tests can be triggered by running `./ch.catch` in the `tests` directory. When this executable has been made in a debug build, it can also be used to debug the unit tests and the code  the tests are calling.
+
+It is also possible to report on the code coverage from the perspective of the unit tests. In the top-lever directory, run:
+
+    ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror' --enable-code-coverage
+    make -j clean
+    make -j
+    make -j check
+    make -j code-coverage-capture
+
+The code coverage will be reported in HTML which is accessible from `nuspell-2.0.0-coverage/index.html` in the top-level directory. Note that `2.0.0` denotes the version number. The exact and absolute path will be given at the end of the output of `make -j code-coverage-capture`.
