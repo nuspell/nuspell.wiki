@@ -103,7 +103,7 @@ It is also possible to report on the code coverage from the perspective of the u
     make -j check
     make -j code-coverage-capture
 
-The code coverage will be reported in HTML which is accessible from `nuspell-2.0.0-coverage/index.html` in the top-level directory. Note that `2.0.0` denotes the version number. The exact and absolute path will be given at the end of the output of `make -j code-coverage-capture`.
+The code coverage will be reported in HTML which is accessible from `lcov/index.html` in the top-level directory. The exact absolute path will be given at the end of the output of `make -j code-coverage-capture`.
 
 All external files (such as standard library and Boost library) and test files (such as Catch related files) have been excluded from code coverage reports. In order to exclude part of a source file, use the following comments:
 
