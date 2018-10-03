@@ -85,7 +85,7 @@ At the moment the following exceptions are thrown in Nuspell:
 |-----------|-------|
 | [std::ios_base::failure](http://www.cplusplus.com/reference/ios/ios_base/failure/) | when paths or files cannot be found, e.g. affix or dictionary file |
 
-The description of an exception in a *what* should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values of text.
+The description of an exception in a *what* should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values or dynamic text. This format is also used by the standard library and is suitable for concatenation. Note that warnings and errors (printed to standard output) do begin with a capital and end with a period.
 
 # Unit tests
 
@@ -93,7 +93,9 @@ All essential code can be developed and tested with unit testing. Unit tests are
 
 Additionally, the unit tests can be triggered by running `./ch.catch` in the `tests` directory. When this executable has been made in a debug build, it can also be used to debug the unit tests and the code  the tests are calling.
 
-It is also possible to report on the code coverage from the perspective of the unit tests. In the top-lever directory, run:
+# Test coverage
+
+It is also possible to report on the code coverage from the perspective of the unit tests (`tests/*_test.cxx`) and the command line tests (`v1cmdline/*.{aff|dic|good|wrong|sug}). In the top-level directory of Nuspell, run:
 
     ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror' --enable-code-coverage
     make -j clean
