@@ -20,6 +20,7 @@
 
 Code formatting is based on the Linux kernel style with small modifications.
 That means
+
     * indent with tabs
     * 1 tab = 8 spaces.
     * align with spaces
@@ -33,7 +34,7 @@ The differences are:
   name.
 
 Clang format is used to enforce this. Run `./checks/clang-format.sh` from root
-before commiting.
+before committing.
 
 # API stability
 
