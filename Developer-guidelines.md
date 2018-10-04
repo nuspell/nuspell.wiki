@@ -93,6 +93,8 @@ All essential code can be developed and tested with unit testing. Unit tests are
 
 Additionally, the unit tests can be triggered by running `./ch.catch` in the `tests` directory. When this executable has been made in a debug build, it can also be used to debug the unit tests and the code  the tests are calling.
 
+If the version of Catch needs to be increased, see the line defining `catch_url` in `tests/Makefile.am`.
+
 # Test coverage
 
 It is also possible to report on the code coverage from the perspective of the unit tests (`tests/*_test.cxx`) and the command line tests (`v1cmdline/*.{aff|dic|good|wrong|sug}). This helps to indicate which lines of code have not been covered by existing tests. A developer can generate a report in the following way.
