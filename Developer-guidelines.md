@@ -95,7 +95,18 @@ Additionally, the unit tests can be triggered by running `./ch.catch` in the `te
 
 # Test coverage
 
-It is also possible to report on the code coverage from the perspective of the unit tests (`tests/*_test.cxx`) and the command line tests (`v1cmdline/*.{aff|dic|good|wrong|sug}). In the top-level directory of Nuspell, run:
+It is also possible to report on the code coverage from the perspective of the unit tests (`tests/*_test.cxx`) and the command line tests (`v1cmdline/*.{aff|dic|good|wrong|sug}). This helps to indicate which lines of code have not been covered by existing tests. A developer can generate a report in the following way.
+
+In the top-level `Makefile.am`, add the following lines:
+
+    @CODE_COVERAGE_RULES@
+    CODE_COVERAGE_OUTPUT_FILE = lcov.info
+    CODE_COVERAGE_OUTPUT_DIRECTORY = lcov
+    CODE_COVERAGE_LCOV_OPTIONS = --no-external
+    CODE_COVERAGE_IGNORE_PATTERN = "*.hpp" "*_test.cxx"
+    CODE_COVERAGE_GENHTML_OPTIONS = --prefix $(abs_top_builddir)
+
+Then run:
 
     ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror' --enable-code-coverage
     make -j clean
