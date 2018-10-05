@@ -102,8 +102,8 @@ It is also possible to report on the code coverage from the perspective of the u
 In the top-level `Makefile.am`, add the following lines:
 
     @CODE_COVERAGE_RULES@
-    CODE_COVERAGE_OUTPUT_FILE = lcov.info
-    CODE_COVERAGE_OUTPUT_DIRECTORY = lcov
+    CODE_COVERAGE_OUTPUT_FILE = coverage.info
+    CODE_COVERAGE_OUTPUT_DIRECTORY = coverage
     CODE_COVERAGE_LCOV_OPTIONS = --no-external
     CODE_COVERAGE_IGNORE_PATTERN = "*.hpp" "*_test.cxx"
     CODE_COVERAGE_GENHTML_OPTIONS = --prefix $(abs_top_builddir)
@@ -118,7 +118,7 @@ Then run:
     make -j check
     make -j code-coverage-capture
 
-The local URL containing the code coverage report will be listed at the end of the output of the command for code coverage capture, e.g. `file:///home/username/workspace/nuspell/lcov/index.html`.
+The local URL containing the code coverage report will be listed at the end of the output of the command for code coverage capture, e.g. `file:///home/username/workspace/nuspell/coverage/index.html`.
 
 In order to exclude parts of a source file, use the following comments around the code that should be skipped in code coverage reporting:
 
