@@ -108,6 +108,8 @@ In the top-level `Makefile.am`, add the following lines:
     CODE_COVERAGE_IGNORE_PATTERN = "*.hpp" "*_test.cxx"
     CODE_COVERAGE_GENHTML_OPTIONS = --prefix $(abs_top_builddir)
 
+The first two options remove version information in the output file and directory. The third options excludes all external files, such as standard library and Boost library. The fourth option excludes the files in the `tests` directory, i.e. the Catch related files. The last option strips the parent part of the build directory from the reports.
+
 Then run:
 
     ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror' --enable-code-coverage
@@ -116,9 +118,9 @@ Then run:
     make -j check
     make -j code-coverage-capture
 
-The code coverage will be reported in HTML which is accessible from `lcov/index.html` in the top-level directory. The exact absolute path will be given at the end of the output of `make -j code-coverage-capture`.
+The local URL containing the code coverage report will be listed at the end of the output of the command for code coverage capture, e.g. `file:///home/username/workspace/nuspell/lcov/index.html`.
 
-All external files (such as standard library and Boost library) and test files (such as Catch related files) have been excluded from code coverage reports. In order to exclude part of a source file, use the following comments:
+In order to exclude parts of a source file, use the following comments around the code that should be skipped in code coverage reporting:
 
     // LCOV_EXCL_START
     ...
