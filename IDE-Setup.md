@@ -74,7 +74,7 @@ then open in Qt Creator via `Open File or Project… Ctrl+o` the file `Makefile.
 2. Click **Run** on the left,
     1. Under **Run configuration:** enter for **Executable:** the value `src/nuspell/nuspell` or `src/tools/hunspell`.
     4. Tick **Run in terminal** (ABSOLUTELY NECESSARY)
-3. Optionally, only if you bild as shared library (currently disabled) below in the **Run environment** section, expand **Details**
+3. Optionally, only if you build as shared library (currently disabled) below in the **Run environment** section, expand **Details**
     1. Click **Add**
     2. Set Variable to `LD_LIBRARY_PATH`
     3. Set Value to `<full path to project>/src/nuspell/.libs`. Eg. `/home/user/workspace/hunspell/src/nuspell/.libs`
