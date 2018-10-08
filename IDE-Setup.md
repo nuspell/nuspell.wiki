@@ -44,7 +44,7 @@ After running Qt Creator, personal configuration files are stored in the folder 
     - Disable `Add extra padding to conditions if they would align to the next line`
 7. Click `OK`
 8. Go to `Tools > Options > Beautifier`
-9. Tick `Enable auto format on save` and select for  `Tool`: `Clang Format`
+9. Tick `Enable auto format on save` and select for  `Tool`: `ClangFormat`
 10. Go to tab `Clang Format`.
 11. Select for `Use predefined style`: `File`.
 12. Click `OK`
