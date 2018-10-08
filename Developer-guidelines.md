@@ -108,7 +108,7 @@ In the top-level `Makefile.am`, add the following lines:
     CODE_COVERAGE_IGNORE_PATTERN = "*.hpp" "*_test.cxx"
     CODE_COVERAGE_GENHTML_OPTIONS = --prefix $(abs_top_builddir)
 
-The first two options remove version information in the output file and directory. The third options excludes all external files, such as standard library and Boost library. The fourth option excludes the files in the `tests` directory, i.e. the Catch related files. The last option strips the parent part of the build directory from the reports.
+The first two options remove version information in the output file and directory. The third option excludes all external files, such as standard library and Boost library. The fourth option excludes the files in the `tests` directory, i.e. the Catch related files. The last option strips the parent part of the build directory from the reports.
 
 Then run:
 
