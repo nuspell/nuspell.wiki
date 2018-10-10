@@ -106,12 +106,12 @@ See also TODO and TODO for more information on dictionaries.
 
 Below is contact information of all import users of Hunspell's API.
 
-Organisation | Products                                        | Contact | Email
--------------|-------------------------------------------------|---------|------
-Mozilla      | Firefox, Thunderbird, SeaMonkey, ChatZilla, …   | TODO    | TODO
-Google       | Chrome, Chromium, …                             | TODO    | TODO
-LibreOffice  | Writer, Calc, Impress, …                        | TODO    | TODO
-Adobe        | Photoshop, Illustrator, InDesign, FrameMaker, … | TODO    | TODO
+Organisation | Products
+-------------|-------------------------------------------------
+Mozilla      | Firefox, Thunderbird, SeaMonkey, ChatZilla, …   
+Google       | Chrome, Chromium, …                             
+LibreOffice  | Writer, Calc, Impress, …                        
+Adobe        | Photoshop, Illustrator, InDesign, FrameMaker, … 
 
 
 # 4 Word list contacts
