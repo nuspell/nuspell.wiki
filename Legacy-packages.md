@@ -5,6 +5,8 @@ This is an overview of legacy Myspell packages
     apt-cache search myspell|grep -i ^mynspell-|awk '{print $1}'|sort
     apt-cache search hunspell|grep -i ^hunspell-|awk '{print $1}'|sort
 
+The links on the numbers and dagger symbols below navigate to issues regarding the specific packages.
+
 | Language | Myspell package | Hunspell package |
 |----------|---------|----------|
 | ✓ Afrikaans | `myspell-af` dummy trans. | `hunspell-af` |
