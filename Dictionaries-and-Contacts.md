@@ -99,8 +99,6 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | uz\_UZ          |                                                      |                                       |
 | vi\_VN          | https://github.com/1ec5/hunspell-vi                  | capiscuas@gmail.com, mxn@zoomtown.com |
 
-See also TODO and TODO for more information on dictionaries.
-
 
 # 3 API users contacts
 
@@ -144,12 +142,6 @@ Debian | Upstream | Email | Issues | Ubuntu
 [wswedish](https://packages.debian.org/stable/wswedish)                   |                                                     |                                   | [901236](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901236) | [swedish](https://launchpad.net/ubuntu/+source/swedish)
 [wswiss](https://packages.debian.org/stable/wswiss)                       |                                                     |                                   | [901388](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901388) | [igerman98](https://launchpad.net/ubuntu/+source/igerman98)
 [wukrainian](https://packages.debian.org/stable/wukrainian)               |                                                     |                                   | OKAY | [ispell-uk](https://launchpad.net/ubuntu/+source/ispell-uk)
-
-TODO:
-* k@kevina.org / kevina@gnu.org ?
-* radnev@yahoo.com / radnev@users.sourceforge.net ?
-* thijs@debian.org / kurt@roeckx.be ?
-* pcl@ox.ac.uk / nico@debian.org ?
 
 
 # 5 Reported issues
