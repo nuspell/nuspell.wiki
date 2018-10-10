@@ -18,6 +18,7 @@ The goals for version 2 are:
 * Code readability and maintainability has become problematic in v1. For v2 only modern C++ 11/14 will be used. Public C interface will be still provided.
     * The modernization of the code will also improve security (less pointers, more standard library objects). Modern C++ 11 and C++ 14 with constraint like those [noted bellow](#technical-goals) will lead to a very secure code.
 * Performance will be greater than any previous version. Mainly suggestions needs speed up of preferably 4x, could be achieved with multi-threaded parallelism.
+* Suggestions can be improved by using word frequencies, character frequencies and n-grams. This data can improve algorithms in the order of constructing suggestions, trying more frequently occurring characters, words or parts of first first.
 * Leaner Unicode support.
     * The public interface should accept both [UTF-16](https://en.wikipedia.org/wiki/UTF-16), [UTF-8](https://en.wikipedia.org/wiki/UTF-8) and single byte encoded strings.
     * Full [Unicode](https://en.wikipedia.org/wiki/Unicode) range should be supported. V1 supports only BMP.
