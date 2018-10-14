@@ -1,8 +1,29 @@
 **THIS IS WORK IN PROGRESS**
 
+# 1 Points of care
+
+Some personal notes. The affix file can hold a wide range of settings. For some of these settings, some point need extra attention. Most of this data is also found in the file format documentation. Here these points are summarized to quickly check if nothnig has been forgotten.
+
+Option | Remarks
+---|---
+`SET` | Use `UTF-8` in stead of `UTF8`, which is supported, see `iconv -l`. The default value is `ISO8859-1`. This only refers to the character encoding in the affix file and dictionary file, not to any input or output file for spell checking.
+`LANG` | In Hunspell, this triggered also language specific code. Nuspell uses it to set the locale. Since Nuspell's functionality is based on libraries that use the locale settings, Nuspell doesn't need its own language specific code. For I/O, a locale is generated according to the `-i` argument and the value of `LANG`. For affix and dictionary, a locale is generated  according to `SET` and `LANG`. The functioning of the locale depends on `LANG` and not the encoding. The default value is `en_US`.
+`TRY` | It is not possible to include a space character. Sorting the characters from high to low character frequency might speedup finding of suggestions. Default is an empty string.
+`WORDCHARS` | This is relevant for Hunspell for parsing. do not include a space here. This has been deprecated in Nuspell where nothing is done with this value. It is only read and stored. Default is an empty string.
+`BREAK` | Default break patters are `-`, `^-` and `-$`. The order is important. Here `^` and `$` represent begin and end of word. An underscore `_` can be used to indicate a space. Internally, after parsing the dictionary, a space is stored. This is important for unit testing. Note that `--` represents an n-dash.
+`PFX`, `SFX` | A value of `0` in the second field indicates that there are no stripping characters. Internally, this is stored as an empty string. This is important for unit testing. A value of `.` in the fourth field indicates that there is no condition, i.e. it matches any character. Normally this is a limited regex supporting characters, wildcard `.`, square braces `[` and `]` (for any of and for none of via `^`). The dash or hyphen `-` has no special meaning here.
+
+
+
+The dictionary file has the following points of attention.
+
+Option | Remarks
+---|---
+slash `/` | A slash indicated that what follows are flags. In order to use a slash in a word, escape it with a backslash first, such as `\/`
+
 *THIS IS WORK IN PROGRESS, the order is temporarily and the content needs another overhaul and to be extended a lot*
 
-# 0 TODOs
+# 4 TODOs
 
 3. investigate wordchars is used after all
 5. omit special casting letters, note dotted i for crh is not supported by boost
