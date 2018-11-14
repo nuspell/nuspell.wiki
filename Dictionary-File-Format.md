@@ -46,6 +46,11 @@ The number at the top does not have to be exact to the number of words, it can b
 
 The encoding of the `.dic` should the same as the `.aff` and as noted in the command `SET <encoding>` in the aff. If it is UTF-8, it may contain byte order mark.
 
+Note: do **not** use a slash character `/` at the end of a word when that
+word does not have any flags. This interferes with the parsing of the flags
+and results in an error.
+
+Note: do **not** use a slash character `/` in morphological fields as `po:noun / verb` will interfere with the parsing of the flags and result in an error. Also, do **not** combine in other ways such as `po:noun + verb`.
 
 # 1.2 Examples
 

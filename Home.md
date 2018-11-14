@@ -1,8 +1,7 @@
 # Using Nuspell
 
-* [[End-user manual]] (info on how to use Nuspell via GUI like LibreOffice or Firefox)
-    * [Hunspell command line tool](https://github.com/hunspell/hunspell/blob/master/docs/hunspell.1.md)
-    * [Nuspell command line tool](https://github.com/hunspell/nuspell/blob/master/docs/nuspell.1.md)
+* [Using Nuspell command line tool](/nuspell/nuspell/blob/master/docs/nuspell.1.md)
+* [[Using the software library]]
 
 # Developing Nuspell
 
@@ -21,4 +20,4 @@
 # Other Documentation
 
 Other documentation to read is:
-* [Nuspell website](http://nuspell.github.io/)
+* [README](/nuspell/nuspell/blob/master/README.md)
