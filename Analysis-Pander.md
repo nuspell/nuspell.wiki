@@ -160,3 +160,60 @@ suggestion:
 
 do we need to use https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1util.html#ad9737569d0e2d6b08885b01aba308365 in main or other places?
 
+for sorting words according to locale, use https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/collate_8cpp-example.html
+
+
+## Boost Locale and ICU for parsing
+
+To mimic https://uniseg-python.readthedocs.io/en/latest/index.html see also https://bitbucket.org/emptypage/uniseg-python/src/e4077d17d026/uniseg/?at=default use:
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1utf.html
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/boundary_8cpp-example.html
+* https://www.boost.org/doc/libs/1_68_0/libs/locale/doc/html/namespaceboost_1_1locale_1_1boundary.html
+* http://site.icu-project.org/
+
+matrix with compilers and version supported
+
+API/ABI Hunspell and Aspell
+
+Adaptatin by Enchant
+
+performance also against aspell
+
+functionality also against microsoft
+
+Google Summer of Code
+
+aff_data warnings and errors refer to line number, but not to filename, this is confusing as warnings and errors from aff and dic file are reported mixed through each other.
+
+Check if max word length (shrink and condition for test), max recursion, etc can be lowered by using test data
+
+Add @throws when 2.0 is final
+
+Automatically sort TRY, REP etc. by char frequency from dict file for faster and improved suggestions.
+
+Purge TRY string from recurring characters to improve speed of suggestions
+
+Potential funding organisations are:
+* [Adobe](https://www.adobe.com/about-adobe/sponsorship.html) (and in [Dutch](https://www.adobe.com/about-adobe/sponsorship.html)) and [Matching Grants](https://www.adobe.com/corporate-responsibility/community/matching-grants.html)
+* [Mozilla](https://wiki.mozilla.org/MOSS)
+* [Apple](https://developer.apple.com/)
+* [Google](https://opensource.google.com/docs/growing/funding/)
+* [Opera](https://www.operasoftware.com/press/contact)
+* [The Document Foundation](https://www.documentfoundation.org/contacts/get-in-touch/) for LibreOffice
+* [Canonical](https://community.ubuntu.com/t/ubuntu-donations-funding/29) for Ubuntu
+
+* language bindings: TODO move to Wikipedia
+    * [AndroidHunspellService](https://github.com/mweimerskirch/AndroidHunspellService) (for Android, based on the Chromium fork of Hunspell)
+    * [Enchant](http://www.abisource.com/enchant/) (Generic spelling library from the Abiword project)
+    * [XSpell](http://sourceforge.net/projects/openxspell/) (macOS port, but Hunspell is part of the macOS from version 10.6 (Snow Leopard), and now it is enough to place the Hunspell dictionary files into ~/Library/Spelling or /Library/Spelling for spell checking)
+    * [Delphi](http://downloads.sourceforge.net/hunspell/delphi.zip)
+    * Java ([JNA](http://dion.swamp.dk/hunspell.html), [JNI](http://tkltrans.sourceforge.net/magyar/huncheck.tar.gz) and [Lucene](https://www.programcreek.com/java-api-examples/index.php?api=org.apache.lucene.analysis.hunspell.Dictionary))
+    * [Perl](http://search.cpan.org/~eleonora/text_hunspell_1.2/Hunspell.pm)
+    * [.NET](http://nhunspell.sourceforge.net/)
+    * [.NET Standard](https://github.com/aarondandy/WeCantSpell.Hunspell)
+    * [Python](https://pypi.python.org/pypi/org.keyphrene)
+    * Ruby ([1](http://rubyforge.org/projects/ruby-hunspell/), [2](http://rubyforge.org/projects/hunspell), [3](http://rubygems.org/gems/hunspell-ffi))
+    * [UNO](http://downloads.sourceforge.net/hunspell/hunspell_UNO_1.2.tar.gz)
+    * [RichEdit](http://sourceforge.net/projects/hunspell/files/Misc/RichEdit/).
+
+
