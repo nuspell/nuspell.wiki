@@ -143,6 +143,6 @@ In order to exclude parts of a source file, use the following comments around th
 
 * Boost (C++ libraries)
     * https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
-    * http://www.boost.org/doc/libs/1_66_0/
-    * http://www.boost.org/doc/libs/1_66_0/libs/locale/
-    * http://www.boost.org/doc/libs/1_66_0/doc/html/string_algo/
+    * http://www.boost.org/doc/libs/1_68_0/
+    * http://www.boost.org/doc/libs/1_68_0/libs/locale/
+    * http://www.boost.org/doc/libs/1_68_0/doc/html/string_algo/
