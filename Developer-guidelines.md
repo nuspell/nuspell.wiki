@@ -2,8 +2,8 @@
 
 * We should USE C++ standard library facilities as much as possible.
 * We should AVOID C style code and C standard library as much as possible.
-* Simply put, use `vector, string, map, unordered_map` instead `char *`,
-  `mallocs`, custom written hash-tables etc.
+* Simply put, use std::vector, std::string, etc. instead `char *`,
+  `mallocs`, etc.
     * `malloc()` makes sense only if later `realloc()` has to be used.
 * Manual dynamic allocation is forbidden (no `new` and `malloc`), unless you
   can give formal proof that the allocation is always properly freed.
@@ -21,20 +21,17 @@
 Code formatting is based on the Linux kernel style with small modifications.
 That means
 
-    * indent with tabs
-    * 1 tab = 8 spaces.
-    * align with spaces
-    * mostly K&R braces (see bellow)
-    * 80 characters per line.
-
-The differences are:
-
-* Stroustrup brace style (new line after `else`)
+* indent with tabs
+* 1 tab = 8 spaces
+* align with spaces
+* Stroustrup brace style. Linux kernel is K&R, Stroustrup is very similar
+  to K&R, it has new line after `else`. 
+* 80 characters per line.
 * Pointer and reference symbols (`*` and `&`) stick to the type, not to the
-  name.
+  name (this is different from Linux kernel style).
 
-Clang format is used to enforce this. Run `./checks/clang-format.sh` from root
-before committing.
+Clang format is used to enforce this. Run `./checks/clang-format.sh` from
+root project directory before committing.
 
 # API stability
 
@@ -52,7 +49,7 @@ pick up documentation for e.g. methods is written as is seen in the next
 trivial example:
 
     /*@
-     * Appends postfix to a word.
+     * @brief Appends postfix to a word.
      *
      * @param word the word to which append the postfix.
      * @param posfix the postfix to append to the word.
@@ -63,7 +60,7 @@ trivial example:
             return word.append(postfix);
     }
 
-Doxygen can be installed on Linux with `sudo apt-get install doxygen`.
+Doxygen can be installed on Linux with `sudo apt install doxygen`.
 Simply run in the root directory of this project `doxygen` and it will generate
 documentation in `doxygen/html`.This can be viewed by opening in a web browser
 `doxygen/html/index.html`.
