@@ -167,7 +167,7 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  |  | ~~[#3219 hunspell-gd: Improvements for Gaelic spell checker](http://www.foramnagaidhlig.net/foram/viewtopic.php?f=28&t=3219)~~ |
 |  |  |  | ~~[#729 Improvements for French spell checker in Hunspell](https://www.dicollecte.org/thread.php?prj=fr&t=729)~~ |
 |  |  |  | ~~[#576 Hungarian:  Parameters for COMPOUNDWORDMAX](https://github.com/hunspell/hunspell/issues/576)~~ |
-|  |  | [#118343 Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343) |  |
+|  |  | ~~[#118343 Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343)~~ |  |
 |  |  | [#118344 No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
 | | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
 | | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
