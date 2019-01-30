@@ -216,4 +216,4 @@ Potential funding organisations are:
     * [UNO](http://downloads.sourceforge.net/hunspell/hunspell_UNO_1.2.tar.gz)
     * [RichEdit](http://sourceforge.net/projects/hunspell/files/Misc/RichEdit/).
 
-
+Try improved restoring capitalization with PHONE
