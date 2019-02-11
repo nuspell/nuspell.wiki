@@ -1,0 +1,1 @@
+Code of conduct is a set of rules concerning the social behavior in a group. All contributors to Nuspell should follow the [GitHub community guidelines](https://help.github.com/articles/github-community-guidelines/).
