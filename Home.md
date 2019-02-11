@@ -8,7 +8,7 @@
 * [[Casual contributor guidelines]]
 * [[Developer guidelines]]
 * [[IDE Setup]]
-* [[Version 2 Specification]]
+* [[Code of Conduct]]
 
 # Dictionary Maintenance
 
