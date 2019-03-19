@@ -18,22 +18,27 @@ https://packages.debian.org/search?keywords=nuspell
 https://tracker.debian.org/pkg/hunspell
 
 
-### 1.3 Fedora
+### 1.3 Arch Linux
+
+https://aur.archlinux.org/packages/?K=nuspell thanks to [ariasuni](https://github.com/ariasuni)
+
+
+### 1.4 Fedora
 
 https://apps.fedoraproject.org/packages/s/nuspell
 
 
-### 1.4 Red Hat
+### 1.5 Red Hat
 
 https://access.redhat.com/search/#/?q=nuspell
 
 
-### 1.5 openSUSE
+### 1.6 openSUSE
 
 https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 
-### 1.6 Gentoo
+### 1.7 Gentoo
 
 https://packages.gentoo.org/packages/search?q=nuspell
 
