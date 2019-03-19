@@ -22,6 +22,8 @@ https://tracker.debian.org/pkg/hunspell
 
 https://aur.archlinux.org/packages/?K=nuspell thanks to [ariasuni](https://github.com/ariasuni)
 
+https://archlinux.org/packages/?q=nuspell
+
 
 ### 1.4 Fedora
 
