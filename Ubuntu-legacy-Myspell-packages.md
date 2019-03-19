@@ -83,7 +83,7 @@ The links on the numbers and dagger symbols below navigate to issues regarding t
 | Northern Sotho | `myspell-ns` |  |
 | Occitan |  | `hunspell-oc` |
 | Polish | `myspell-pl` dummy trans. ~~[898749](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898749)~~ | `hunspell-pl` |
-| Portuguese | `myspell-pt`[‡](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898756) |  |
+| Portuguese | `myspell-pt`~~[‡](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898756)~~ |  |
 | Brazilian Portuguese | `myspell-pt-br`† | `hunspell-pt-br` |
 | Portuguese | `myspell-pt-pt`† | `hunspell-pt-pt` |
 | ✓ Romanian |  | `hunspell-ro` |
