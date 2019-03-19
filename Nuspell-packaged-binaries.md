@@ -4,18 +4,18 @@ This page offers a way to quickly see which version of Nuspell is been ported to
 ## 1 Linux
 
 
-### 1.1 Ubuntu
-
-https://launchpad.net/ubuntu/+source/nuspell
-
-https://packages.ubuntu.com/search?keywords=nuspell
-
-
-### 1.2 Debian
+### 1.1 Debian
 
 https://packages.debian.org/search?keywords=nuspell
 
 https://tracker.debian.org/pkg/hunspell
+
+
+### 1.2 Ubuntu
+
+https://launchpad.net/ubuntu/+source/nuspell
+
+https://packages.ubuntu.com/search?keywords=nuspell
 
 
 ### 1.3 Arch Linux
