@@ -59,6 +59,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | eu              |                                                      |                                       |
 | fo              | http://fo.speling.org                                | jacob@flug.fo                         |
 | fr              | https://www.dicollecte.org/home.php?prj=fr           | [Olivier R.](mailto:dicollecte@free.fr) |
+| fy\_NL          | https://taalweb.frl/downloads                        | [Fryske Akademy](https://fryske-akademy.nl) |
 | gd\_GB          |                                                      | kscanne@gmail.com                     |
 | gl\_ES          | https://github.com/meixome/hunspell-gl               |                                       |
 | gu\_IN          | http://www.utkarsh.org/dictionary                    | [Kartik Mistry](mailto:kartik.mistry@gmail.com) |
