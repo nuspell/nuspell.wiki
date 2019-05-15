@@ -30,8 +30,8 @@ That means
 * Pointer and reference symbols (`*` and `&`) stick to the type, not to the
   name (this is different from Linux kernel style).
 
-Clang format is used to enforce this. Run `./checks/clang-format.sh` from
-root project directory before committing.
+Clang format is used to enforce this. Run `./clang-format.sh` in the
+relevant source directories before committing.
 
 # API stability
 
