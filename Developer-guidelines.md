@@ -1,7 +1,7 @@
 # Code style
 
-* We should USE C++ standard library facilities as much as possible.
-* We should AVOID C style code and C standard library as much as possible.
+* Use C++ standard library facilities as much as possible.
+* Avoid C style code and C standard library as much as possible.
 * Simply put, use std::vector, std::string, etc. instead `char *`,
   `mallocs`, etc.
     * `malloc()` makes sense only if later `realloc()` has to be used.
@@ -15,6 +15,15 @@
 * Code size should be at least two times smaller than old Hunspell code.
   Maintainability/readability must be easier.
 * Use pure functional methods (same input same output) where appropriate.
+* Use iterator arithmetic and/or subscript operator instead of pointer arithmetic,
+  and get the pointers at last minute when pointer are required.
+  Debug builds can catch errors easily.
+
+<!-- end list -->
+
+    string s = "abcd";
+    auto ptr1 = &s[i];         // good
+    auto ptr2 = s.c_str() + i; // bad
 
 # Code formatting
 
@@ -73,55 +82,6 @@ documentation in `doxygen/html`.This can be viewed by opening in a web browser
     * re-run it
 * [Sourcetrail](https://www.sourcetrail.com) is a handy tool to analyze the code
   of version 1.
-
-# Exceptions
-
-At the moment the following exceptions are thrown in Nuspell:
-
-| Exception | Usage |
-|-----------|-------|
-| [std::ios_base::failure](http://www.cplusplus.com/reference/ios/ios_base/failure/) | when paths or files cannot be found, e.g. affix or dictionary file |
-
-The description of an exception in a *what* should be a short description in English. This sentence does not start with a capital and does not end with a period. Preferably, the message is without any dynamic values or dynamic text. This format is also used by the standard library and is suitable for concatenation. Note that warnings and errors (printed to standard output) do begin with a capital and end with a period.
-
-# Unit tests
-
-All essential code can be developed and tested with unit testing. Unit tests are found in `tests/*_test.cxx` and are using the [Catch](https://github.com/catchorg/Catch2) test framework. Tests can be run with `make check` in the top-level or `tests` directory.
-
-Additionally, the unit tests can be triggered by running `./ch.catch` in the `tests` directory. When this executable has been made in a debug build, it can also be used to debug the unit tests and the code  the tests are calling.
-
-If the version of Catch needs to be increased, see the line defining `catch_url` in `tests/Makefile.am`.
-
-# Test coverage
-
-It is also possible to report on the code coverage from the perspective of the unit tests (`tests/*_test.cxx`) and the command line tests (`v1cmdline/*.{aff|dic|good|wrong|sug}). This helps to indicate which lines of code have not been covered by existing tests. A developer can generate a report in the following way.
-
-In the top-level `Makefile.am`, add the following lines:
-
-    @CODE_COVERAGE_RULES@
-    CODE_COVERAGE_OUTPUT_FILE = coverage.info
-    CODE_COVERAGE_OUTPUT_DIRECTORY = coverage
-    CODE_COVERAGE_LCOV_OPTIONS = --no-external
-    CODE_COVERAGE_IGNORE_PATTERN = "*.hpp" "*_test.cxx"
-    CODE_COVERAGE_GENHTML_OPTIONS = --prefix $(abs_top_builddir)
-
-The first two options remove version information in the output file and directory. The third option excludes all external files, such as standard library and Boost library. The fourth option excludes the files in the `tests` directory, i.e. the Catch related files. The last option strips the parent part of the build directory from the reports.
-
-Then run:
-
-    ./configure CXXFLAGS='-g -O0 -Wall -Wextra -Werror' --enable-code-coverage
-    make -j clean
-    make -j
-    make -j check
-    make -j code-coverage-capture
-
-The local URL containing the code coverage report will be listed at the end of the output of the command for code coverage capture, e.g. `file:///home/username/workspace/nuspell/coverage/index.html`.
-
-In order to exclude parts of a source file, use the following comments around the code that should be skipped in code coverage reporting:
-
-    // LCOV_EXCL_START
-    ...
-    // LCOV_EXCL_STOP
 
 # C++ Resources
 
