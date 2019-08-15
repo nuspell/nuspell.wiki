@@ -4,9 +4,9 @@ This page documents development Nuspell integration in Enchant on Ubuntu **and i
 
 In order to develop in Enchant on the Nuspell provider, do the following steps. Install required packages with
 
-    sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev aspell-en hunspell-en automake autoconf pkg-config libtool g++-7 git
+    sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev libunittest++2 aspell-en hunspell-en-us automake autoconf pkg-config libtool g++-7 git aspell hunspell libltdl-dev
 
-(Note: Enchant buils with g++ 5 and 6 at the moment. Building with 7 works but gives warnings. Need to discuss with Enchant developers what their plans are.)
+Note that library versions might have increased meantime. (Note: Enchant buils with g++ 5 and 6 at the moment. Building with 7 works but gives warnings. Need to discuss with Enchant developers what their plans are.)
 
 Install Nuspell development files with
 
@@ -30,12 +30,29 @@ Deinstall Ubuntu's Enchant packages with
     dpkg -l|grep enchant
     sudo dpkg -P --force-all enchant libenchant-dev libenchant-voikko libenchant1c2a
 
+Note that this might make `apt-get` complain about unmet dependencies.
+
+Check that no rogue installations exist
+
+    find /usr -name '*enchant*'
+
 Fork Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization and clone it with
 
-    git clone https://github.com/nuspell/enchant
+    git clone https://github.com/nuspell/enchant.git
+    cd enchant
 
 Set upstream repo with
 
-    cd enchant
     git remote add upstream https://github.com/AbiWord/enchant.git
 
+If needed, checkout the commit to start from, e.g. the latest upstream commit
+
+    git checkout 375c81ce5258f7c03e03d228f946ba10ca8c6e49
+
+Build Enchant with
+
+    ./bootstrap
+    ./configure --enable-relocatable --prefix=/usr
+    make
+    make check
+    sudo make install
