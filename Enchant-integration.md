@@ -6,7 +6,7 @@ In order to develop in Enchant on the Nuspell provider, do the following steps. 
 
     sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev libunittest++2 aspell-en hunspell-en-us automake autoconf pkg-config libtool g++-7 git aspell hunspell libltdl-dev
 
-Note that library versions might have increased meantime. (Note: Enchant buils with g++ 5 and 6 at the moment. Building with 7 works but gives warnings. Need to discuss with Enchant developers what their plans are.)
+Note that library versions might have increased meantime. (Note: Enchant buils with g++ 5 and 6 at the moment. Building with 7 and 8 works but gives warnings. Need to discuss with Enchant developers what their plans are.)
 
 Install Nuspell development files with
 
@@ -22,6 +22,8 @@ but if this is not yet available, install with
     cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
+
+**Internet connection needed for `cmake` as it needs to pull Catch2 submodule1**
 
 (Note: running `ctest` needs to get added.)
 
@@ -56,3 +58,5 @@ Build Enchant with
     make
     make check
     sudo make install
+
+**Internet connection needed for `./bootstrap` as it needs to pull Catch2 submodule1**
