@@ -23,7 +23,7 @@ but if this is not yet available, install with
     make
     sudo make install
 
-**Internet connection needed for `cmake` as it needs to pull Catch2 submodule1**
+**Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
 (Note: running `ctest` needs to get added.)
 
@@ -59,4 +59,4 @@ Build Enchant with
     make check
     sudo make install
 
-**Internet connection needed for `./bootstrap` as it needs to pull Catch2 submodule1**
+**Internet connection needed for `./bootstrap` as it needs to pull gnulib submodule!**
