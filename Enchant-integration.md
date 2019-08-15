@@ -1,4 +1,4 @@
-This page documents development Nuspell integration in Enchant on Ubuntu
+This page documents development Nuspell integration in Enchant on Ubuntu **and is currently under development**
 
 ## Preparation
 
@@ -23,17 +23,19 @@ but if this is not yet available, install with
     make
     sudo make install
 
+(Note: running `ctest` needs to get added.)
+
 Deinstall Ubuntu's Enchant packages with 
 
     dpkg -l|grep enchant
     sudo dpkg -P --force-all enchant libenchant-dev libenchant-voikko libenchant1c2a
 
-Fork Enchant repo on https://github.com/AbiWord/enchant and clone it with
+Fork Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization and clone it with
 
-    git clone https://github.com/AbiWord/enchant`
+    git clone https://github.com/nuspell/enchant
 
 Set upstream repo with
 
     cd enchant
-    git remote add upstream https://github.com/AbiWord/enchant.git`
+    git remote add upstream https://github.com/AbiWord/enchant.git
 
