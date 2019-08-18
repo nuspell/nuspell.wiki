@@ -25,7 +25,11 @@ but if this is not yet available, install with
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
-(Note: running `ctest` needs to get added.)
+(Note: running `ctest` only works in a git clone at the moment, not in a build in a taball.)
+
+Building with a specific version of the compiler can be done with e.g.
+
+    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
 
 Deinstall Ubuntu's Enchant packages with 
 
@@ -61,6 +65,8 @@ Build Enchant with
 
 **Internet connection needed for `./bootstrap` as it needs to pull gnulib submodule!**
 
+Now is the moment to make the needed changes.
+
 Adding support for Nuspell results in changes in the following files:
 * `.travis.yml`
 * `AUTHORS`
@@ -76,7 +82,12 @@ Adding support for Nuspell results in changes in the following files:
 * `src/enchant.ordering`
 * `tests/broker/enchant_broker_set_ordering_tests.cpp`
 
+These changes can be committed to git and pushed to the fork repo.
+
 Note that the building process itself results in changes in the following files:
 * `gnulib`
 * `m4/gnulib-cache.m4`
 * `tests/.gitignore`
+
+These files might need to be updated upstream or get ignored in a certain way.
+
