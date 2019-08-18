@@ -60,3 +60,23 @@ Build Enchant with
     sudo make install
 
 **Internet connection needed for `./bootstrap` as it needs to pull gnulib submodule!**
+
+Adding support for Nuspell results in changes in the following files:
+* `.travis.yml`
+* `AUTHORS`
+* `NEWS`
+* `README`
+* `build-aux/appveyor-install.sh`
+* `configure.ac`
+* `index.html`
+* `providers/Makefile.am`
+* `providers/enchant_nuspell.cpp` (new file)
+* `src/enchant.1.in`
+* `src/enchant.h`
+* `src/enchant.ordering`
+* `tests/broker/enchant_broker_set_ordering_tests.cpp`
+
+Note that the building process itself results in changes in the following files:
+* `gnulib`
+* `m4/gnulib-cache.m4`
+* `tests/.gitignore`
