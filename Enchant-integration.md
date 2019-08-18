@@ -50,7 +50,7 @@ Check that no rogue installations exist
     find /usr -name '*enchant*'
 
 
-# Fork Enhant
+## Fork Enhant
 
 Fork Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization and clone it with
 
@@ -66,7 +66,7 @@ If needed, checkout the commit to start from, e.g. the latest upstream commit
     git checkout 375c81ce5258f7c03e03d228f946ba10ca8c6e49
 
 
-# Build and test Enchant
+## Build and test Enchant
 
 Build Enchant with
 
@@ -112,3 +112,15 @@ Note that the building process itself results in changes in the following files:
 
 These files might need to be updated upstream or get ignored in a certain way.
 
+
+## Restoring system
+
+Go to the Enchant directory and run
+
+    sudo make uninstall
+
+CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`.
+
+Reinstall Enchant with
+
+    sudo apt-get install enchant libenchant-dev libenchant1c2a
