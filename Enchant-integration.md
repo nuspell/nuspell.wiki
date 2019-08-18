@@ -1,6 +1,6 @@
 This page documents development Nuspell integration in Enchant on Ubuntu **and is currently under development**
 
-## Preparation
+## Build and install Nuspell
 
 In order to develop in Enchant on the Nuspell provider, do the following steps. Install required packages with
 
@@ -31,6 +31,13 @@ Building with a specific version of the compiler can be done with e.g.
 
     cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
 
+or
+
+    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON  -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
+
+
+## Deinstall Enchant
+
 Deinstall Ubuntu's Enchant packages with 
 
     dpkg -l|grep enchant
@@ -41,6 +48,9 @@ Note that this might make `apt-get` complain about unmet dependencies.
 Check that no rogue installations exist
 
     find /usr -name '*enchant*'
+
+
+# Fork Enhant
 
 Fork Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization and clone it with
 
@@ -55,6 +65,9 @@ If needed, checkout the commit to start from, e.g. the latest upstream commit
 
     git checkout 375c81ce5258f7c03e03d228f946ba10ca8c6e49
 
+
+# Build and test Enchant
+
 Build Enchant with
 
     ./bootstrap
@@ -65,7 +78,15 @@ Build Enchant with
 
 **Internet connection needed for `./bootstrap` as it needs to pull gnulib submodule!**
 
-Now is the moment to make the needed changes.
+Also test Enchant manually by running
+
+    enchant-2 -l
+    enchant-lsmod-2 -list-dicts
+
+
+## Development
+
+Now is the moment to make the needed changes. Use the build and test from above to see if all development was done properly.
 
 Adding support for Nuspell results in changes in the following files:
 * `.travis.yml`
