@@ -22,7 +22,7 @@ but if this is not yet available, install with
     cd nuspell-2.3.0
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
+    cmake -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
     sudo ldconfig
@@ -30,17 +30,15 @@ but if this is not yet available, install with
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
-Note: not using `-DCMAKE_INSTALL_PREFIX=/usr` will give problems relocating/lining with Enchant later on.
-
 (Note: running `ctest` only works in a git clone at the moment, not in a build in a taball.)
 
 Building with a specific version of the compiler can be done with e.g.
 
-    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
+    cmake -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
 
 or
 
-    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON  -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
+    cmake -DBUILD_SHARED_LIBS=ON  -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
 
 
 ## Deinstall Enchant
