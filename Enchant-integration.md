@@ -1,4 +1,4 @@
-This page documents development Nuspell integration in Enchant on Ubuntu **and is currently under development**
+This page documents development of Nuspell integration in Enchant on Ubuntu 18.04 LTS and 19.04.
 
 ## Build and install Nuspell
 
