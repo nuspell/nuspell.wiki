@@ -12,7 +12,11 @@ https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://g
 
 ## 2 Linux
 
+![](https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg)
+
 ### 2.1 Debian
+
+![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Debian-OpenLogo.svg)
 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921
 
@@ -21,6 +25,8 @@ https://packages.debian.org/search?keywords=nuspell
 https://tracker.debian.org/pkg/hunspell
 
 ### 2.2 Ubuntu
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo-ubuntu_no%28r%29-black_orange-hex.svg)
 
 https://launchpad.net/ubuntu/+source/nuspell
 
