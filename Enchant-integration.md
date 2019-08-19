@@ -50,19 +50,12 @@ Check that no rogue installations exist
 
 ## Fork Enhant
 
-Fork Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization and clone it with
+If a fork does not exist yet at https://github.com/nuspell/enchant , create a fork of the Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization.
+
+Then clone it with
 
     git clone https://github.com/nuspell/enchant.git
     cd enchant
-
-Set upstream repo with
-
-    git remote add upstream https://github.com/AbiWord/enchant.git
-
-If needed, checkout the commit to start from, e.g. the latest upstream commit
-
-    git checkout 375c81ce5258f7c03e03d228f946ba10ca8c6e49
-
 
 ## Build and test Enchant
 
@@ -82,9 +75,7 @@ Build Enchant with
 
 Also test Enchant manually by running
 
-    enchant-2 -l
     enchant-lsmod-2 -list-dicts
-
 
 ## Development
 
