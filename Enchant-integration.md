@@ -8,6 +8,8 @@ Check that no rogue installations exist
 
     find /usr -name '*nuspell*'
 
+If any installations of Nuspell are manually removed, make sure to also do `sudo ldconfig`.
+
 Install Nuspell development files with
 
     sudo apt-get install libnuspell-dev
@@ -26,6 +28,8 @@ but if this is not yet available, install with
     cd ../..
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
+
+Note: not using `-DCMAKE_INSTALL_PREFIX=/usr` will give problems with Enchant later on.
 
 (Note: running `ctest` only works in a git clone at the moment, not in a build in a taball.)
 
@@ -51,6 +55,7 @@ Check that no rogue installations exist
 
     find /usr -name '*enchant*'
 
+If any installations of Enchant are manually removed, make sure to also do `sudo ldconfig`.
 
 ## Fork Enhant
 
