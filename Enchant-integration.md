@@ -4,7 +4,7 @@ This page documents development Nuspell integration in Enchant on Ubuntu **and i
 
 In order to develop in Enchant on the Nuspell provider, do the following steps. Install required packages with
 
-    sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev libunittest++2 aspell-en hunspell-en-us automake autoconf pkg-config libtool g++-7 git aspell hunspell libltdl-dev
+    sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev libunittest++2 aspell-en hunspell-en-us automake autoconf pkg-config libtool g++ git aspell hunspell libltdl-dev ronn
 
 Note that library versions might have increased meantime. (Note: Enchant buils with g++ 5 and 6 at the moment. Building with 7 and 8 works but gives warnings. Need to discuss with Enchant developers what their plans are.)
 
