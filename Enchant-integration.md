@@ -10,7 +10,7 @@ Install Nuspell development files with
 
 but if this is not yet available, install with
 
-    sudo apt-get install git libboost-locale-dev libicu-dev cmake g++ ronn
+    sudo apt-get install git g++ cmake libboost-locale-dev libicu-dev
     wget https://github.com/nuspell/nuspell/archive/v2.3.0.tar.gz
     tar xf v2.3.0.tar.gz
     cd nuspell-2.3.0
@@ -67,7 +67,7 @@ If needed, checkout the commit to start from, e.g. the latest upstream commit
 
 Install needed packages with
 
-    sudo apt-get install libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev libunittest++2 aspell-en hunspell-en-us automake autoconf pkg-config libtool g++ git aspell hunspell libltdl-dev m4
+    sudo apt-get install git g++ automake autoconf pkg-config libtool m4 libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev
 
 Build Enchant with
 
