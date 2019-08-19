@@ -29,7 +29,7 @@ but if this is not yet available, install with
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
-Note: not using `-DCMAKE_INSTALL_PREFIX=/usr` will give problems with Enchant later on.
+Note: not using `-DCMAKE_INSTALL_PREFIX=/usr` will give problems relocating/lining with Enchant later on.
 
 (Note: running `ctest` only works in a git clone at the moment, not in a build in a taball.)
 
