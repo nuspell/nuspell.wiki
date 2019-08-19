@@ -20,7 +20,7 @@ but if this is not yet available, install with
     cd nuspell-2.3.0
     mkdir build
     cd build
-    cmake -DBUILD_SHARED_LIBS=ON ..
+    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
     cd ../..
