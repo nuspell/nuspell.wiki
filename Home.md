@@ -21,3 +21,17 @@
 
 Other documentation to read is:
 * [README](/nuspell/nuspell/blob/master/README.md)
+
+# Social Media
+
+Nuspell can be found on the following social media
+* [Mastodon](https://fosstodon.org/@nuspell)
+* [Twitter](https://twitter.com/nuspell1)
+* [Facebook](https://facebook.com/nuspell)
+* [GitHub](https://github.com/nuspell/nuspell)
+* [Nuspell](https://nuspell.github.io)
+
+Temporarily unused are:
+* [Reddit](https://reddit.com/r/nuspell)
+* [Instagram](https://instagram.com/nuspell)
+* [Pinterest](https://pinterest.com/nuspell)
