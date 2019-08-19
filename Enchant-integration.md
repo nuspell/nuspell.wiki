@@ -4,6 +4,10 @@ This page documents development of Nuspell integration in Enchant on Ubuntu 18.0
 
 In order to develop in Enchant on the Nuspell provider, do the following steps.
 
+Check that no rogue installations exist
+
+    find /usr -name '*nuspell*'
+
 Install Nuspell development files with
 
     sudo apt-get install libnuspell-dev
@@ -16,7 +20,7 @@ but if this is not yet available, install with
     cd nuspell-2.3.0
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
+    cmake -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
     cd ../..
@@ -66,7 +70,7 @@ Install needed packages with
 Build Enchant with
 
     ./bootstrap
-    ./configure --enable-relocatable --prefix=/usr
+    ./configure --enable-relocatable
     make
     make check
     sudo make install
