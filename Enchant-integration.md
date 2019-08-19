@@ -19,6 +19,7 @@ but if this is not yet available, install with
     cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
+    cd ../..
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
