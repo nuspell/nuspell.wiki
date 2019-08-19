@@ -106,6 +106,7 @@ Adding support for Nuspell results in changes in the following files:
 * `index.html`
 * `providers/Makefile.am`
 * `providers/enchant_nuspell.cpp` (new file)
+* `providers/enchant_hunspell.cpp`
 * `src/enchant.1.in`
 * `src/enchant.h`
 * `src/enchant.ordering`
@@ -120,14 +121,13 @@ Note that the building process itself results in changes in the following files:
 
 These files might need to be updated upstream or get ignored in a certain way.
 
-
 ## Restoring system
 
 Go to the Enchant directory and run
 
     sudo make uninstall
 
-CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`.
+CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`. Make sure to do `sudo ldconfig` afterwards again.
 
 Reinstall Enchant with
 
