@@ -40,6 +40,11 @@ or
 
     cmake -DBUILD_SHARED_LIBS=ON  -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
 
+Tests should be done with
+
+    nuspell -D
+
+which reports the installed Hunspell dictionaries.
 
 ## Deinstall Enchant
 
