@@ -48,6 +48,14 @@ https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 https://packages.gentoo.org/packages/search?q=nuspell
 
+### 2.8 Void Linux
+
+https://voidlinux.org/packages/
+
+https://github.com/void-linux/void-packages/blob/master/srcpkgs/libnuspell
+
+https://github.com/void-linux/void-packages/tree/master/srcpkgs/nuspell
+
 ## 3 BSD
 
 ### 3.1 FreeBSD
