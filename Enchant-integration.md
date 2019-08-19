@@ -25,6 +25,7 @@ but if this is not yet available, install with
     cmake -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_SHARED_LIBS=ON ..
     make
     sudo make install
+    sudo ldconfig
     cd ../..
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
@@ -79,11 +80,13 @@ Build Enchant with
     make
     make check
     sudo make install
+    sudo ldconfig
 
 **Internet connection needed for `./bootstrap` as it needs to pull gnulib submodule!**
 
 Also test Enchant manually by running
 
+    enchant-lsmod-2
     enchant-lsmod-2 -list-dicts
 
 ## Development
