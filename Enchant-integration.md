@@ -111,6 +111,10 @@ Adding support for Nuspell results in changes in the following files:
 * `src/enchant.h`
 * `src/enchant.ordering`
 * `tests/broker/enchant_broker_set_ordering_tests.cpp`
+* `tests/enchant_providers/Dictionary/dictionary_suggest.cpp`
+* `Doxyfile` (new file)
+* `.gitignore`
+* `HACKING`
 
 These changes can be committed to git and pushed to the fork repo.
 
