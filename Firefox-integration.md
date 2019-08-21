@@ -4,7 +4,7 @@ This page documents development of Nuspell integration in Firefox on Ubuntu 18.0
 
 # 1 Build and install Nuspell
 
-See [[Enchant-integration#1-build-and-install-nuspell]] to install Nuspell.
+See [[Enchant integration|Enchant-integration#1-build-and-install-nuspell]] to install Nuspell.
 
 # 2 Download Firefox source packages
 
