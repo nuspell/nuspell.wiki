@@ -16,45 +16,49 @@ https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://g
 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921
 
-https://packages.debian.org/search?keywords=nuspell
+Search packages via https://packages.debian.org/search?keywords=nuspell
 
 https://tracker.debian.org/pkg/hunspell
 
+Version upgrade requests should done via `reportbug` on a Debian system
+
 ### 2.2 Ubuntu
 
-https://launchpad.net/ubuntu/+source/nuspell
+Search packages via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
 
-https://packages.ubuntu.com/search?keywords=nuspell
+Version upgrade requests should come via Debian
 
 ### 2.3 Arch Linux
 
 https://aur.archlinux.org/packages/?K=nuspell thanks to [ariasuni](https://github.com/ariasuni)
 
-https://archlinux.org/packages/?q=nuspell
+Search packages via https://archlinux.org/packages/?q=nuspell
 
 ### 2.4 Fedora
 
-https://apps.fedoraproject.org/packages/s/nuspell
+Search packages via https://apps.fedoraproject.org/packages/s/nuspell
 
 ### 2.5 Red Hat
 
-https://access.redhat.com/search/#/?q=nuspell
+Search packages via https://access.redhat.com/search/#/?q=nuspell
 
 ### 2.6 openSUSE
 
-https://software.opensuse.org/search?utf8=✓&q=nuspell
+Search packages via https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 ### 2.7 Gentoo
 
-https://packages.gentoo.org/packages/search?q=nuspell
+Search packages via https://packages.gentoo.org/packages/search?q=nuspell
 
 ### 2.8 Void Linux
 
-https://voidlinux.org/packages/
+Search packages via https://voidlinux.org/packages/
 
 https://github.com/void-linux/void-packages/blob/master/srcpkgs/libnuspell
 
 https://github.com/void-linux/void-packages/tree/master/srcpkgs/nuspell
+
+Version upgrade requests via https://github.com/void-linux/void-packages/issues
 
 ## 3 BSD
 
@@ -62,34 +66,32 @@ https://github.com/void-linux/void-packages/tree/master/srcpkgs/nuspell
 
 https://github.com/cpu82/nuspell
 
-https://www.freebsd.org/cgi/ports.cgi?query=nuspell
+Search packages via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
 
 ### 3.2 NetBSD
 
-http://pkgsrc.se/search.php?so=nuspell
+Search packages via http://pkgsrc.se/search.php?so=nuspell
 
 ### 3.3 OpenBSD
 
-http://openports.se/textproc/nuspell
-
-http://ports.su/textproc/nuspell
+Search packages via http://openports.se/textproc/nuspell and http://ports.su/textproc/nuspell
 
 ## 4 Windows
 
 ### 4.1 Cygwin
 
-https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
+Search packages via https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
 
 ## 5 MacOS
 
 ### 5.1 Homebrew
 
-https://formulae.brew.sh/formula/nuspell
+Search packages via https://formulae.brew.sh/formula/nuspell
 
 ### 5.2 MacPorts
 
-https://www.macports.org/ports.php?by=name&substr=nuspell
+Search packages via https://www.macports.org/ports.php?by=name&substr=nuspell
 
 ### 5.3 Fink
 
-http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
+Search packages via http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
