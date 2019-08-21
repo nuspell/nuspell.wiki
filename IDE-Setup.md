@@ -80,3 +80,7 @@ Alternatively, run `~/workspace/build-nuspell-Desktop-Debug/src/nuspell/nuspell 
 ## Development
 
 Before starting to change code, choose `Tools / Git / Local Repository / Branches...` and on the right side of the screen all the branches will be visible. Right click on `Local Branches` and choose `Add..` in order to add a new branch to develop in.
+
+## Settings
+
+Under `File / Sessions / Manage...` check the option `Restore last session on startup` and choose `Close`.
