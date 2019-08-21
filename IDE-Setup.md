@@ -14,7 +14,7 @@ After starting Qt Creator, go to `Help / About Plugins...` and enable `ClangForm
 
 # 4 Opening project
 
-Just open the file CMakeLists.txt
+Just open the file `CMakeLists.txt`
 
 # 5 Opening project with git integration
 
@@ -24,15 +24,15 @@ Below is a more detailed description for opening the project and setting up git 
 
 Besides installing and configuring Qt Creator as described above, install on Ubuntu also the packages `git g++ cmake libboost-locale-dev libicu-dev ronn`. To be sure that no old Qt Creator configuration files concerning Nuspell are on your systems, see the result of `find ~/.???* -name '[Qq]t*'`
 
-## Importing
+## 5.2 Importing
 
 Make sure that `/home/YOURUSERNAME/workspace/nuspell` or whatever path is relevant is not yet existing. Start QtCreator and choose `File / New File or Project...` or `Ctrl+N` and choose under `Import Project` the option `Git Clone`. For `Repository` fill out `https://github.com/nuspell/nuspell.git` and change `Path` to `/home/YOURUSERNAME/workspace`. This will clone the repository and set up the integration of it with QtCreator.
 
-## Unit tests
+## 5.3 Unit tests
 
 Test if all works by build the project with `Ctrl+B`. In bottom left of the screen under the icon `nuspell Debug`, choose `unit_test` and run the test with `Ctrl+R` or clicking on the green play icon.
 
-## Debug test
+## 5.4 Debug test
 
 Click on the left side of the screen on the icon `Projects` and choose `Run`. For the `Run configuration` choose `nuspell-bin`. Add to `Command line arguments` the value `~/workspace/nuspell/AUTHORS`.
 
@@ -42,10 +42,10 @@ Start the debugger by clicking on the green icon with the bug on in on the left 
 
 Alternatively, run `~/workspace/build-nuspell-Desktop-Debug/src/nuspell/nuspell ~/workspace/nuspell/AUTHORS` from the command line.
 
-## Development
+## 5.5 Development
 
 Before starting to change code, choose `Tools / Git / Local Repository / Branches...` and on the right side of the screen all the branches will be visible. Right click on `Local Branches` and choose `Add..` in order to add a new branch to develop in.
 
-## Settings
+## 5.6 Settings
 
 Under `File / Sessions / Manage...` check the option `Restore last session on startup` and choose `Close`.
