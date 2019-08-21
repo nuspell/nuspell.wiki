@@ -1,6 +1,42 @@
+This pages contain personal notes from Pander, one of the developers. They range from details command for setting op a development environment to ongoing analysis. This page is a constant work in progress and might help beginners gettings started with Nuspell development.
+
+# 1 Setting up IDE with git integration
+
+Below is a more detailed description for opening the project and setting up git at the same time.
+
+## 1.1 Installation
+
+Install and configuring Qt Creator as described in [[IDE Setup]]. Do not install via `apt-get` as it often lags behind a lot. Install on Ubuntu also the packages `git g++ cmake libboost-locale-dev libicu-dev ronn`. To be sure that no old Qt Creator configuration files concerning Nuspell are on your systems, see the result of `find ~/.???* -name '[Qq]t*'`
+
+## 1.2 Importing
+
+Make sure that `/home/YOURUSERNAME/workspace/nuspell` or whatever path is relevant is not yet existing. Start QtCreator and choose `File / New File or Project...` or `Ctrl+N` and choose under `Import Project` the option `Git Clone`. For `Repository` fill out `https://github.com/nuspell/nuspell.git` and change `Path` to `/home/YOURUSERNAME/workspace`. This will clone the repository and set up the integration of it with QtCreator.
+
+## 1.3 Unit tests
+
+Test if all works by build the project with `Ctrl+B`. In bottom left of the screen under the icon `nuspell Debug`, choose `unit_test` and run the test with `Ctrl+R` or clicking on the green play icon.
+
+## 1.4 Debug test
+
+Click on the left side of the screen on the icon `Projects` and choose `Run`. For the `Run configuration` choose `nuspell-bin`. Add to `Command line arguments` the value `~/workspace/nuspell/AUTHORS`.
+
+Clink on the left side on the icon `Edit` and open in the project tree the file `nuspell / src / nuspell / nuspell / dictionary.cxx`. Find the method `auto Dictionary::spell(` and set a break point on the first `if` by clicking once on the line number.
+
+Start the debugger by clicking on the green icon with the bug on in on the left side of the screen. The debugger will start and pause on the break point. Hover the mouse over the input parameter `word` en the header of the method to see what the value is or see the contents of the variables in the watch pane on the right side of the screen. With `F5` the debugger can be continued.
+
+Alternatively, run `~/workspace/build-nuspell-Desktop-Debug/src/nuspell/nuspell ~/workspace/nuspell/AUTHORS` from the command line.
+
+## 1.5 Development
+
+Before starting to change code, choose `Tools / Git / Local Repository / Branches...` and on the right side of the screen all the branches will be visible. Right click on `Local Branches` and choose `Add..` in order to add a new branch to develop in.
+
+## 1.6 Settings
+
+Under `File / Sessions / Manage...` check the option `Restore last session on startup` and choose `Close`.
+
 **THIS IS WORK IN PROGRESS**
 
-# 1 Points of care
+# 2 Points of care
 
 Some personal notes. The affix file can hold a wide range of settings. For some of these settings, some point need extra attention. Most of this data is also found in the file format documentation. Here these points are summarized to quickly check if nothnig has been forgotten.
 
