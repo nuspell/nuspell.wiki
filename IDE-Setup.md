@@ -1,63 +1,32 @@
-# Introduction
+# 1 Introduction
 
 You can use any IDE that has support for CMake. For Nuspell, [Qt Creator](https://en.wikipedia.org/wiki/Qt_Creator) is recommended. This document describes how to install and configure this IDE to develop for Nuspell.
 
-# Install and configure
+# 2 Installation
 
- 1. [Download the installer for Qt Creator](https://www.qt.io/download) by choosing "Go open source".
- 2. After downloading, open Terminal and do:
+On Ubuntu install the package `qtcreator`. For offline documentation, also install the package `qtcreator-doc`. Alternatively, [download](https://www.qt.io/download) the IDE at Qt by choosing "Open Source".
 
-        cd ~/Downloads
-        chmod +x qt-unified-linux-x64-online.run
-        ./qt-unified-linux-x64-online.run
- 3. Click next bunch of times.
- 4. Run QtCreator
- 5. Enable the plugin **ClangFormat** from the menu **Help > About Plugins...**.
- 6. Restart the IDE.
- 7. Go to **Tools > Options > C++**
- 8. Select **Format on Save**
+Note that Qt Creator stores personal configuration files in the folder `~/.config/QtProject`. When upgrading a major version of Qt Creator, this might need to be cleared if any version problems arise.
 
-Optionally:
+# 3 Configuration
 
-In order to start Qt Creator, it is useful to create a bash alias. Add to `~/.bash_aliases` the line:
+After starting Qt Creator, go to `Help / About Plugins...` and enable `ClangFormat` under the section `C++`. Choose `Close` and restart the IDE. Then, under `Tools / Options...` select the section `C++` and check `Format on Save`.
 
-    alias qtcreator='~/Qt/Tools/QtCreator/bin/qtcreator'
-
-Activate this alias by running `. ~/.bash_aliases` so that simply typing `qtcreator` will start the IDE. With completion via `qtcr[Tab][Enter]` you will have the quickest way to start it.
-
-After running Qt Creator, personal configuration files are stored in the folder `~/.config/QtProject`. If you mess things up, simply stop Qt Creator, remove that directory and start Qt Creator again and add your personal preferences again.
-
-# Opening project
+# 4 Opening project
 
 Just open the file CMakeLists.txt
 
-# NEW SECTION QtCreator with CMake and git
+# 5 Opening project with git integration
 
-**This section is under development**
+Below is a more detailed description for opening the project and setting up git at the same time.
 
-Below are detailed instructions on how to setup QtCreator and start debugging and developing.
+## 5.1 Installation
 
-## Installation
-
-Install all the packages needed to build Nuspell from the command line as is documented in [README.md](https://github.com/nuspell/nuspell/blob/master/README.md). For Ubuntu that is
-
-    sudo apt-get install git g++ cmake libboost-locale-dev libicu-dev ronn
-
-Make sure no old QtCreator settings or project files concerning Nuspell reside on your system. The following command can help with this.
-
-    find ~/.???* -name '[Qq]t*'
-
-Then, install QtCreator with
-
-    sudo apt-get install qtcreator qtcreator-doc
+Besides installing and configuring Qt Creator as described above, install on Ubuntu also the packages `git g++ cmake libboost-locale-dev libicu-dev ronn`. To be sure that no old Qt Creator configuration files concerning Nuspell are on your systems, see the result of `find ~/.???* -name '[Qq]t*'`
 
 ## Importing
 
-Make sure that `/home/YOURUSERNAME/workspace/nuspell` or whatever path is relevant is not yet existing. Start QtCreator with
-
-    qtcreator
-
-Choose `File / New File or Project...` or `Ctrl+N` and choose under `Import Project` the option `Git Clone`. For `Repository` fill out `https://github.com/nuspell/nuspell.git` and change `Path` to `/home/YOURUSERNAME/workspace`. This will clone the repository and set up the integration of it with QtCreator.
+Make sure that `/home/YOURUSERNAME/workspace/nuspell` or whatever path is relevant is not yet existing. Start QtCreator and choose `File / New File or Project...` or `Ctrl+N` and choose under `Import Project` the option `Git Clone`. For `Repository` fill out `https://github.com/nuspell/nuspell.git` and change `Path` to `/home/YOURUSERNAME/workspace`. This will clone the repository and set up the integration of it with QtCreator.
 
 ## Unit tests
 
