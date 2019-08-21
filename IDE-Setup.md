@@ -18,7 +18,7 @@ Just open the file `CMakeLists.txt`
 
 # 5 Opening project with git integration
 
-Below is a more detailed description for opening the project and setting up git at the same time.
+Below is a more detailed description for opening the project and setting up git at the same time. It is aimed at people with less experience with Qt Creator and/or Nuspell development.
 
 ## 5.1 Installation
 
