@@ -24,7 +24,7 @@ Other documentation to read is:
 
 # Social Media
 
-Nuspell can be found on the following social media
+Nuspell can be found on the following social media for announcement of releases and other news:
 * [Mastodon](https://fosstodon.org/@nuspell)
 * [Twitter](https://twitter.com/nuspell1)
 * [Facebook](https://facebook.com/nuspell)
