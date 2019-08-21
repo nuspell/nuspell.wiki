@@ -104,6 +104,8 @@ Note that the building process itself results in changes in the following files:
 
 These files might need to be updated upstream or get ignored in a certain way.
 
+Before making any pull requests, discuss with the maintainer of Enchant if these sould be split up or not.
+
 # 6 Restoring system
 
 Go to the Enchant directory and run `sudo make uninstall`. CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`. Make sure to do `sudo ldconfig` afterwards again. Then reinstall the Enchant packages `enchant libenchant-dev libenchant1c2a`.
