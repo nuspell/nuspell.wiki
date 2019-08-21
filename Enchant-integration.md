@@ -1,6 +1,6 @@
 This page documents development of Nuspell integration in Enchant on Ubuntu 18.04 LTS and 19.04.
 
-## Build and install Nuspell
+# 1 Build and install Nuspell
 
 In order to develop in Enchant on the Nuspell provider, do the following steps.
 
@@ -30,8 +30,6 @@ but if this is not yet available, install with
 
 **Internet connection needed for `cmake` as it needs to pull Catch2 submodule!**
 
-(Note: running `ctest` only works in a git clone at the moment, not in a build in a taball.)
-
 Building with a specific version of the compiler can be done with e.g.
 
     cmake -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
@@ -44,9 +42,9 @@ Tests should be done with
 
     nuspell -D
 
-which reports the installed Hunspell dictionaries.
+which reports the installed Hunspell dictionaries. The unit tests are currently not supported when installing from a tarball.
 
-## Deinstall Enchant
+# 2 Deinstall Enchant
 
 Deinstall Ubuntu's Enchant packages with 
 
@@ -61,23 +59,21 @@ Check that no rogue installations exist
 
 If any installations of Enchant are manually removed, make sure to also do `sudo ldconfig`.
 
-## Fork Enhant
-
-If a fork does not exist yet at https://github.com/nuspell/enchant , create a fork of the Enchant repo on https://github.com/AbiWord/enchant to the Nuspell organization.
-
-Then clone it with
-
-    git clone https://github.com/nuspell/enchant.git
-    cd enchant
-
-## Build and test Enchant
+# 3 Fork Enchant
 
 Install needed packages with
 
     sudo apt-get install git g++ automake autoconf pkg-config libtool m4 libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev
 
+Create a fork of the Enchant repo on https://github.com/AbiWord/enchant and clone it with
+
+    git clone https://github.com/nuspell/enchant.git
+
+# 4 Build and test Enchant
+
 Build Enchant with
 
+    cd enchant
     ./bootstrap
     ./configure --enable-relocatable
     make
@@ -92,31 +88,22 @@ Also test Enchant manually by running
     enchant-lsmod-2
     enchant-lsmod-2 -list-dicts
 
-## Development
+# 5 Development
 
 Now is the moment to make the needed changes. Use the build and test from above to see if all development was done properly.
 
-Adding support for Nuspell results in changes in the following files:
-* `.travis.yml`
-* `AUTHORS`
-* `NEWS`
-* `README`
-* `build-aux/appveyor-install.sh`
+Support for Nuspell relates mainly to the following files:
 * `configure.ac`
-* `index.html`
 * `providers/Makefile.am`
-* `providers/enchant_nuspell.cpp` (new file)
-* `providers/enchant_hunspell.cpp`
-* `src/enchant.1.in`
+* `providers/enchant_nuspell.cpp`
 * `src/enchant.h`
 * `src/enchant.ordering`
 * `tests/broker/enchant_broker_set_ordering_tests.cpp`
 * `tests/enchant_providers/Dictionary/dictionary_suggest.cpp`
-* `Doxyfile` (new file)
-* `.gitignore`
-* `HACKING`
 
-These changes can be committed to git and pushed to the fork repo.
+See also various documentation files and for CI:
+* `.travis.yml`
+* `build-aux/appveyor-install.sh`
 
 Note that the building process itself results in changes in the following files:
 * `gnulib`
@@ -125,14 +112,6 @@ Note that the building process itself results in changes in the following files:
 
 These files might need to be updated upstream or get ignored in a certain way.
 
-## Restoring system
+# 6 Restoring system
 
-Go to the Enchant directory and run
-
-    sudo make uninstall
-
-CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`. Make sure to do `sudo ldconfig` afterwards again.
-
-Reinstall Enchant with
-
-    sudo apt-get install enchant libenchant-dev libenchant1c2a
+Go to the Enchant directory and run `sudo make uninstall`. CMake does not have an uninstall target. Go to the Nuspell directory and manually remove files listed in `build/install_manifest.txt`. Make sure to do `sudo ldconfig` afterwards again. Then reinstall the Enchant packages `enchant libenchant-dev libenchant1c2a`.
