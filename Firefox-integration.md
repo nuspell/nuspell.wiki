@@ -22,6 +22,8 @@ then make sure also that the source versions are included, e.g.
     deb-src http://nl.archive.ubuntu.com/ubuntu disco-backports main restricted universe multiverse
     deb-src http://nl.archive.ubuntu.com/ubuntu disco-security main restricted universe multiverse
 
+(Make sure to have 30 GBs of free disk space before running the next commands. Aborting the last command or running out of disk space during that command can lock up dozens of GB on an EXT4 partition! Still have to find a remedy for this as the sum of disk free and disk used is less than total disk capacity according to `df`.)
+
 Then run the commands
 
     apt-get update
