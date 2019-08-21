@@ -12,25 +12,13 @@ You can use any IDE that has support for CMake. For Nuspell, [Qt Creator](https:
         ./qt-unified-linux-x64-online.run
  3. Click next bunch of times.
  4. Run QtCreator
- 5. Enable the plugin ClangFormat from the menu **Help > About Plugins...**.
+ 5. Enable the plugin ClangFormat from the menu **Help > About Plugins...**. (If the plugin is missing you are using version older than 4.9).
  6. Restart the IDE.
  7. Go to **Tools > Options > C++**
- 8. Select **Format on Save**
+ 8. Select **Format edited code on file save**
 
-Optionally:
-
-In order to start Qt Creator, it is useful to create a bash alias. Add to `~/.bash_aliases` the line:
-
-    alias qtcreator='~/Qt/Tools/QtCreator/bin/qtcreator'
-
-Activate this alias by running `. ~/.bash_aliases` so that simply typing `qtcreator` will start the IDE. With completion via `qtcr[Tab][Enter]` you will have the quickest way to start it.
-
-After running Qt Creator, personal configuration files are stored in the folder `~/.config/QtProject`. If you mess things up, simply stop Qt Creator, remove that directory and start Qt Creator again and add your personal preferences again.
+Start your IDE from the start-menu.
 
 # Opening project
 
-Just open the file CMakeLists.txt
-
-# Committing
-
-Before committing via git, make sure you run `./clang-format.sh` in `src/nuspell` and/or `tests` directories if you have made any changes to those directories.
+Just open the file `CMakeLists.txt` with the standard option under the menu **File > Open File or Project...**.
