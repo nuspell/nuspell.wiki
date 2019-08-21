@@ -4,11 +4,7 @@ This page documents development of Nuspell integration in Enchant on Ubuntu 18.0
 
 In order to develop in Enchant on the Nuspell provider, do the following steps.
 
-Check that no rogue installations exist
-
-    find /usr -name '*nuspell*'
-
-If any installations of Nuspell are manually removed, make sure to also do `sudo ldconfig`.
+Check that no rogue installations exist with `find /usr -name '*nuspell*'`. If any installations of Nuspell are manually removed, make sure to also do `sudo ldconfig`.
 
 Install Nuspell development files with
 
@@ -53,11 +49,7 @@ Deinstall Ubuntu's Enchant packages with
 
 Note that this might make `apt-get` complain about unmet dependencies.
 
-Check that no rogue installations exist
-
-    find /usr -name '*enchant*'
-
-If any installations of Enchant are manually removed, make sure to also do `sudo ldconfig`.
+Check that no rogue installations exist with `find /usr -name '*enchant*'`. If any installations of Enchant are manually removed, make sure to also do `sudo ldconfig`.
 
 # 3 Fork Enchant
 
