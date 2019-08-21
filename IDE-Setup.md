@@ -12,7 +12,7 @@ You can use any IDE that has support for CMake. For Nuspell, [Qt Creator](https:
         ./qt-unified-linux-x64-online.run
  3. Click next bunch of times.
  4. Run QtCreator
- 5. Enable the plugin ClangFormat from the menu **Help > About Plugins...**. (If the plugin is missing you are using version older than 4.9).
+ 5. Enable the plugin **ClangFormat** from the menu **Help > About Plugins...**. (If the plugin is missing, you are using version older than 4.9).
  6. Restart the IDE.
  7. Go to **Tools > Options > C++**
  8. Select **Format edited code on file save**
@@ -22,3 +22,7 @@ Start your IDE from the start-menu.
 # Opening project
 
 Just open the file `CMakeLists.txt` with the standard option under the menu **File > Open File or Project...**.
+
+# Further Documentation
+
+ For a quick guide click the menus **Help > UI Tour...**. For detailed docs about the IDE see here https://doc.qt.io/qtcreator/
