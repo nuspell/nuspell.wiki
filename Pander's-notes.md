@@ -36,7 +36,15 @@ Under `File / Sessions / Manage...` check the option `Restore last session on st
 
 **THIS IS WORK IN PROGRESS**
 
-# 2 Points of care
+# 2 Virtual machines
+
+Virtual machines can be used for development of Nuspell and Nuspell packages on other operating systems then you have available.
+
+Install the package `virtualbox-qt`. Configuration files are found in `~/.VirtualBox` in case some cleaning up is needed.
+
+Download a a virtual machine image from https://www.osboxes.org, run `virtualbox` and add the downloaded image via `Ctrl+A`.
+
+# 3 Points of care
 
 Some personal notes. The affix file can hold a wide range of settings. For some of these settings, some point need extra attention. Most of this data is also found in the file format documentation. Here these points are summarized to quickly check if nothnig has been forgotten.
 
