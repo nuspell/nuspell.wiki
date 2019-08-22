@@ -44,7 +44,26 @@ Install the package `virtualbox-qt`. Configuration files are found in `~/.Virtua
 
 Download a a virtual machine image from https://www.osboxes.org, run `virtualbox` and add the downloaded image via `Ctrl+A`.
 
-# 3 Points of care
+# 3 Git usage
+
+Show git branches
+
+    git branch
+
+Rebase last three commits before pushing
+
+    git rebase -i HEAD~3
+
+Rebase last three commits after pushing
+
+    git rebase -i origin/master~3 master
+    git push origin +master
+
+Rest to HEAD (or specific commit SHA)
+
+    git reset --hard HEAD
+
+# 4 Points of care
 
 Some personal notes. The affix file can hold a wide range of settings. For some of these settings, some point need extra attention. Most of this data is also found in the file format documentation. Here these points are summarized to quickly check if nothnig has been forgotten.
 
