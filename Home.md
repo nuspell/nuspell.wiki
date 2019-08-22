@@ -5,7 +5,6 @@
 
 # Developing Nuspell
 
-* [[Casual contributor guidelines]]
 * [[Developer guidelines]]
 * [[IDE Setup]]
 * [[Code of Conduct]]
