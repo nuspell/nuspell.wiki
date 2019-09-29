@@ -42,7 +42,90 @@ Virtual machines can be used for development of Nuspell and Nuspell packages on 
 
 Install the package `virtualbox-qt`. Configuration files are found in `~/.VirtualBox` in case some cleaning up is needed.
 
-Download a a virtual machine image from https://www.osboxes.org, run `virtualbox` and add the downloaded image via `Ctrl+A`.
+Download a a virtual machine image from https://www.osboxes.org/virtualbox-images/ and extract with `7za x filename.7z`. Move the extracted VDI file to `~/VirtualBox VMs`. Then, run `virtualbox` and add the `.vdi` image via `Ctrl+N`.
+
+Choose 4096 MG RAM or less if it is in the orange or red. Then select `Use an existing virual hard disk file` and choose the VDI file. After it has been created, click settings to see if there are any issues to solve. Set under `General / Advanced` the value of Shared Clipbaord to Bidirectional. Set under `System / Processor` CPU to a value of 2, or 4 if it does not go outside the green.
+
+Start the VM. Under `File / Preferences...` set under Display the Maximum Guest Screen Size to Hint and set a Width of 800 and Height of 600. Note that the default username is `osboxes` and the password is `osboxes.org`. If all works, remember to remove the downloaded 7z file and not the directory `~/Downloads/64bit`.
+
+# 2.1 Ubuntu
+
+Prerequisites for 19.04 are
+
+    sudo su
+    apt-get update
+    apt-get dist-upgrade
+    apt-get install cmake make gcc libicu-dev libboost-locale-dev ronn
+    apt-get clean
+    exit
+
+Build with the following commands:
+
+    wget https://github.com/nuspell/nuspell/archive/v2.3.0.tar.gz
+    tar xf v2.3.0.tar.gz
+    cd nuspell-2.3.0
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./src/nuspell/nuspell -h
+    #make test
+
+# 2.2 Debian
+
+Prerequisites for Buster are
+
+    sudo su
+    apt-get update
+    apt-get dist-upgrade
+    apt-get install cmake make gcc libicu-dev libboost-locale-dev ronn
+    apt-get clean
+    exit
+
+Build with the following commands:
+
+    wget https://github.com/nuspell/nuspell/archive/v2.3.0.tar.gz
+    tar xf v2.3.0.tar.gz
+    cd nuspell-2.3.0
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./src/nuspell/nuspell -h
+    #make test
+
+# 2.3 Fedora
+
+Prerequisites for 31 are
+
+    sudo su
+    dnf install fedora-upgrade
+    fedora-upgrade
+    dnf --refresh upgrade
+    #dnf groupinstall 'Development Tools'
+    dnf install cmake make gcc-c++ libicu-devel boost-devel rubygem-ronn
+    dnf clean all
+    exit
+
+Build with the following commands:
+
+    wget https://github.com/nuspell/nuspell/archive/v2.3.0.tar.gz
+    tar xf v2.3.0.tar.gz
+    cd nuspell-2.3.0
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./src/nuspell/nuspell -h
+    #make test
+
+# 2.4 Raspbian
+
+TODO
+
+# 2.5 Cent OS
+
+TODO
 
 # 3 Git usage
 
