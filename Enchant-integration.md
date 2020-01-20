@@ -87,12 +87,18 @@ Then build Enchant according to those with
     ./configure --enable-relocatable
     make
     make check
+    sudo dpkg -P hunspell-fr-comprehensive
+    make check
+    sudo apt-get install hunspell-fr-comprehensive
     sudo make install
     sudo ldconfig
 
 Note that an internet connection is needed for `./bootstrap` as it needs to pull
 the gnulib submodule. The line *strap: warning: Consider installing
 git-merge-changelog from gnulib.* can be ignored.
+
+Note that the removal and installation of `hunspell-fr-comprehensive` is needed
+until https://github.com/AbiWord/enchant/issues/231 has been resolved.
 
 Also test Enchant manually by running
 
