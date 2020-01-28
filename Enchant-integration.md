@@ -69,7 +69,7 @@ If any installations of Enchant are manually removed, make sure to also do
 
 Install needed packages with
 
-    sudo apt-get install git g++ automake autoconf pkg-config libtool m4 libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev hunspell-en-us hunspell-fr-comprehensive
+    sudo apt-get install git g++ automake autoconf pkg-config libtool m4 libglib2.0-dev libltdl-dev libhunspell-dev libaspell-dev libunittest++-dev hunspell-en-us hunspell-fr-comprehensive
 
 Create a fork of the Enchant repo on https://github.com/AbiWord/enchant and
 clone it with
