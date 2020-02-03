@@ -146,7 +146,23 @@ Rest to HEAD (or specific commit SHA)
 
     git reset --hard HEAD
 
-# 4 Points of care
+# 5 Release guide
+
+For each release, please consider:
+1. update changelog
+2. update source package files
+3. release with label on GitHub
+4. announce release on:
+    1. [own website](https://nuspell.github.io)
+    2. [Twitter](https://twitter/com/nuspell1)
+    3. [Facebook](https://facebook/nuspell)
+    4. [Fosstodon](https://fosstodon.org/@nuspell)
+    5. Reddit (not enough karma yet)
+    6. [Phoronix](https://phoronix.com/forums/forum/software/programming-compilers)
+    7. [Fresh FOSS](https://freshfoss.com) (no idea yet how to add)
+    8. [DistroWatch](https://distrowatch.com) (have to request inclusion of package before June)
+
+# 6 Points of care
 
 Some personal notes. The affix file can hold a wide range of settings. For some of these settings, some point need extra attention. Most of this data is also found in the file format documentation. Here these points are summarized to quickly check if nothnig has been forgotten.
 
@@ -189,7 +205,7 @@ slash `/` | A slash indicated that what follows are flags. In order to use a sla
 
 
 
-# 6 Questions
+# 7 Questions
 
 2. Functionality for Mozilla is a macro, see https://github.com/hunspell/hunspell/blob/84955fecb0b3e3edcc4e736e5fd55e29495d4c4d/src/hunspell/hunspell.cxx#L454 should this be moved to an API parameter for methods with a certain default?
 
@@ -249,7 +265,7 @@ slash `/` | A slash indicated that what follows are flags. In order to use a sla
 26. Currently in gedit with Hunspell en_US and nl_NL, the word ¹ is spelled incorrectly. A bit off-topic, but this needs to be supported with our implementation regarding words which are numbers. See `NNUM` in `HunspellImpl::spell()`.
 
 
-# 7 Glossary
+# 8 Glossary
 
 An **affix** is defined in https://en.wikipedia.org/wiki/Affix
 
@@ -282,7 +298,7 @@ A **condition** is a TODO. Abbreviation is **cond**
 A **length** is usually the length of a word or sometimes the length of a part of a word. Abbreviation is **len**
 
 
-# 8 Macros
+# 9 Macros
 
 suggestion:
 * `#MAX_ROOTS 100`
