@@ -14,19 +14,37 @@ If any installations of Nuspell are manually removed, make sure to also do
 
     sudo ldconfig
 
-Now, install Nuspell development files with
+
+## 1.a From distribution
+
+Now, install Nuspell development files from a distribution with
 
     sudo apt-get --reinstall install libnuspell-dev
 
-but if this is not yet available, install with
 
-    sudo apt-get install git g++ cmake libboost-locale-dev libicu-dev
+## 1.b From PPA
+
+Add the PPA from https://launchpad.net/~nuspell/+archive/ubuntu/ppa and use the
+installation command fom above.
+
+
+## 1.c From package files
+
+Install manually created or download backage files with
+
+    sudo dpkg -i libnuspell-dev_3*.deb libnuspell3_3*.deb
+
+## 1.d From source
+
+If none of the other options work, install with
+
+    sudo apt-get install g++ cmake libboost-locale-dev libicu-dev
     wget https://github.com/nuspell/nuspell/archive/v3.0.0.tar.gz
     tar xf v3.0.0.tar.gz
     cd nuspell-3.0.0
     mkdir build
     cd build
-    cmake -DBUILD_SHARED_LIBS=ON ..
+    cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF ..
     make
     sudo make install
     sudo ldconfig
@@ -38,14 +56,15 @@ Hence, `make test` contains no tests.
 
 Building with a specific version of a specific compiler can be done with e.g.
 
-    cmake -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
+    cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
 
 or
 
-    cmake -DBUILD_SHARED_LIBS=ON  -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
+    cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
 
 Note that `-DBUILD_SHARED_LIBS=ON` is needed to build `nuspell.a` and
-`nuspell.so*`
+`nuspell.so*`. `-DBUILD_TESTING=OFF` is needed to prevent testing and therefore
+downloading of Catch2 via git.
 
 The installation can be tested with
 
@@ -75,6 +94,16 @@ Create a fork of the Enchant repo on https://github.com/AbiWord/enchant and
 clone it with
 
     git clone https://github.com/nuspell/enchant.git
+
+Subsequently, get upstream with
+
+    git remote add upstream https://github.com/AbiWord/enchant.git
+    git fetch upstream
+
+So that when needed, rebase with upstream is possible with
+
+    git rebase -i upstream/master
+    git push -f origin
 
 
 # 4 Build and test Enchant
@@ -121,22 +150,35 @@ Now is the moment to make the needed changes. Use the build and test (i.e.
 `make -j && make -j check`) from above to verify development was done properly.
 
 Support for Nuspell relates mainly to the following files:
-* `AUTHORS` by adding Nuspell provider author
-* `README` by adding Nuspell provider, provider descriptions and location of
-Nuspell personal dictionaries
-* `configure.ac` by adding standard provider Nuspell
-* `index.html` by adding Nuspell provider and provider URLs
-* `providers/Makefile.am` by adding Nuspell provider build instructions with the
-C++17 flag
-* `src/enchant.1.in` by adding Nuspell to ordering examples
-* `src/enchant.h` by adding Nuspell provider to API documentation
-* `src/enchant.ordering` by adding Nuspell provider to ordering
-* `providers/enchant_nuspell.cpp` holding the Nuspell provider implementation
-* `tests/broker/enchant_broker_set_ordering_tests.cpp` by adding Nuspell
-provider to ordering test fixture
+* [`AUTHORS`](https://github.com/AbiWord/enchant/blob/master/AUTHORS) by adding
+Nuspell provider author
+* [`README`](https://github.com/AbiWord/enchant/blob/master/README) by adding
+Nuspell provider, provider descriptions and location of personal dictionaries
+* [`configure.ac`](https://github.com/AbiWord/enchant/blob/master/configure.ac)
+by adding standard provider Nuspell
+* [`index.html`](https://github.com/AbiWord/enchant/blob/master/index.html) by
+adding Nuspell provider and provider URLs
+* [`providers/Makefile.am`](https://github.com/AbiWord/enchant/blob/master/providers/Makefile.am)
+by adding Nuspell provider build instructions with the C++17 flag
+* [`src/enchant.1.in`](https://github.com/AbiWord/enchant/blob/master/src/enchant.1.in)
+by adding Nuspell to ordering examples
+* [`src/enchant.h`](https://github.com/AbiWord/enchant/blob/master/src/enchant.h)
+by adding Nuspell provider to API documentation
+* [`src/enchant.ordering`](https://github.com/AbiWord/enchant/blob/master/src/enchant.ordering)
+by adding Nuspell provider to ordering
+* [`providers/enchant_nuspell.cpp`](https://github.com/AbiWord/enchant/blob/master/providers/enchant_nuspell.cpp)
+holding the Nuspell provider implementation
+* [`tests/broker/enchant_broker_set_ordering_tests.cpp`](https://github.com/AbiWord/enchant/blob/master/tests/broker/enchant_broker_set_ordering_tests.cpp)
+by adding Nuspell provider to ordering test fixture
 
 
-# 6 Restoring system
+# 6 Improvements
+
+When all is in major distributions, the ordering of Nuspell with regard to other
+spell checkers could be improved.
+
+
+# 7 Restoring system
 
 Go to the Enchant directory and run `sudo make uninstall`. CMake does not have
 an uninstall target. Go to the Nuspell directory and manually remove files
