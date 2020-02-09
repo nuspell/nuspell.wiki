@@ -58,6 +58,8 @@ Search packages via https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 Search Portage packages via https://packages.gentoo.org/packages/search?q=nuspell
 
+https://packages.gentoo.org/packages/app-text/nuspell
+
 ### 2.8 Void Linux
 
 Search XBPS packages via https://voidlinux.org/packages/
