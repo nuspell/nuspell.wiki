@@ -56,9 +56,7 @@ Search packages via https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 ### 2.7 Gentoo
 
-Search Portage packages via https://packages.gentoo.org/packages/search?q=nuspell
-
-https://packages.gentoo.org/packages/app-text/nuspell
+Gentoo package is found at https://packages.gentoo.org/packages/app-text/nuspell
 
 ### 2.8 Void Linux
 
