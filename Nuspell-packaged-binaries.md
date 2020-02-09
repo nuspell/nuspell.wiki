@@ -30,11 +30,15 @@ https://tracker.debian.org/pkg/hunspell
 
 Version upgrade requests should done via `reportbug` on a Debian system
 
+Our own source package can be build via https://github.com/nuspell/misc-nuspell/tree/master/packaging which uses https://github.com/nuspell/nuspell/tree/debian/debian
+
 ### 2.2 Ubuntu
 
 Search deb packages via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
 
 Version upgrade requests should come via Debian
+
+Our own source package can be build via https://github.com/nuspell/misc-nuspell/tree/master/packaging which uses https://github.com/nuspell/nuspell/tree/debian/debian
 
 ### 2.3 Arch Linux
 
@@ -72,13 +76,15 @@ Version upgrade requests via https://github.com/void-linux/void-packages/issues
 
 ### 3.1 FreeBSD
 
-https://github.com/cpu82/nuspell
+FreeBSD package is found at https://www.freshports.org/textproc/nuspell
 
-Search pkg packages via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
+More information can be search via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
 
 ### 3.2 NetBSD
 
-Search packages via http://pkgsrc.se/search.php?so=nuspell
+NetBSD package is found at https://pkgsrc.se/wip/nuspell
+
+More information can be searched via http://pkgsrc.se/search.php?so=nuspell
 
 ### 3.3 OpenBSD
 
