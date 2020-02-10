@@ -60,10 +60,14 @@ More information can be searched via https://archlinux.org/packages/?q=nuspell
 
 ### 2.4 Fedora
 
+WORK IN PROGRESS / REVIEWER WANTED
+
 Search RPM packages via https://apps.fedoraproject.org/packages/s/nuspell
 
 
 ### 2.5 Red Hat
+
+SEE FEDORA
 
 Search RPM packages via https://access.redhat.com/search/#/?q=nuspell
 
