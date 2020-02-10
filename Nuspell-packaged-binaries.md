@@ -40,7 +40,7 @@ Our own source package can be build via https://github.com/nuspell/misc-nuspell/
 
 ### 2.3 Arch Linux
 
-https://aur.archlinux.org/packages/?K=nuspell thanks to [ariasuni](https://github.com/ariasuni)
+https://aur.archlinux.org/packages/nuspell/ thanks to [ariasuni](https://github.com/ariasuni)
 
 Search pacman packages via https://archlinux.org/packages/?q=nuspell
 
