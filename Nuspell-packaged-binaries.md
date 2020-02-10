@@ -1,4 +1,4 @@
-This page offers a way to quickly see which version of Nuspell is been ported to which operating systems and which version has been packaged.
+This page offers a way to quickly see which version of Nuspell is been ported to which operating systems and which version has been packaged. If you are missing certain information or thanks to package maintainers, please report that in an [issue](https://github.com/nuspell/nuspell/issues).
 
 
 ## 1 Platform-independent
@@ -92,6 +92,13 @@ Gentoo package is found at https://packages.gentoo.org/packages/app-text/nuspell
 Void Linux source package is at https://packages.gentoo.org/packages/app-text/nuspell thanks to [Johnnynator](https://github.com/Johnnynator)
 
 Binary packages can be searched via https://voidlinux.org/packages/
+
+
+### 2.9 NixOS
+
+NixOS source package is at https://github.com/NixOS/nixpkgs/tree/master/pkgs/development/libraries/nuspell thanks to [fpletz](https://github.com/fpletz)
+
+Binary packages can be searched via https://nixos.org/nixos/packages.html?channel=nixos-19.09&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixos-unstable&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixpkgs-unstable&query=nuspell
 
 
 ## 3 BSD
