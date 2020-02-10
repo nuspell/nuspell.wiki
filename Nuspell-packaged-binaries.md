@@ -23,6 +23,9 @@ https://cppan.org/pvt.nuspell.org.nuspell (will be deprecated and replaced by So
 
 https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
 
+### 1.5. Others
+
+HELP WANTED Cget, Hunter
 
 ## 2 Linux
 
@@ -96,7 +99,7 @@ Binary packages can be searched via https://voidlinux.org/packages/
 
 ### 3.1 FreeBSD
 
-FreeBSD package is found at https://www.freshports.org/textproc/nuspell thanks to [bsiegert](https://github.com/bsiegert)
+FreeBSD package is found at https://www.freshports.org/textproc/nuspell thanks to [jbeich](https://github.com/jbeich)
 
 More information can be search via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
 
@@ -117,10 +120,7 @@ More information can be searched via http://openports.se/textproc/nuspell and ht
 
 ## 4 Windows
 
-### 4.1 Cygwin
-
-Search packages via https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
-
+HELP WANTED vcpkg (see above), msys2, chocolatey, cygwin
 
 ## 5 MacOS
 
