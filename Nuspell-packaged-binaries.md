@@ -26,8 +26,6 @@ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921
 
 Search deb packages via https://packages.debian.org/search?keywords=nuspell
 
-https://tracker.debian.org/pkg/hunspell
-
 Version upgrade requests should done via `reportbug` on a Debian system
 
 Our own source package can be build via https://github.com/nuspell/misc-nuspell/tree/master/packaging which uses https://github.com/nuspell/nuspell/tree/debian/debian
