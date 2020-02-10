@@ -6,12 +6,12 @@ This page offers a way to quickly see which version of Nuspell is been ported to
 
 ### 1.1 Vcpkg
 
-TODO
+HELP WANTED
 
 
 ### 1.2 Conan.io
 
-TODO
+HELP WANTED
 
 
 ### 1.3 CPPAN
@@ -112,7 +112,7 @@ More information can be searched via http://pkgsrc.se/search.php?so=nuspell
 
 HELP WANTED
 
-Search packages via http://openports.se/textproc/nuspell and http://ports.su/textproc/nuspell
+More information can be searched via http://openports.se/textproc/nuspell and http://ports.su/textproc/nuspell
 
 
 ## 4 Windows
@@ -135,5 +135,7 @@ Search packages via https://www.macports.org/ports.php?by=name&substr=nuspell
 
 
 ### 5.3 Fink
+
+[HELP WANTED](https://sourceforge.net/p/fink/package-requests/)
 
 Search packages via http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
