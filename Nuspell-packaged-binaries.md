@@ -108,7 +108,7 @@ Binary packages can be searched via https://nixos.org/nixos/packages.html?channe
 
 FreeBSD package is found at https://www.freshports.org/textproc/nuspell thanks to [jbeich](https://github.com/jbeich)
 
-More information can be search via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
+More information can be searched via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
 
 
 ### 3.2 NetBSD
@@ -161,3 +161,5 @@ Search packages via http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
 ### 6.1 Haiku
 
 Haiku port is at https://github.com/nuspell/nuspell/pull/44 thanks to [mmuman](https://github.com/mmuman)
+
+More information can be searched via https://depot.haiku-os.org/#!/?srchexpr=nuspell
