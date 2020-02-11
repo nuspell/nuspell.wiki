@@ -129,7 +129,14 @@ More information can be searched via http://openports.se/textproc/nuspell and ht
 
 HELP WANTED vcpkg (see above), msys2, chocolatey, cygwin
 
+
+### 4.1 Cygwin
+
+More information can be search via https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
+
+
 ## 5 MacOS
+
 
 ### 5.1 Homebrew
 
@@ -146,3 +153,11 @@ Search packages via https://www.macports.org/ports.php?by=name&substr=nuspell
 [HELP WANTED](https://sourceforge.net/p/fink/package-requests/)
 
 Search packages via http://pdb.finkproject.org/pdb/browse.php?summary=nuspell
+
+
+## 6 BeOS
+
+
+### 6.1 Haiku
+
+Haiku port is at https://github.com/nuspell/nuspell/pull/44 thanks to [mmuman](https://github.com/mmuman)
