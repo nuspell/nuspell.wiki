@@ -94,7 +94,12 @@ Void Linux source package is at https://packages.gentoo.org/packages/app-text/nu
 Binary packages can be searched via https://voidlinux.org/packages/
 
 
-### 2.9 NixOS
+### 2.9 OpenMandriva
+
+OpenMandriva sore package is at https://github.com/OpenMandrivaAssociation/nuspell thanks to [tpgxyz](https://github.com/tpgxyz)
+
+
+### 2.10 NixOS
 
 NixOS source package is at https://github.com/NixOS/nixpkgs/tree/master/pkgs/development/libraries/nuspell thanks to [fpletz](https://github.com/fpletz)
 
