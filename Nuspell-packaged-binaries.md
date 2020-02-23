@@ -40,7 +40,7 @@ Search deb packages via https://packages.debian.org/search?keywords=nuspell
 
 Version upgrade requests should done via `reportbug` on a Debian system
 
-Our own source package can be build via https://github.com/nuspell/misc-nuspell/tree/master/packaging which uses https://github.com/nuspell/nuspell/tree/debian/debian
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
 ### 2.2 Ubuntu
@@ -57,6 +57,8 @@ Alternatively, install from our [PPA](https://launchpad.net/~nuspell/+archive/ub
     sudo apt-get update
     apt-cache search nuspell
     sudo apt-get install nuspell
+
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
 ### 2.3 Arch Linux
