@@ -32,9 +32,7 @@ HELP WANTED Cget, Hunter
 
 ### 2.1 Debian
 
-WORK IN PROGRESS
-
-https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921
+[WORK IN PROGRESS](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921)
 
 Search deb packages via https://packages.debian.org/search?keywords=nuspell
 
@@ -45,13 +43,9 @@ Building your own packages can be done with https://github.com/nuspell/misc-nusp
 
 ### 2.2 Ubuntu
 
-WORK IN PROGRESS
+Packages can be search via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
 
-Search deb packages via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
-
-Version upgrade requests should come via Debian
-
-Alternatively, install from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa/+packages)
+Version upgrades should come via Debian and upgrade requests should be filed there too. The latest stable release can be installed from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa/+packages)
 
     sudo add-apt-repository ppa:nuspell/ppa
     sudo apt-get update
@@ -103,7 +97,7 @@ Binary packages can be searched via https://voidlinux.org/packages/
 
 ### 2.9 OpenMandriva
 
-OpenMandriva sore package is at https://github.com/OpenMandrivaAssociation/nuspell thanks to [tpgxyz](https://github.com/tpgxyz)
+OpenMandriva soure package is at https://github.com/OpenMandrivaAssociation/nuspell thanks to [tpgxyz](https://github.com/tpgxyz)
 
 
 ### 2.10 NixOS
