@@ -45,7 +45,7 @@ Building your own packages can be done with https://github.com/nuspell/misc-nusp
 
 Packages can be search via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
 
-Version upgrades should come via Debian and upgrade requests should be filed there too. The latest stable release can be installed from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa/+packages)
+Version upgrades should come via Debian and upgrade requests should be filed there too. The latest stable release can be installed from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa)
 
     sudo add-apt-repository ppa:nuspell/ppa
     sudo apt-get update
