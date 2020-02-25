@@ -106,6 +106,10 @@ NixOS source package is at https://github.com/NixOS/nixpkgs/tree/master/pkgs/dev
 
 Binary packages can be searched via https://nixos.org/nixos/packages.html?channel=nixos-19.09&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixos-unstable&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixpkgs-unstable&query=nuspell
 
+### 2.11 Linuxbrew
+
+See Homebrew under macOS.
+
 
 ## 3 BSD
 
