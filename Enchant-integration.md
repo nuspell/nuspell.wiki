@@ -45,7 +45,7 @@ If none of the other options work, install with
     mkdir build
     cd build
     cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF ..
-    make
+    cmake --build .
     sudo make install
     sudo ldconfig
     cd ../..
