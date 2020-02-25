@@ -46,7 +46,7 @@ If none of the other options work, install with
     cd build
     cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF ..
     cmake --build .
-    sudo make install
+    sudo --build . --target install
     sudo ldconfig
     cd ../..
 
