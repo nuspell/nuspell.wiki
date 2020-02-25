@@ -108,9 +108,7 @@ Binary packages can be searched via https://nixos.org/nixos/packages.html?channe
 
 ### 2.11 Linuxbrew
 
-[WORK IN PROGRESS](https://github.com/Homebrew/linuxbrew-core/pull/19714)
-
-See also Homebrew under macOS.
+See Homebrew under macOS.
 
 
 ## 3 BSD
@@ -152,7 +150,7 @@ More information can be search via https://cygwin.com/cgi-bin2/package-grep.cgi?
 
 ### 5.1 Homebrew
 
-WORK IN PROGRESS
+[WORK IN PROGRESS](https://github.com/Homebrew/homebrew-core/pull/50685)
 
 Search packages via https://formulae.brew.sh/formula/nuspell
 
