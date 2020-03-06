@@ -48,31 +48,6 @@ Choose 4096 MG RAM or less if it is in the orange or red. Then select `Use an ex
 
 Start the VM. Under `File / Preferences...` set under Display the Maximum Guest Screen Size to Hint and set a Width of 800 and Height of 600. Note that the default username is `osboxes` and the password is `osboxes.org`. If all works, remember to remove the downloaded 7z file and not the directory `~/Downloads/64bit`.
 
-# 2.1 Fedora
-
-Prerequisites for 31 are
-
-    sudo su
-    dnf install fedora-upgrade
-    fedora-upgrade
-    dnf --refresh upgrade
-    #dnf groupinstall 'Development Tools'
-    dnf install cmake make gcc-c++ libicu-devel boost-devel rubygem-ronn
-    dnf clean all
-    exit
-
-Build with the following commands:
-
-    wget https://github.com/nuspell/nuspell/archive/v2.3.0.tar.gz
-    tar xf v2.3.0.tar.gz
-    cd nuspell-2.3.0
-    mkdir build
-    cd build
-    cmake ..
-    make
-    ./src/nuspell/nuspell -h
-    #make test
-
 
 # 3 Git usage
 
