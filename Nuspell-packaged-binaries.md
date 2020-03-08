@@ -55,25 +55,29 @@ Version upgrades should come via Debian and upgrade requests should be filed the
 Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
-### 2.3 Arch Linux
+### 2.3 Fedora
 
-Arch package information is found at https://aur.archlinux.org/packages/nuspell/ thanks to [ariasuni](https://github.com/ariasuni)
+RFP IN PROGRESS / REVIEWER WANTED
 
-More information can be searched via https://archlinux.org/packages/?q=nuspell
-
-
-### 2.4 Fedora
-
-WORK IN PROGRESS / REVIEWER WANTED
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpmbuild
 
 Search RPM packages via https://apps.fedoraproject.org/packages/s/nuspell
 
 
-### 2.5 Red Hat
+### 2.4 Red Hat
 
 SEE FEDORA
 
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpmbuild
+
 Search RPM packages via https://access.redhat.com/search/#/?q=nuspell
+
+
+### 2.5 Arch Linux
+
+Arch package information is found at https://aur.archlinux.org/packages/nuspell/ thanks to [ariasuni](https://github.com/ariasuni)
+
+More information can be searched via https://archlinux.org/packages/?q=nuspell
 
 
 ### 2.6 openSUSE
