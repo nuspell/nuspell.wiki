@@ -23,29 +23,37 @@ https://cppan.org/pvt.nuspell.org.nuspell (will be deprecated and replaced by So
 
 https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
 
-### 1.5. Others
+### 1.5. Cget
 
-HELP WANTED Cget, Hunter
+HELP WANTED
+
+
+### 1.6 Hunter
+
+HELP WANTED
+
 
 ## 2 Linux
 
 
 ### 2.1 Debian
 
-[WORK IN PROGRESS](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921)
-
-Search deb packages via https://packages.debian.org/search?keywords=nuspell
-
 Version upgrade requests should done via `reportbug` on a Debian system
+
+[FRP](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921)
+
+Search packages via https://packages.debian.org/search?keywords=nuspell
 
 Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
 ### 2.2 Ubuntu
 
-Packages can be search via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
+Version upgrades should come via Debian and upgrade requests should only be filed there.
 
-Version upgrades should come via Debian and upgrade requests should be filed there too. The latest stable release can be installed from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa)
+Search packages via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
+
+The latest stable release can be installed from our [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa)
 
     sudo add-apt-repository ppa:nuspell/ppa
     sudo apt-get update
@@ -57,25 +65,25 @@ Building your own packages can be done with https://github.com/nuspell/misc-nusp
 
 ### 2.3 Fedora
 
-RFP IN PROGRESS / REVIEWER WANTED
+RFP
 
-Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpmbuild
+Search packages via https://apps.fedoraproject.org/packages/s/nuspell
 
-Search RPM packages via https://apps.fedoraproject.org/packages/s/nuspell
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
 ### 2.4 Red Hat
 
 SEE FEDORA
 
-Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpmbuild
+Search packages via https://access.redhat.com/search/#/?q=nuspell
 
-Search RPM packages via https://access.redhat.com/search/#/?q=nuspell
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 
 ### 2.5 Arch Linux
 
-Arch package information is found at https://aur.archlinux.org/packages/nuspell/ thanks to [ariasuni](https://github.com/ariasuni)
+Search packages via https://aur.archlinux.org/packages/nuspell/ thanks to [ariasuni](https://github.com/ariasuni)
 
 More information can be searched via https://archlinux.org/packages/?q=nuspell
 
@@ -89,14 +97,14 @@ Search packages via https://software.opensuse.org/search?utf8=✓&q=nuspell
 
 ### 2.7 Gentoo
 
-Gentoo package is found at https://packages.gentoo.org/packages/app-text/nuspell thanks to [hartwork](https://github.com/hartwork)
+Search packages via https://packages.gentoo.org/packages/app-text/nuspell thanks to [hartwork](https://github.com/hartwork)
 
 
 ### 2.8 Void Linux
 
-Void Linux source package is at https://packages.gentoo.org/packages/app-text/nuspell thanks to [Johnnynator](https://github.com/Johnnynator)
+Void Linux source package is at https://github.com/void-linux/void-packages/tree/master/srcpkgs/nuspell thanks to [Johnnynator](https://github.com/Johnnynator)
 
-Binary packages can be searched via https://voidlinux.org/packages/
+Search packages via https://voidlinux.org/packages/
 
 
 ### 2.9 OpenMandriva
@@ -108,7 +116,8 @@ OpenMandriva soure package is at https://github.com/OpenMandrivaAssociation/nusp
 
 NixOS source package is at https://github.com/NixOS/nixpkgs/tree/master/pkgs/development/libraries/nuspell thanks to [fpletz](https://github.com/fpletz)
 
-Binary packages can be searched via https://nixos.org/nixos/packages.html?channel=nixos-19.09&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixos-unstable&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixpkgs-unstable&query=nuspell
+Search packages via https://nixos.org/nixos/packages.html?channel=nixos-19.09&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixos-unstable&query=nuspell and https://nixos.org/nixos/packages.html?channel=nixpkgs-unstable&query=nuspell
+
 
 ### 2.11 Linuxbrew
 
@@ -122,31 +131,41 @@ See Homebrew under macOS.
 
 FreeBSD package is found at https://www.freshports.org/textproc/nuspell thanks to [jbeich](https://github.com/jbeich)
 
-More information can be searched via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
+Search packages via https://www.freebsd.org/cgi/ports.cgi?query=nuspell
 
 
 ### 3.2 NetBSD
 
 NetBSD package is found at https://pkgsrc.se/wip/nuspell thanks to [bsiegert](https://github.com/bsiegert)
 
-More information can be searched via http://pkgsrc.se/search.php?so=nuspell
+Search packages via http://pkgsrc.se/search.php?so=nuspell
 
 
 ### 3.3 OpenBSD
 
 HELP WANTED
 
-More information can be searched via http://openports.se/textproc/nuspell and http://ports.su/textproc/nuspell
+Search packages via http://openports.se/textproc/nuspell and http://ports.su/textproc/nuspell
 
 
 ## 4 Windows
 
-HELP WANTED vcpkg (see above), msys2, chocolatey, cygwin
+See Vcpkg under Platform-independent.
 
 
 ### 4.1 Cygwin
 
-More information can be search via https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
+Search packages via https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell
+
+
+### 4.2 Msys2
+
+HELP WANTED
+
+
+### 4.3 Chocolatey
+
+HELP WANTED
 
 
 ## 5 MacOS
@@ -154,12 +173,16 @@ More information can be search via https://cygwin.com/cgi-bin2/package-grep.cgi?
 
 ### 5.1 Homebrew
 
-[WORK IN PROGRESS](https://github.com/Homebrew/homebrew-core/pull/50685)
+[FRP](https://github.com/Homebrew/homebrew-core/pull/50685)
+
+Building your own packages can be done with https://github.com/nuspell/misc-nuspell/tree/master/packaging
 
 Search packages via https://formulae.brew.sh/formula/nuspell
 
 
 ### 5.2 MacPorts
+
+HELP WANTED
 
 Search packages via https://www.macports.org/ports.php?by=name&substr=nuspell
 
