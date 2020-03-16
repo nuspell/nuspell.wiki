@@ -50,7 +50,7 @@ Building your own packages can be done with https://github.com/nuspell/misc-nusp
 
 ### 2.2 Ubuntu
 
-Version upgrades should come via Debian and upgrade requests should only be filed there.
+Version upgrades should come via Debian and upgrade requests should only be filed there
 
 Search packages via https://launchpad.net/ubuntu/+source/nuspell and https://packages.ubuntu.com/search?keywords=nuspell
 
@@ -122,7 +122,7 @@ Search packages via https://nixos.org/nixos/packages.html?channel=nixos-19.09&qu
 
 ### 2.11 Linuxbrew
 
-See Homebrew under macOS.
+See Homebrew under macOS
 
 
 ## 3 BSD
@@ -151,7 +151,7 @@ Search packages via http://openports.se/textproc/nuspell and http://ports.su/tex
 
 ## 4 Windows
 
-See Vcpkg under Platform-independent.
+See Vcpkg under Platform-independent
 
 
 ### 4.1 Cygwin
