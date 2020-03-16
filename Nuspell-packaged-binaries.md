@@ -6,10 +6,10 @@ This page offers a way to quickly see which version of Nuspell is been ported to
 
 ### 1.1 CPPAN
 
-https://cppan.org/pvt.nuspell.org.nuspell thanks to [egorpugin](https://github.com/egorpugin) see also SoftwareNetwork below
+https://cppan.org/pvt.nuspell.org.nuspell thanks to [egorpugin](https://github.com/egorpugin) see also Software Network below
 
 
-### 1.2 SoftwareNetwork (SN)
+### 1.2 Software Network (SN)
 
 https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
 
