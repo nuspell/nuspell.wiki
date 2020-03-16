@@ -4,24 +4,25 @@ This page offers a way to quickly see which version of Nuspell is been ported to
 ## 1 Platform-independent
 
 
-### 1.1 Vcpkg
-
-HELP WANTED
-
-
-### 1.2 Conan.io
-
-HELP WANTED
-
-
-### 1.3 CPPAN
+### 1.1 CPPAN
 
 https://cppan.org/pvt.nuspell.org.nuspell (will be deprecated and replaced by SoftwareNetwork)
 
 
-### 1.4 SoftwareNetwork (SN)
+### 1.2 SoftwareNetwork (SN)
 
 https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
+
+
+### 1.3 Vcpkg
+
+HELP WANTED
+
+
+### 1.4 Conan.io
+
+HELP WANTED
+
 
 ### 1.5. Cget
 
