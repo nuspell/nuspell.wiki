@@ -6,7 +6,7 @@ This page offers a way to quickly see which version of Nuspell is been ported to
 
 ### 1.1 CPPAN
 
-https://cppan.org/pvt.nuspell.org.nuspell (will be deprecated and replaced by SoftwareNetwork)
+https://cppan.org/pvt.nuspell.org.nuspell thanks to [egorpugin](https://github.com/egorpugin) see also SoftwareNetwork below
 
 
 ### 1.2 SoftwareNetwork (SN)
