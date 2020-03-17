@@ -22,11 +22,15 @@ HELP WANTED
 
 HELP WANTED
 
-### CPPAN / Software Network (SN)
+### Software Network
+
+https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
+
+### CPPAN
 
 https://cppan.org/pvt.nuspell.org.nuspell thanks to [egorpugin](https://github.com/egorpugin)
 
-https://software-network.org/org.sw.demo.nuspell thanks to [egorpugin](https://github.com/egorpugin)
+Is this still relevant? CPPAN looks like it is unmaintained.
 
 ## 2 Linux
 ### Debian
