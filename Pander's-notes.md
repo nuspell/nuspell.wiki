@@ -301,3 +301,21 @@ Potential funding organisations are:
     * [RichEdit](http://sourceforge.net/projects/hunspell/files/Misc/RichEdit/).
 
 Try improved restoring capitalization with PHONE
+
+
+
+# Possible usage
+
+* https://github.com/tsujan/FeatherPad
+* https://github.com/tsujan/FeatherNotes
+* https://www.scribus.net
+* https://launchpad.net/onboard
+* http://www.aegisub.org
+* https://calibre-ebook.com
+* https://www.codelite.org
+* http://codeblocks.org
+* http://dv4l.berlios.de
+* https://github.com/bernhardu/dvbcut-deb
+* http://dvbackup.sourceforge.net
+
+hunspell: chromium-browser, dvbcut, dvblast, dvbsnoop, dvbstream, dvbstreamer, dvbtune, dvcs-autosync, dvd+rw-tools, dvd-slideshow, dvdauthor, dvdbackup, dwz, e2fsprogs, ebtables, ec2-hibinit-agent, ed, edk2, efibootmgr, efivar, eject, elfutils, emacs, emacsen-common, enchant, enchant-2, entrypoints, eo-spell, eoconv, eog, eog-plugins, espa-nol, espctag, espeak, espeak-ng, espeakedit, espeakup, esperanza, espresso, esptool, featherpad, focuswriter, ghostwriter, goldendict, gwaei, hspell, hunspell-bo, hunspell-dz, ifrench, ifrench-gut, ifrit, ifscheme, ifstat, iftop, ifupdown, ifupdown-extra, ifupdown-multi, ifupdown2, ifuse, igaelic, igal2, igdiscover, igerman98, igmpproxy, ignition-cmake, ignition-cmake2, ignition-common, ignition-fuel-tools, ignition-math2, ignition-math4, ignition-msgs, ignition-transport, ignore-me, igor, igraph, igtf-policy-bundle, ii, ii-esu, iio-sensor-proxy, iirish, ispell-czech, ispell-fi, ispell-fo, ispell-gl, ispell-lt, ispell-tl, ispell-uk, ispell.pt, ispellcat, isrcsubmit, isso, istack-commons, istgt, isync, italc, itamae, iucode-tool, iw, jackd2, libgtk2-spell-perl, libreoffice, libtext-hunspell-perl, link-grammar, lokalize, mudlet, mythes, nixnote2, norwegian, onboard, pkg-perl-tools, pkg-php-tools, pkgconf, pkgdiff, pkgsel, pkgsync, pktanon, pktools, pktstat, plume-creator, psi-plus, qtvirtualkeyboard-opensource-src, sigil, sonnet, sphinxcontrib-spelling, tea, texstudio, texworks, thunderbird
