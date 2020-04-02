@@ -18,16 +18,16 @@ Installing the development files will inform you what version of Nuspell you are
 
 For the Automake build system, add to your `configure.ac` this line:
 
-YOURSOFT_CHECK_PKG_CONFIG_PROVIDER([nuspell], [NUSPELL])
+    YOURSOFT_CHECK_PKG_CONFIG_PROVIDER([nuspell], [NUSPELL])
 
 And the following needs to be added to your `Makefile.am`:
 
-if WITH_NUSPELL
-yoursoft_LTLIBRARIES += yoursoft_nuspell.la
-endif
-yoursoft_nuspell_la_CXXFLAGS = $(AM_CXXFLAGS) $(NUSPELL_CFLAGS) -std=c++17
-yoursoft_nuspell_la_LIBADD = $(NUSPELL_LIBS)
-yoursoft_nuspell_la_SOURCES = yoursoft_nuspell.cpp
+    if WITH_NUSPELL
+    yoursoft_LTLIBRARIES += yoursoft_nuspell.la
+    endif
+    yoursoft_nuspell_la_CXXFLAGS = $(AM_CXXFLAGS) $(NUSPELL_CFLAGS) -std=c++17
+    yoursoft_nuspell_la_LIBADD = $(NUSPELL_LIBS)
+    yoursoft_nuspell_la_SOURCES = yoursoft_nuspell.cpp
 
 Only add `-std=c++17` when you are not building for C++17, but an older version of C++.
 
