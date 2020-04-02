@@ -22,8 +22,7 @@ In your C++ file, add the following lines for including Nuspell:
 
 Dictionaries installed on your system or on the system of your end-user can be searched and found with the following code:
 
-    auto nuspell_finder = nuspell::Finder::search_all_dirs_for_dicts();
-    auto nuspell_paths = nuspell_finder.get_dir_paths();
+TODO copy from readme
 
 We strongly recommend that you do not write your own software for searching and finding installed dictionaries. The methods provided by Nuspell support many operating systems and dictionary locations.
 
@@ -32,12 +31,7 @@ We strongly recommend that you do not write your own software for searching and 
 
 From the found paths now a dictionary can be loaded with:
 
-    Dictionary nuspell;
-    try {
-        nuspell = nuspell::Dictionary::load_from_path(path);
-    } catch (const std::runtime_error& e) {
-        // your error handling goes here
-    }
+TODO copy from readme
 
 Of course, searching, finding and loading dictionaries should be done as little as possible.
 
