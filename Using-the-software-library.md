@@ -1,39 +1,15 @@
 This page provides examples of how to use the software library of Nuspell in other software. At the moment, only the usage in C++ on Debian and Ubuntu is described. Feel free to submit more documentation.
 
 
-# Prerequisites
+# 1. Installation
 
 First, install the development files. Installing the package `libnuspell-dev` is the most common way.
 
+# 2. Linking
 
-# Documentation
+TODO copy cmake find_package example from readme
 
-Installing the development files will inform you what version of Nuspell you are about to use. Please, read the [CHANGELOG.md](https://github.com/nuspell/nuspell/blob/master/CHANGELOG.md) and other release documentation before starting to code. See also [[Enchant integration]] and [[Firefox integration]] for more specific details and commands.
-
-
-# Build system
-
-
-## Automake
-
-For the Automake build system, add to your `configure.ac` this line:
-
-    YOURSOFT_CHECK_PKG_CONFIG_PROVIDER([nuspell], [NUSPELL])
-
-And the following needs to be added to your `Makefile.am`:
-
-    if WITH_NUSPELL
-    yoursoft_LTLIBRARIES += yoursoft_nuspell.la
-    endif
-    yoursoft_nuspell_la_CXXFLAGS = $(AM_CXXFLAGS) $(NUSPELL_CFLAGS) -std=c++17
-    yoursoft_nuspell_la_LIBADD = $(NUSPELL_LIBS)
-    yoursoft_nuspell_la_SOURCES = yoursoft_nuspell.cpp
-
-Only add `-std=c++17` when you are not building for C++17, but an older version of C++.
-
-
-# Implementing
-
+# 3. Implementing
 
 ## Including
 
@@ -41,8 +17,6 @@ In your C++ file, add the following lines for including Nuspell:
 
     #include <nuspell/dictionary.hxx>
     #include <nuspell/finder.hxx>
-    using namespace nuspell;
-
 
 ## Finding dictionaries
 
