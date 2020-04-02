@@ -8,12 +8,16 @@ First, install the development files. Installing the package `libnuspell-dev` is
 
 Use `find_package()` for linking in CMake. An example is:
 
-    cmake
-    find_package(Nuspell)
-    add_executable(myprogram main.cpp)
-    target_link_libraries(myprogram Nuspell::nuspell)
+```cmake
+find_package(Nuspell)
+add_executable(myprogram main.cpp)
+target_link_libraries(myprogram Nuspell::nuspell)
+```
+That is all.
 
-Examples with other build systems can be found in the integration documentation mentioned below.
+If you are using other build system that supports pkg-config, you can link this library with the help of [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/). Such build-systems are Autotools and Meson. Pkg-config also helps to link to libraries when one is directly invoking the compiler on the command line, like in this example:
+
+    g++ example.cxx $(pkg-config --cflags --libs nuspell)
 
 # 3. Implementing
 
@@ -62,10 +66,3 @@ To get a list of suggestions for a word, use the following:
 # 4. Attribution
 
 Before shipping your software, make sure the license of Nuspell is respected and proper attribution is done.
-
-# 5. See also
-
-* [README.md](https://github.com/nuspell/nuspell/blob/master/README.md)
-* [CHANGELOG.md](https://github.com/nuspell/nuspell/blob/master/CHANGELOG.md)
-* [[Enchant integration]]
-* [[Firefox integration]]
