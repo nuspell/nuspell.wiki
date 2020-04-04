@@ -54,7 +54,7 @@ The following C++ code will return a boolean of value true the supplied word is 
     auto word = string("word");
     auto correct = dict.spell(word);
 
-Spell checking is done on a word by word basis and each time the spell checker is agnostic of the context of the word. When checking text containing more than one word, several possibilities exist how to handle this. Examples for this will be added here soon.
+Spell checking is done on a word by word basis and each time the spell checker is agnostic of the context of the word. When you are checking text, you need to split the text to words and call Nuspell functions word by word. The recommended way to get the words of a text is [Unicode text segmentation](https://www.unicode.org/reports/tr29/) which is already implemented in [ICU](http://userguide.icu-project.org/boundaryanalysis), [QT](https://doc.qt.io/qt-5//qtextboundaryfinder.html) and [Boost::Locale](https://www.boost.org/doc/libs/1_72_0/libs/locale/doc/html/boundary_analysys.html) (internally uses ICU). 
 
 ## Suggestions
 
@@ -62,6 +62,45 @@ To get a list of suggestions for a word, use the following:
 
     auto suggestions = vector<string>();
     dict.suggest(word, suggestions);
+
+## Examples
+
+Bellow follows a simple example with simple splitting on white space.
+
+```cpp
+#include <nuspell/dictionary.hxx>
+#include <nuspell/finder.hxx>
+
+using namespace std;
+
+int main()
+{
+	auto dict_finder = nuspell::Finder::search_all_dirs_for_dicts();
+	auto path = dict_finder.get_dictionary_path("en_US");
+
+	auto dict = nuspell::Dictionary::load_from_path(path);
+
+	auto word = string();
+	auto sugs = vector<string>();
+	while (cin >> word) {
+		if (dict.spell(word)) {
+			cout << "Word \"" << word << "\" is ok.\n";
+			continue;
+		}
+
+		cout << "Word \"" << word << "\" is incorrect.\n";
+		dict.suggest(word, sugs);
+		if (sugs.empty())
+			continue;
+		cout << "  Suggestions are: ";
+		for (auto& sug : sugs)
+			cout << sug << ' ';
+		cout << '\n';
+	}
+}
+``` 
+
+Example of using Unicode segmentation can be found in the file `src/nuspell/main.cxx` in the function `segment_loop()`.
 
 # 4. Attribution
 
