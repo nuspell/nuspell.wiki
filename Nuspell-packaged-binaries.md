@@ -25,15 +25,11 @@ Help wanted.
 
 Install the [package](https://software-network.org/org.sw.demo.nuspell) with:
 
-    TODO
+    ./sw install org.sw.demo.nuspell
 
 ### CPPAN
 
-Install the [package](https://cppan.org/pvt.nuspell.org.nuspell) with:
-
-    TODO
-
-CPPAN is still maintained but gradually being replaced by Software Network.
+Install the [package](https://cppan.org/pvt.nuspell.org.nuspell) by using `pvt.nuspell.org.nuspell` according to CPANN's documentation. CPPAN is still maintained but gradually being replaced by Software Network.
 
 
 ## 2 Linux
@@ -42,22 +38,35 @@ See also [package search](https://pkgs.org/search/?q=nuspell) for Linux and Unix
 
 ### Debian
 
-See its [package request](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921). When supported, see also its [package search](https://packages.debian.org/search?keywords=nuspell). Version upgrade requests should be done via `reportbug` on a Debian system. Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging) to build your own packges.
+Help the [package request](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921) get promoted out of [new](https://ftp-master.debian.org/new.html).
+
+<!--Install the [package](https://packages.debian.org/search?keywords=nuspell) with:
+
+    apt-get install nuspell
+
+Version upgrade requests should be done via `reportbug` on a Debian system.-->
+
+Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/deb) to build your own packges.
 
 ### Ubuntu
 
-When imported from Debian, use the [package](https://launchpad.net/ubuntu/+source/nuspell). When supported, see also its [package search](https://packages.ubuntu.com/search?keywords=nuspell). See [Debian](#Debian) for version upgrade requests. Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging) to build your own packges.
+Install the [PPA package](https://launchpad.net/~nuspell/+archive/ubuntu/ppa) with :
 
-The latest stable release can be installed from Nuspell's [PPA](https://launchpad.net/~nuspell/+archive/ubuntu/ppa):
+    add-apt-repository ppa:nuspell/ppa
+    apt-get update
+    apt-get install nuspell
 
-    sudo add-apt-repository ppa:nuspell/ppa
-    sudo apt-get update
-    apt-cache search nuspell
-    sudo apt-get install nuspell
+<!--Install the [package](https://packages.ubuntu.com/search?keywords=nuspell) with:
+
+    apt-get install nuspell-->
+
+Also see [Debian](#debian). Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/deb) to build your own packges.
 
 ### Fedora
 
-Help the [package request](https://bugzilla.redhat.com/show_bug.cgi?id=1820723). Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging) to build your own packges.
+Help the [package request](https://bugzilla.redhat.com/show_bug.cgi?id=1820723).
+
+Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpm) to build your own packges.
 
 <!--Install the [package](https://apps.fedoraproject.org/packages/s/nuspell) with:
 
@@ -81,10 +90,19 @@ See [Fedora](#fedora).
 
 ### Arch Linux
 
-Install the [package](https://aur.archlinux.org/packages/nuspell/) (from UAR) with:
-<!--Install the [package](https://archlinux.org/packages/?q=nuspell) with:-->
+Install the AUR [package](https://aur.archlinux.org/packages/nuspell/) by adding to `/etc/pacman.conf` the following lines:
 
-    pacman -Si nuspell
+    [archlinuxorg]
+    Server = http://repo.archlinux.org/$arch
+
+and then continue with:
+
+    pacman -Sy packer
+    packer -S nuspell
+
+<!--Install the [package](https://archlinux.org/packages/?q=nuspell) with:
+
+    pacman -Si nuspell-->
 
 ### openSUSE
 
@@ -102,7 +120,7 @@ Install the [package](https://packages.gentoo.org/packages/app-text/nuspell) wit
 
 ### Void Linux
 
-Install the [package](https://voidlinux.org/packages/) (search for nuspell) with:
+Install the [package](https://voidlinux.org/packages/) (search for `nuspell`) with:
 
     xbps-install -S nuspell
 
@@ -110,7 +128,7 @@ Install the [package](https://voidlinux.org/packages/) (search for nuspell) with
 
 Install the [package](https://pkgs.alpinelinux.org/packages?name=nuspell) with:
 
-   apkg add nuspell
+    apkg add nuspell
 
 ### OpenMandriva
 
@@ -176,7 +194,7 @@ See also [Vcpkg](#vcpkg) under Platform-independent.
 
 ### Cygwin
 
-Help wanted.
+Help the [package request](https://cygwin.com/pipermail/cygwin/2020-April/244303.html).
 
 <!--Install the [package](https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell) with:
 
@@ -221,11 +239,9 @@ Help the [package request](https://trac.macports.org/ticket/60311).
 
 ### Fink
 
-Help the [package request](https://github.com/fink/fink-distributions/issues/588).
+Install the [package](http://pdb.finkproject.org/pdb/browse.php?summary=nuspell) with:
 
-<!--Install the [package](http://pdb.finkproject.org/pdb/browse.php?summary=nuspell) with:
-
-    fink install nuspell-->
+    fink install nuspell
 
 
 ## 6 Haiku
