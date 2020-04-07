@@ -42,7 +42,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | br\_FR          |                                                      | http://drouizig.org/index.php/en/skrivit-deomp-en |
 | bs\_BA          |                                                      | https://forum.linux.org.ba/           |
 | ca              |                                                      | jmo@softcatala.org, aumeortola@gmail.com |
-| ca\_ES-valencia | https://github.com/wooorm/dictionaries/tree/master/dictionaries/ca_ES-valencia               | tituswormer@gmail.com |
+| ca\_ES-valencia |                                                      |                                       |
 | cs\_CZ          |                                                      | kendy@collabora.com, Pavel@Janik.cz   |
 | da\_DK          |https://extensions.libreoffice.org/extensions/stavekontrolden-danish-dictionary                                                      | http://listarchives.libreoffice.org/da/stavekontrol/ |
 | de\_AT          |                                                      | [Karl Zeiler](mailto:karl.zeiler@t-online.de) |
