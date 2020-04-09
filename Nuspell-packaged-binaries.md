@@ -166,10 +166,19 @@ Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
 
 <!--### AppImage
 
+TODO: refactor to AppImageHub
+
 Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/appimage) with:
 
     wget TODO-->
-  
+
+<!--###Flatpak
+
+TODO: refactor to Flathub
+
+Install the [pacakge](https://github.com/nuspell/misc-nuspell/tree/master/packaging/flatpak) with:
+
+    TODO flatpak-builder --force-clean --install build-dir org.nuspell.Nuspell.yaml-->
 
 
 ## 3 BSD
