@@ -164,6 +164,13 @@ Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
 
     pkgin in nuspell-->
 
+<!--### AppImage
+
+Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/appimage) with:
+
+    wget TODO-->
+  
+
 
 ## 3 BSD
 
