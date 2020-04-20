@@ -64,7 +64,7 @@ Also see [Debian](#debian). Use Nuspell's [source package](https://github.com/nu
 
 ### Fedora
 
-Help the [package request](https://bugzilla.redhat.com/show_bug.cgi?id=1820723).
+Help the [package request](https://bugzilla.redhat.com/show_bug.cgi?id=1807365).
 
 Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpm) to build your own packges.
 
