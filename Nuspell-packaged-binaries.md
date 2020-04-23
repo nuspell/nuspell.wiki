@@ -106,11 +106,9 @@ and then continue with:
 
 ### openSUSE
 
-Help the [package request](https://forums.opensuse.org/showthread.php/539733-Request-for-package-Nuspell).
+Install the [package](https://software.opensuse.org/search?utf8=✓&q=nuspell) with:
 
-<!--Install the [package](https://software.opensuse.org/search?utf8=✓&q=nuspell) with:
-
-    zypper install Nuspell-->
+    zypper install Nuspell
 
 ### Gentoo
 
