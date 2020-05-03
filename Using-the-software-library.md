@@ -17,7 +17,7 @@ That is all.
 
 If you are using other build system, you can link this library with the help of [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/). The build-systems Autotools and Meson directly support this tool. Pkg-config also helps to link to libraries when one is directly invoking the compiler on the command line, like in this example:
 
-    g++ example.cxx $(pkg-config --cflags --libs nuspell)
+    g++ example.cxx -std=c++17 $(pkg-config --cflags --libs nuspell)
 
 # 3. Implementing
 
