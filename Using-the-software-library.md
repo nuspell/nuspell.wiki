@@ -68,6 +68,7 @@ To get a list of suggestions for a word, use the following:
 Bellow follows a simple example with simple splitting on white space.
 
 ```cpp
+#include <iostream>
 #include <nuspell/dictionary.hxx>
 #include <nuspell/finder.hxx>
 
