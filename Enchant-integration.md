@@ -38,10 +38,10 @@ Install manually created or download backage files with
 
 If none of the other options work, install with
 
-    sudo apt-get install g++ cmake libboost-locale-dev libicu-dev
-    wget https://github.com/nuspell/nuspell/archive/v3.0.0.tar.gz
-    tar xf v3.0.0.tar.gz
-    cd nuspell-3.0.0
+    sudo apt-get install g++ cmake libboost-locale-dev libicu-dev ronn
+    wget https://github.com/nuspell/nuspell/archive/v3.1.0.tar.gz
+    tar xf v3.1.0.tar.gz
+    cd nuspell-3.1.0
     mkdir build
     cd build
     cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF ..
