@@ -174,9 +174,15 @@ Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packag
 
 TODO: refactor to Flathub
 
-Install the [pacakge](https://github.com/nuspell/misc-nuspell/tree/master/packaging/flatpak) with:
+Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/flatpak) with:
 
     TODO flatpak-builder --force-clean --install build-dir org.nuspell.Nuspell.yaml-->
+
+### Snap
+
+Install the [package](https://snapcraft.io/nuspell) with:
+
+    snap install nuspell
 
 
 ## 3 BSD
