@@ -126,24 +126,3 @@ Note that any issues relating to the content of dictionary or file  should be re
 If you want to propose an actual code modification, we suggest first to open an issue before you start to write the code. See the guide above.
 
 After that, we follow the standard  GitHub procedure for pull requests: fork, clone the fork, create new branch, commit in the new branch, push, and open the pull request. You should generally branch off master.
-
-# C++ Resources
-
-* Reference style
-    * http://en.cppreference.com/w/cpp
-    * [C++ standards](https://github.com/timsong-cpp/cppwp)
-    * [C99 standard](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)
-
-* Tutorials
-    * [CppCon 2014 video on fast data sructures](https://www.youtube.com/watch?v=fHNmRkzxHWs)
-    * [CppCon 2015 video on measuring performance](https://www.youtube.com/watch?v=nXaxk27zwlk)
-    * [CppCon 2014 video on Unicode in C++](https://www.youtube.com/watch?v=n0GK-9f4dl8)
-    * [CppCon 2017 video on Unicode in C++](https://www.youtube.com/watch?v=ysh2B6ZgNXk)
-    * [CppCon 2017 video on designing libraries with advanced C++ feautures](https://www.youtube.com/watch?v=WsUnnYEKPnI). Key point is "All problems in computer science can be solved by another level of indirection".
-    * Wikibook [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms), e.g. see pimpl
-
-* Boost (C++ libraries)
-    * https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)
-    * http://www.boost.org/doc/libs/1_68_0/
-    * http://www.boost.org/doc/libs/1_68_0/libs/locale/
-    * http://www.boost.org/doc/libs/1_68_0/doc/html/string_algo/
