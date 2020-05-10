@@ -97,6 +97,7 @@ clone it with
 
 Subsequently, get upstream with
 
+    cd enchant
     git remote add upstream https://github.com/AbiWord/enchant.git
     git fetch upstream
 
@@ -111,7 +112,6 @@ So that when needed, rebase with upstream is possible with
 Read the [build instructions](https://github.com/AbiWord/enchant/blob/master/HACKING).
 Then build Enchant according to those with
 
-    cd enchant
     ./bootstrap
     ./configure --enable-relocatable
     make
