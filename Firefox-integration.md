@@ -74,7 +74,7 @@ Then clone the repo with:
 
 _This approach has been abandoned, but left here for documentation purposes._
 
-# 2.c From tarbal (unmaintained)
+## 2.c From tarbal (unmaintained)
 
 Get the download URL from
 https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Source_Code/Downloading_Source_Archives
@@ -89,7 +89,7 @@ Extract and copy with
 
 _This approach has been abandoned, but left here for documentation purposes._
 
-# 2.d From source packages (unmaintained)
+## 2.d From source packages (unmaintained)
 
 If `/etc/apt/sources.list` contains lines similar to
 
