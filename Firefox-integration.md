@@ -1,73 +1,109 @@
-This page documents development of Nuspell integration in Firefox on Ubuntu 18.04 LTS and 19.04.
+This page documents development of Nuspell integration in Firefox on Ubuntu
+20.04 LTS.
 
+# 1 Installing Nuspell
 
-# 1 Build and install Nuspell
+See [[Enchant integration|Enchant-integration#1-build-and-install-nuspell]] to
+install Nuspell for development purposes.
 
-See [[Enchant integration|Enchant-integration#1-build-and-install-nuspell]] to install Nuspell.
+# 2 Downloading Firefox source files
 
+## 2.a From GitHub (preferred)
 
-# 2 Downloading Firefox
+Create a fork of the repo on https://github.com/mozilla/gecko-dev and clone it
+with
 
+    git clone https://github.com/nuspell/gecko-dev.git
 
-# 2.a From tarbal
+Subsequently, get upstream with
 
-Get download URL from
+    cd gecko-dev
+    git remote add upstream https://github.com/mozilla/gecko-dev.git
+    git fetch upstream
+
+So that when needed, rebase with upstream is possible with
+
+    git rebase -i upstream/master
+    git push -f origin
+
+## 2.b From Mercurial (unmaintained)
+
+Follow this [manual](https://developer.mozilla.org/en-US/docs/Mozilla/Mercurial/Installing_Mercurial).
+
+Which will instrcut to install Mercurial. Use:
+
+    sudo apt-get install mercurial k3diff
+
+or see [manual](https://mozilla-version-control-tools.readthedocs.io/en/latest/hgmozilla/installing.html).
+
+Create the resource file `~/.hgrc` with this content:
+
+    [ui]
+    username = Your Name <name@domain.blah>
+    merge = kdiff3
+    
+    [merge-tools]
+    kdiff3.args=--auto -L1 base --L2 local --L3 other $base $local $other -o $output
+    kdiff3.regkey=Software\KDiff3
+    kdiff3.regappend=\kdiff3.exe
+    kdiff3.fixeol=True
+    kdiff3.gui=True
+    
+    [diff]
+    git = 1
+    showfunc = 1
+    unified = 8
+    
+    [defaults]
+    commit = -v
+
+    [extensions]
+    rebase=
+
+Test your installation with:
+
+    hg debuginstall
+
+Then clone the repo with:
+
+    hg clone https://hg.mozilla.org/mozilla-central/ firefox-source
+    cd firefox-source
+    hg status
+    hg log
+    hg diff
+
+_This approach has been abandoned, but left here for documentation purposes._
+
+# 2.c From tarbal (unmaintained)
+
+Get the download URL from
 https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Source_Code/Downloading_Source_Archives
 and download e.g. with
 
-    wget https://archive.mozilla.org/pub/firefox/releases/72.0.2/source/
+    wget https://archive.mozilla.org/pub/firefox/releases/75.0/source/
 
 Extract and copy with
 
-    tar xf firefox-72.0.2.source.tar.xz
-    cp -a firefox-72.0.2 firefox-72.0.2.orig
+    tar xf firefox-75.0.source.tar.xz
+    cp -a firefox-75.0 firefox-75.0.orig
 
+_This approach has been abandoned, but left here for documentation purposes._
 
-# 3 Building Firefox
-
-Install all prerequisists from
-https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Simple_Firefox_build/Linux_and_MacOS_build_preparation
-
-    sudo apt-get install rustc cargo libgtk2.0-dev libgtk-3-dev libgconf2-dev libdbus-glib-1-dev libpulse-dev yasm mercurial
-    cargo install cbindgen
-
-Add to `~/.bash_aliases` the line
-
-    export PATH=~/.cargo/bin;$PATH
-
-and reload with
-
-    . ~/.bash_aliases
-
-Then build with
-
-    ./mach bootstrap
-
-and choose `2` to not use artifacts and two times `Y` for installing packages.
-Choose `Y` to use default build location. Then, choose `n` to disable build
-telemetry. If needed, install mozilla-unified and rerun bootstrap with
-
-    hg clone https://hg.mozilla.org/mozilla-unified
-    ./mach bootstrap
-
-
-**Rest of this page is currently under development!**
-
-# 2.b From source packages
+# 2.d From source packages (unmaintained)
 
 If `/etc/apt/sources.list` contains lines similar to
 
-    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu disco main restricted universe multiverse
-    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu disco-updates main restricted universe multiverse
-    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu disco-backports main restricted universe multiverse
-    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu disco-security main restricted universe multiverse
+    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu focal main restricted universe multiverse
+    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu focal-updates main restricted universe multiverse
+    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu focal-backports main restricted universe multiverse
+    deb [arch=amd64] http://nl.archive.ubuntu.com/ubuntu focal-security main restricted universe multiverse
 
 then make sure also that the source versions are included, e.g.
 
-    deb-src http://nl.archive.ubuntu.com/ubuntu disco main restricted universe multiverse
-    deb-src http://nl.archive.ubuntu.com/ubuntu disco-updates main restricted universe multiverse
-    deb-src http://nl.archive.ubuntu.com/ubuntu disco-backports main restricted universe multiverse
-    deb-src http://nl.archive.ubuntu.com/ubuntu disco-security main restricted universe multiverse
+    deb-src http://nl.archive.ubuntu.com/ubuntu focal main restricted universe multiverse
+    deb-src http://nl.archive.ubuntu.com/ubuntu focal-updates main restricted universe multiverse
+    deb-src http://nl.archive.ubuntu.com/ubuntu focal-backports main restricted universe multiverse
+    deb-src http://nl.archive.ubuntu.com/ubuntu focal-security main restricted universe multiverse
 
 (Make sure to have 30 GBs of free disk space before running the next commands. Aborting the last command or running out of disk space during that command can lock up dozens of GB on an EXT4 partition! Still have to find a remedy for this as the sum of disk free and disk used is less than total disk capacity according to `df`.)
 
@@ -78,5 +114,84 @@ Then run the commands
     apt-get install build-dep firefox
     apt-src install firefox
 
+_This approach has been abandoned, but left here for documentation purposes._
 
-TODO
+# 3 Installing build tools
+
+It is very **important** to (re)read the Mozilla Developers guide as how to
+build Firefox changes regularly.
+
+Install clang:
+
+    apt-get install clang
+
+Note: building with clang version 9 can result in a segmentation fault on some
+hardware and is best avoided. Version 10 is preferred, version 8 also works.
+
+Add at the bottom of (preferably) `~/.profile` or `~/.bash_aliases` the lines:
+
+    export PATH="$HOME/.cargo/bin:$PATH"
+    export PATH="$HOME/.mozbuild/git-cinnabar:$PATH"
+    export PATH="$HOME/.local/bin:$PATH"
+
+Then, run:
+
+    . ~/.profile
+
+or:
+
+    . ~/.bash_aliases
+
+and check if the path has been extended with:
+
+    echop $PATH
+
+Remove previously installed build tools:
+
+    rm -rf ~/.cargo ~/.rustup ~/.mozbuild ~/.cache/pip
+
+Support `pop` as a valid Debian distro by running:
+
+    sed -i -e "s/    'neon',/    'neon',\n    'pop',/" python/mozboot/mozboot/bootstrap.py
+
+Start the bootstrap process with:
+
+    ./mach bootstrap
+
+and choose `2` for building Firefox without artefacts.
+
+When promted for your password to install packages, please do so. Also
+respond to additional questions. Do not install build system telemetry
+and do not install Mercurial (choose `3`) when you are working with Git.
+
+It is possible that you have to rerun `./mach bootstrap`, do that as
+many times as you need to and take note about instructions that are given.
+
+Even if the path has been properly extended, open another shell or terminal
+and run:
+
+    ./mach install-moz-phab
+
+Now you can run:
+
+   ./mach configure
+
+Then build with
+
+    ./mach build
+
+See also https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Simple_Firefox_build/Linux_and_MacOS_build_preparation
+
+<!--to document regarding .mozconfig-->
+<!--ac_add_options - - disable-optimize-->
+<!--ac_add_options - - enable-extensions=spellcheck-->
+<!--ac_add_app_options browser - - enable-application=browser-->
+<!--ac_add_options - - enable-application=browser-->
+<!--ac_add_options - - disable-crypto-->
+<!--mk_add_options MOZ_MAKE_FLAGS="-j4"-->
+
+4. Development
+
+Refactor existing spellchecker to use Nuspell. Use build command from above and
+git to commit to the fork. Eventually, use a PR to submit the work for review at
+Mozilla.
