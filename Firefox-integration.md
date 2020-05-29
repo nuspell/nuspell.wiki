@@ -152,7 +152,9 @@ Remove previously installed build tools:
 
 Support `pop` as a valid Debian distro by running:
 
-    sed -i -e "s/    'neon',/    'neon',\n    'pop',/" python/mozboot/mozboot/bootstrap.py
+    if [ $(grep -c "    'pop'," python/mozboot/mozboot/bootstrap.py) -eq 0 ]; then
+        sed -i -e "s/    'neon',/    'neon',\n    'pop',/" python/mozboot/mozboot/bootstrap.py
+    fi
 
 Start the bootstrap process with:
 
