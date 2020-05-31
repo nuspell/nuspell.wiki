@@ -152,9 +152,11 @@ Remove previously installed build tools:
 
 Support `pop` as a valid Debian distro by running:
 
-    if [ $(grep -c "    'pop'," python/mozboot/mozboot/bootstrap.py) -eq 0 ]; then
-        sed -i -e "s/    'neon',/    'neon',\n    'pop',/" python/mozboot/mozboot/bootstrap.py
+    cd python/mozboot/mozboot/
+    if [ $(grep -c "    'pop'," bootstrap.py) -eq 0 ]; then
+        sed -i -e "s/    'neon',/    'neon',\n    'pop',/" bootstrap.py
     fi
+    cd ../../..
 
 Start the bootstrap process with:
 
@@ -178,7 +180,7 @@ Now you can run:
 
    ./mach configure
 
-Then build with
+Then build with:
 
     ./mach build
 
@@ -192,8 +194,25 @@ See also https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_
 <!--ac_add_options - - disable-crypto-->
 <!--mk_add_options MOZ_MAKE_FLAGS="-j4"-->
 
+Run the application with:
+
+    ./mach run
+
 4. Development
 
 Refactor existing spellchecker to use Nuspell. Use build command from above and
 git to commit to the fork. Eventually, use a PR to submit the work for review at
 Mozilla.
+
+Include in the commit:
+* python/mozboot/mozboot/bootstrap.py 
+
+Skip in the commit (ask Mozilla contact for adding it to `.gitignore`?):
+* ipc/ipdl/ipdl/ipdl_lextab.py
+* ipc/ipdl/ipdl/ipdl_yacctab.py
+
+To update the Nuspell code, do:
+
+    cd extensions/spellcheck/nuspell/
+    ./update.sh 3.1.1 # or ./update.sh nothrows
+    cd ../../..
