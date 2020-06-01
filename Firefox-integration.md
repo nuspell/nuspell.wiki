@@ -198,21 +198,51 @@ Run the application with:
 
     ./mach run
 
-4. Development
+# 4 Development
 
-Refactor existing spellchecker to use Nuspell. Use build command from above and
-git to commit to the fork. Eventually, use a PR to submit the work for review at
+Use two clones, e.g.:
+* `gecko-dev` where development for Nuspell takes place
+* `gecko-dev-existing` where (debug/inspection) runs of the existing
+implementation can be done, but no commits are made
+
+Refactor existing spellchecker to use Nuspell. Use build and run command from
+above and and git to commit to the fork. Separate types of changes in commits,
+such as code, tests, comments, etc.. Use a PR to submit the work for review at
 Mozilla.
 
-Include in the commit:
-* python/mozboot/mozboot/bootstrap.py 
-
-Skip in the commit (ask Mozilla contact for adding it to `.gitignore`?):
+Include in the commit the fix for Pop OS! in
+`python/mozboot/mozboot/bootstrap.py`. Skip in the commit these files (ask
+Mozilla contact for adding it to `.gitignore`?):
 * ipc/ipdl/ipdl/ipdl_lextab.py
 * ipc/ipdl/ipdl/ipdl_yacctab.py
+
+The files are located in `extensions/spellcheck/` with:
+* `nuspell/` Nuspell `src/` with `update.sh`, `tests/`, `glue/` and `patches/`
+* `src/` top-level code
+* `tests/` top-level tests
+* `locales/` default `en_US` dictionary with `update.sh`
+* `idl/` interface definition
+
+To enable debug messages, in `src/mozInlineSpellChecker.cpp` uncomment:
+
+    //#define DEBUG_INLINESPELL
+
+and in `src/mozInlineSpellWordUtil.h` uncomment:
+
+    //#define DEBUG_SPELLCHECK
 
 To update the Nuspell code, do:
 
     cd extensions/spellcheck/nuspell/
     ./update.sh 3.1.1 # or ./update.sh nothrows
     cd ../../..
+
+A test can be run with:
+
+    ./mach run -n \
+      extensions/spellcheck/tests/mochitest/test_bug1170484.html \
+      extensions/spellcheck/tests/mochitest/test_bug1272623.html
+
+where the checking is initialed on a page load and when the text area to check
+is clicked once. The option `-n` prevent loading of a profile with potential
+user dictionary.
