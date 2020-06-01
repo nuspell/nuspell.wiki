@@ -194,11 +194,30 @@ See also https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_
 <!--ac_add_options - - disable-crypto-->
 <!--mk_add_options MOZ_MAKE_FLAGS="-j4"-->
 
+# 4 Documentation
+
+Documentation can be generated with:
+
+    sudo apt-get install npm
+    sudo npm install -g jsdoc@3.5.5
+    ./mach doc
+
+This will start a local web service on port 5500 and open a web browser to it.
+Make sure to stop the web service with `Ctrl+C` when done using the
+documentation. This documentation is not related to using the spelling checker.
+
 Run the application with:
 
     ./mach run
 
-# 4 Development
+When a file called `Doxygen` is present, API documentation can be generated and
+viewed with:
+
+    sudo apt-get install doxygen
+    doxygen
+    firefox doxygen/html/index.html
+
+# 5 Development
 
 Use two clones, e.g.:
 * `gecko-dev` where development for Nuspell takes place
@@ -217,19 +236,24 @@ Mozilla contact for adding it to `.gitignore`?):
 * ipc/ipdl/ipdl/ipdl_yacctab.py
 
 The files are located in `extensions/spellcheck/` with:
-* `nuspell/` Nuspell `src/` with `update.sh`, `tests/`, `glue/` and `patches/`
-* `src/` top-level code
-* `tests/` top-level tests
-* `locales/` default `en_US` dictionary with `update.sh`
-* `idl/` interface definition
+* `nuspell/`: `tests/`, `glue/` and Nuspell `src/` with `update.sh`
+* `src/`: top-level code of the extension
+* `tests/`: top-level tests for the extension
+* `locales/`: default `en_US` dictionary with `update.sh`
+* `idl/`: interface definition of the extension
 
-To enable debug messages, in `src/mozInlineSpellChecker.cpp` uncomment:
+To enable debug messages to the command line, uncomment in
+`src/mozInlineSpellChecker.cpp` the line:
 
     //#define DEBUG_INLINESPELL
 
-and in `src/mozInlineSpellWordUtil.h` uncomment:
+and in `src/mozInlineSpellWordUtil.h` uncomment the line:
 
     //#define DEBUG_SPELLCHECK
+
+Temporary debug messages have been added and start with:
+
+      printf("DEBUG
 
 To update the Nuspell code, do:
 
@@ -243,6 +267,15 @@ A test can be run with:
       extensions/spellcheck/tests/mochitest/test_bug1170484.html \
       extensions/spellcheck/tests/mochitest/test_bug1272623.html
 
-where the checking is initialed on a page load and when the text area to check
-is clicked once. The option `-n` prevent loading of a profile with potential
-user dictionary.
+where the checking is initialed on a page load. When the text area to check is
+clicked once, the check will be done again and if needed the red squiggly lines
+will appear under the incorrectly spelled word.
+
+Note: the option `-n` prevents loading of a profile with potential user
+dictionaries.
+
+# 6 Clean up
+
+    sudo npm uninstall -g jsdoc@3.5.5
+    sudo dpkg -P npm
+    sudo apt-get autoremove
