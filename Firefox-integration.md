@@ -217,6 +217,10 @@ viewed with:
     doxygen
     firefox doxygen/html/index.html
 
+See also:
+* https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Guide/Internal_strings
+* https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Glue_classes
+
 # 5 Development
 
 Use two clones, e.g.:
