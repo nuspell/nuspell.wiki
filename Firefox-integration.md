@@ -116,9 +116,12 @@ it is not supported in the repo.
 
 # 5 Testing
 
-Manual user test can be run with:
+Manual user test can be run with mainly:
 
     ./mach run -n extensions/spellcheck/tests/mochitest/test_bug1170484.html
+
+and additionally:
+
     ./mach run -n extensions/spellcheck/tests/mochitest/test_bug1272623.html
 
 where the checking is initialed on a page load. When the text area to check is
@@ -127,7 +130,19 @@ will appear under the incorrectly spelled word. With right click on an
 incorrectly spelled word, the suggestions can be viewed.
 
 Note: the option `-n` above prevents loading of a profile with potential user
-dictionaries.
+dictionaries. Do not use this option when testing manually installed dictionary.
+
+Install manually Belarusian dictionary Firefox add-on for UTF-8 testing from
+https://addons.mozilla.org/en-US/firefox/addon/belarusian-spellcheck-webext/
+Test `белаурская` which should suggest `беларуская`.
+
+Install manually Russian dictionary Firefox add-on for KOI8-R testing from
+https://addons.mozilla.org/en-US/firefox/addon/russian-spellchecking-dic-3703/
+Test `русксие` which should suggest `русские`.
+
+Install Greek dictionary for UTF-8 system dictionary testing:
+
+    sudo apt-get install hunspell-el
 
 Unit tests can be run with:
 
