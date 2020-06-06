@@ -147,6 +147,7 @@ and test `белаурская` which should be incorrect and suggest `бела�
 
 For testing ISO8859-1 encoding, install Aragonese dictionary
 https://addons.mozilla.org/en-US/firefox/addon/corrector-ortografico-aragones/
+and test `araognés` which should be incorrect and suggest `aragonés`.
 
 For testing ISO8859-2 encoding, install Czech dictionary
 https://addons.mozilla.org/en-US/firefox/addon/czech-spell-checking-dictionar/
@@ -154,12 +155,12 @@ and test `češitna` which should be incorrect and suggest `čeština`.
 
 For testing ISO8859-15 encoding, install Italian dictionary
 https://addons.mozilla.org/en-US/firefox/addon/dizionario-italiano/
-and test `itailano` which should be incorrect and suggest `italiano`.
+and test `itailano` which should be incorrect and suggest `italiano`. **WIP**
 
 For testing KOI8-R encoding, install Russian dictionary from
 Install manually Russian dictionary Firefox add-on for KOI8-R testing from
 https://addons.mozilla.org/en-US/firefox/addon/russian-spellchecking-dic-3703/
-and test `русксие` which should be incorrect and suggest `русские`.
+and test `русксие` which should be incorrect and suggest `русские`. **WIP**
 
 ## 5.3 Manual user test system dictionary
 
@@ -167,17 +168,17 @@ For testing system dictionary with UTF-8 encoding, install Dutch dictionary:
 
     sudo apt-get install hunspell-nl
 
-Test `Nedelrands` which should be incorrect and suggest `Nederlands`.
+Test `Nedelrands` which should be incorrect and suggest `Nederlands`. **WIP**
 
 For testing system dictionary with ISO8859-7 encoding, install Greek dictionary:
 
     sudo apt-get install hunspell-el
 
-Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`.
+Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`. **WIP**
 
 ## 5.4 Unit tests
 
-Unit tests can be run with:
+**WIP** Unit tests can be run with:
 
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell.js
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell_unicode_paths.js
