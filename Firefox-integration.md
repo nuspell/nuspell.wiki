@@ -116,33 +116,66 @@ it is not supported in the repo.
 
 # 5 Testing
 
+See also
+https://developer.mozilla.org/en-US/docs/Mozilla/QA/Running_automated_tests
+
+## 5.1 Manual user tests
+
 Manual user test can be run with mainly:
 
-    ./mach run -n extensions/spellcheck/tests/mochitest/test_bug1170484.html
+    ./mach run extensions/spellcheck/tests/mochitest/test_bug1170484.html
 
 and additionally:
 
-    ./mach run -n extensions/spellcheck/tests/mochitest/test_bug1272623.html
+    ./mach run extensions/spellcheck/tests/mochitest/test_bug1272623.html
 
 where the checking is initialed on a page load. When the text area to check is
 clicked once, the check will be done again and if needed the red squiggly lines
 will appear under the incorrectly spelled word. With right click on an
 incorrectly spelled word, the suggestions can be viewed.
 
-Note: the option `-n` above prevents loading of a profile with potential user
-dictionaries. Do not use this option when testing manually installed dictionary.
+## 5.2 Manual Non-ASCII user tests
 
-Install manually Belarusian dictionary Firefox add-on for UTF-8 testing from
+Dictionaries as add-ons for Firefox can be found at
+https://addons.mozilla.org/en-US/firefox/language-tools/
+Links below can be installed manually by clicking the `Add to Firefox` button.
+
+For testing UTF-8 encoding with non-ASCII characters, install Belarusian
+dictionary
 https://addons.mozilla.org/en-US/firefox/addon/belarusian-spellcheck-webext/
-Test `белаурская` which should suggest `беларуская`.
+and test `белаурская` which should be incorrect and suggest `беларуская`.
 
+For testing ISO8859-1 encoding, install Aragonese dictionary
+https://addons.mozilla.org/en-US/firefox/addon/corrector-ortografico-aragones/
+
+For testing ISO8859-2 encoding, install Czech dictionary
+https://addons.mozilla.org/en-US/firefox/addon/czech-spell-checking-dictionar/
+and test `češitna` which should be incorrect and suggest `čeština`.
+
+For testing ISO8859-15 encoding, install Italian dictionary
+https://addons.mozilla.org/en-US/firefox/addon/dizionario-italiano/
+and test `itailano` which should be incorrect and suggest `italiano`.
+
+For testing KOI8-R encoding, install Russian dictionary from
 Install manually Russian dictionary Firefox add-on for KOI8-R testing from
 https://addons.mozilla.org/en-US/firefox/addon/russian-spellchecking-dic-3703/
-Test `русксие` which should suggest `русские`.
+and test `русксие` which should be incorrect and suggest `русские`.
 
-Install Greek dictionary for UTF-8 system dictionary testing:
+## 5.3 Manual user test system dictionary
+
+For testing system dictionary with UTF-8 encoding, install Dutch dictionary:
+
+    sudo apt-get install hunspell-nl
+
+Test `Nedelrands` which should be incorrect and suggest `Nederlands`.
+
+For testing system dictionary with ISO8859-7 encoding, install Greek dictionary:
 
     sudo apt-get install hunspell-el
+
+Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`.
+
+## 5.4 Unit tests
 
 Unit tests can be run with:
 
@@ -151,12 +184,16 @@ Unit tests can be run with:
 
 Here `test` can also be `xpcshell-test`.
 
+## 5.5 Integration tests
+
 Integration tests can be run with:
 
     ./mach test extensions/spellcheck/tests/mochitest/test_bug1170484.html
     ./mach test extensions/spellcheck/tests/mochitest/test_bug1272623.html
 
 use `Ctrl+Q` to quit a test. Here `test` can also be `mochitest`
+
+## 5.6 Browser chrome tests
 
 Browser chrome tests can be run with:
 
@@ -167,9 +204,6 @@ Here `test` can also be `mochitest-browser` or `mochitest -f browser`.
 All tests can be run with:
 
     ./mach test extensions/spellcheck/
-
-See also
-https://developer.mozilla.org/en-US/docs/Mozilla/QA/Running_automated_tests
 
 # 6 Development
 
