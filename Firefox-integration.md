@@ -219,12 +219,15 @@ Mozilla contact for adding it to `.gitignore`?):
 * ipc/ipdl/ipdl/ipdl_lextab.py
 * ipc/ipdl/ipdl/ipdl_yacctab.py
 
-The files are located in `extensions/spellcheck/` with:
-* `nuspell/`: `tests/`, `glue/` and Nuspell `src/` with `update.sh`
-* `src/`: top-level code of the extension
-* `tests/`: top-level tests for the extension
-* `locales/`: default `en_US` dictionary with `update.sh`
-* `idl/`: interface definition of the extension
+The files are located in `extensions/spellcheck/` and are divided over five
+directories. The interface is defined in `idl/`, not that the implementing
+methods' name all start with an uppercase character. The implementation is in
+`src/'. In `locales/` are the default `en_US` dictionary. Top-level tests for
+the extension are found in `tests/`.
+
+Most relevant directory is `nuspell/` which contains unit tests in `tests/`. The
+Nuspell code is found in `src/` and has an update script. with `update.sh`. Bulk
+of the integration is done in the `glue/`: directory.
 
 To enable debug messages to the command line, uncomment in
 `src/mozInlineSpellChecker.cpp` the line:
@@ -235,7 +238,9 @@ and in `src/mozInlineSpellWordUtil.h` uncomment the line:
 
     //#define DEBUG_SPELLCHECK
 
-Temporary debug messages that have been added and start with:
+but are not that relevant for the intergration.
+
+Temporary debug messages that have been added to source files and start with:
 
       printf("DEBUG
 
