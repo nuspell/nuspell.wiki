@@ -155,12 +155,12 @@ and test `češitna` which should be incorrect and suggest `čeština`.
 
 For testing ISO8859-15 encoding, install Italian dictionary
 https://addons.mozilla.org/en-US/firefox/addon/dizionario-italiano/
-and test `itailano` which should be incorrect and suggest `italiano`. **WIP**
+and test `itailano` which should be incorrect and suggest `italiano`.
 
 For testing KOI8-R encoding, install Russian dictionary from
 Install manually Russian dictionary Firefox add-on for KOI8-R testing from
 https://addons.mozilla.org/en-US/firefox/addon/russian-spellchecking-dic-3703/
-and test `русксие` which should be incorrect and suggest `русские`. **WIP**
+and test `русксие` which should be incorrect and suggest `русские`.
 
 ## 5.3 Manual user test system dictionary
 
