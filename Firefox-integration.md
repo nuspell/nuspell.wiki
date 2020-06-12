@@ -26,6 +26,14 @@ So that when needed, rebase with upstream is possible with:
 
 Best is to stick to a specific working upstream commit during development.
 
+The branch in which the final integration is kept is called `nuspell`. The
+legacy development branch is called `nuspell-old`. Th current development
+branch is `nuspell-dev` and was created with:
+
+    git checkout nuspell
+    git checkout -b nuspell-dev nuspell
+    git push --set-upstream origin nuspell-dev
+
 # 3 Installing build tools
 
 It is very **important** to (re)read the
@@ -238,7 +246,7 @@ and in `src/mozInlineSpellWordUtil.h` uncomment the line:
 
     //#define DEBUG_SPELLCHECK
 
-but are not that relevant for the intergration.
+but are not that relevant for the integration.
 
 Temporary debug messages that have been added to source files and start with:
 
@@ -250,7 +258,44 @@ To update the Nuspell code, do:
     ./update.sh 3.1.1 # or ./update.sh nothrows
     cd ../../..
 
-# 7 Clean up
+# 6 IDE Qt Creator
+
+See https://firefox-source-docs.mozilla.org/contributing/editor.html and
+https://developer.mozilla.org/en-US/docs/Developer_Guide/Editor_Configuration .
+Also activate the plugin called
+`CompilationDatabaseProjectManager (experimental)`. Use the following
+command (until configuration changes):
+
+    ./mach build-backend -b CompileDB
+
+This will generate `./obj-x86_64-pc-linux-gnu/compile_commands.json` which can
+
+
+# 7 Amending ICU congif
+
+After amending `intl/icu/data_filter.json`, do (after at least mach's configure step):
+
+    cd intl/
+    export PYTHONPATH=/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/
+    python ./icu_sources_data.py ..
+
+or more rigorous (not recommended):
+
+    cd intl/
+    sed -i -e 's/^hg /#hg /' update-icu.sh
+    export PYTHONPATH=/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/
+    ./update-icu.sh https://github.com/unicode-org/icu.git release-66-1
+    cd ..
+    ./mach configure
+    ./mach build
+
+Note that in the JSON file, an `exclude` cannot be changed into an `include` but
+simply has to be removed. See also
+https://github.com/unicode-org/icu/blob/master/docs/userguide/icu_data/buildtool.md
+
+Excluding can be omitted by removing the `featureFilters`.
+
+# 8 Clean up
 
     sudo npm uninstall -g jsdoc@3.5.5
     sudo dpkg -P npm
