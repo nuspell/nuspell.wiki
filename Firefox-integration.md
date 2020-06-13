@@ -172,26 +172,40 @@ and test `русксие` which should be incorrect and suggest `русские`
 
 ## 5.3 Manual user test system dictionary
 
+The following lines need to be in `~/.mozbuild/machrc` in order to enable
+searching and loading for system dictionaries:
+
+    [runprefs]
+    spellchecker.dictionary_path=/usr/share/hunspell
+
 For testing system dictionary with UTF-8 encoding, install Dutch dictionary:
 
     sudo apt-get install hunspell-nl
 
-Test `Nedelrands` which should be incorrect and suggest `Nederlands`. **WIP**
+Test `Nedelrands` which should be incorrect and suggest `Nederlands`.
 
 For testing system dictionary with ISO8859-7 encoding, install Greek dictionary:
 
     sudo apt-get install hunspell-el
 
-Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`. **WIP**
+Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`.
+
+**WIP** Suggestions are not the correct ones as they are also influenced by the
+`toTitle()` issue described below.
 
 ## 5.4 Unit tests
 
-**WIP** Unit tests can be run with:
+Unit tests can be run with:
 
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell.js
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell_unicode_paths.js
 
-Here `test` can also be `xpcshell-test`.
+Here `test` can also be `xpcshell-test`. Note that these scripts for the
+Hunspell implementation had a bug and did not read the last line of the good and
+wrong files. This has been fixed here.
+
+**WIP** Some tests fail because `toTitle()` from ICU is returning an empty
+string. Two other issues have been marked with FIXME.
 
 ## 5.5 Integration tests
 
