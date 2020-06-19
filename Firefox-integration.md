@@ -285,29 +285,25 @@ command (until configuration changes):
 This will generate `./obj-x86_64-pc-linux-gnu/compile_commands.json` which can
 
 
-# 7 Amending ICU congif
+# 7 Amending ICU config
 
-After amending `intl/icu/data_filter.json`, do (after at least mach's configure step):
-
-    cd intl/
-    export PYTHONPATH=/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/
-    python ./icu_sources_data.py ..
-
-or more rigorous (not recommended):
+After amending `intl/update-icu.sh`, `intl/icu/data_filter.json`,
+`intl/icu_sources_data.py` and `config/external/icu/i18n/sources.mozbuild` (as
+is found in the repo), do (after at least mach's configure step or a successful
+build):
 
     cd intl/
-    sed -i -e 's/^hg /#hg /' update-icu.sh
-    export PYTHONPATH=/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/
-    ./update-icu.sh https://github.com/unicode-org/icu.git release-66-1
+    export PYTHONPATH="/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/"
+    ./update-icu.sh https://github.com/unicode-org/icu.git release-67-1
     cd ..
-    ./mach configure
     ./mach build
+
+Recovering from a failed build is possible to trigger rebuild for Nuspell source
+files.
 
 Note that in the JSON file, an `exclude` cannot be changed into an `include` but
 simply has to be removed. See also
 https://github.com/unicode-org/icu/blob/master/docs/userguide/icu_data/buildtool.md
-
-Excluding can be omitted by removing the `featureFilters`.
 
 # 8 Clean up
 
