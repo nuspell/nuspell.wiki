@@ -190,9 +190,6 @@ For testing system dictionary with ISO8859-7 encoding, install Greek dictionary:
 
 Test `Εληλνικά` which should be incorrect and suggest `Ελληνικά`.
 
-**WIP** Suggestions are not the correct ones as they are also influenced by the
-`toTitle()` issue described below.
-
 ## 5.4 Unit tests
 
 Unit tests can be run with:
@@ -203,9 +200,6 @@ Unit tests can be run with:
 Here `test` can also be `xpcshell-test`. Note that these scripts for the
 Hunspell implementation had a bug and did not read the last line of the good and
 wrong files. This has been fixed here.
-
-**WIP** Some tests fail because `toTitle()` from ICU is returning an empty
-string. Two other issues have been marked with FIXME.
 
 ## 5.5 Integration tests
 
@@ -272,6 +266,10 @@ To update the Nuspell code, do:
     ./update.sh 3.1.1 # or ./update.sh nothrows
     cd ../../..
 
+Note that files in `config/external/lgpllibs/` has been changed to support
+`nuspell/src` to be included into `lgplslibs` instead of `libxul` because of
+license considerations.
+
 # 6 IDE Qt Creator
 
 See https://firefox-source-docs.mozilla.org/contributing/editor.html and
@@ -297,6 +295,10 @@ build):
     ./update-icu.sh https://github.com/unicode-org/icu.git release-67-1
     cd ..
     ./mach build
+
+The changes to the config and the command to enable `toTitle()` needs to be
+reviewed by Mozilla in order to have to proper commands and no unneeded
+functionality of ICU is exposed.
 
 Recovering from a failed build is possible to trigger rebuild for Nuspell source
 files.
