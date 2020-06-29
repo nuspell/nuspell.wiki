@@ -285,10 +285,18 @@ This will generate `./obj-x86_64-pc-linux-gnu/compile_commands.json` which can
 
 # 7 Amending ICU config
 
-After amending `intl/update-icu.sh`, `intl/icu/data_filter.json`,
-`intl/icu_sources_data.py` and `config/external/icu/i18n/sources.mozbuild` (as
-is found in the repo), do (after at least mach's configure step or a successful
-build):
+The following files influence the ICU config:
+- `intl/update-icu.sh`
+- `intl/icu_sources_data.py`
+- `intl/icu/data_filter.json`
+- `config/external/icu/defs.mozbuild`
+
+Note that in the JSON file, an `exclude` cannot be changed into an `include` but
+simply has to be removed. See also
+https://github.com/unicode-org/icu/blob/master/docs/userguide/icu_data/buildtool.md
+and https://searchfox.org/mozilla-central/source/intl/icu/README.md
+
+A build with altered configuration is done with:
 
     cd intl/
     export PYTHONPATH="/home/USERNAME/WORKSPACE/gecko-dev/python/mozbuild/"
@@ -296,18 +304,16 @@ build):
     cd ..
     ./mach build
 
-The changes to the config and the command to enable `toTitle()` needs to be
-reviewed by Mozilla in order to have to proper commands and no unneeded
-functionality of ICU is exposed.
+Changes to ICU are:
+- enabling break iterator to enable `toTitle()`
+- enabling legacy conversion to support non-UTF character encoding
 
-Recovering from a failed build is possible to trigger rebuild for Nuspell source
-files.
+# 8 Moving to lgpllibs
 
-Note that in the JSON file, an `exclude` cannot be changed into an `include` but
-simply has to be removed. See also
-https://github.com/unicode-org/icu/blob/master/docs/userguide/icu_data/buildtool.md
+Moving `nuspell/src` to lgpllibs is needed for licensing. This is out of scope
+of the integration work. It needs: TODO
 
-# 8 Clean up
+# 9 Clean up
 
     sudo npm uninstall -g jsdoc@3.5.5
     sudo dpkg -P npm
