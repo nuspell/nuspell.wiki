@@ -150,7 +150,7 @@ Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
 
 <!--Update instructions and URL once available in AppImageHub.-->
 
-Download the AppImage from our [GitHub release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.1) with:
+Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.1) with:
 
     wget https://github.com/nuspell/nuspell/releases/download/v3.1.1/Nuspell-3.1.1-x86_64.AppImage
 
