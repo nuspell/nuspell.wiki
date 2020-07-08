@@ -66,7 +66,7 @@ Also see [Debian](#debian). Use Nuspell's [source package](https://github.com/nu
 
 <!-- Use https://apps.fedoraproject.org/packages/s/nuspell when it is online again.-->
 
-Install the Rawhide [package](https://rpmfind.net/linux/rpm2html/search.php?query=nuspell) with:
+Install the [package](https://rpmfind.net/linux/rpm2html/search.php?query=nuspell) from Rawhide with:
 
     dnf install nuspell
 
@@ -134,11 +134,9 @@ See [Homebrew](#homebrew) under macOS.
 
 ### Manjaro
 
-Help the [package request](https://forum.manjaro.org/t/package-request-nuspell/133619).
+Install the [package](https://discover.manjaro.org/packages/nuspell) from the testing repo with:
 
-<!--Install the [package](https://discover.manjaro.org/packages/nuspell) with:
-
-    pacman -Si nuspell-->
+    pacman -Si nuspell
 
 ### SmartOS
 
