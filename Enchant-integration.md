@@ -171,11 +171,15 @@ holding the Nuspell provider implementation
 * [`tests/broker/enchant_broker_set_ordering_tests.cpp`](https://github.com/AbiWord/enchant/blob/master/tests/broker/enchant_broker_set_ordering_tests.cpp)
 by adding Nuspell provider to ordering test fixture
 
+[Version 2.2.8](https://github.com/AbiWord/enchant/releases/tag/v2.2.8) of
+Enchant that was released on 27th of February 2020 contains the Nuspell
+integration.
+
 
 # 6 Improvements
 
 When all is in major distributions, the ordering of Nuspell with regard to other
-spell checkers could be improved.
+spell checkers could be improved, i.e. given a higher priority.
 
 
 # 7 Restoring system
