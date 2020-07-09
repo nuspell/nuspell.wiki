@@ -64,13 +64,11 @@ Also see [Debian](#debian). Use Nuspell's [source package](https://github.com/nu
 
 ### Fedora
 
-Help the [package request](https://bugzilla.redhat.com/show_bug.cgi?id=1807365).
+<!-- Use https://apps.fedoraproject.org/packages/s/nuspell when it is online again.-->
 
-Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/rpm) to build your own packges.
+Install the [package](https://rpmfind.net/linux/rpm2html/search.php?query=nuspell) from Rawhide with:
 
-<!--Install the [package](https://apps.fedoraproject.org/packages/s/nuspell) with:
-
-    dnf install nuspell-->
+    dnf install nuspell
 
 ### Red Hat
 
@@ -90,23 +88,13 @@ See [Fedora](#fedora).
 
 ### Arch Linux
 
-Install the AUR [package](https://aur.archlinux.org/packages/nuspell/) by adding to `/etc/pacman.conf` the following lines:
+Install the [package](https://archlinux.org/packages/?q=nuspell) with:
 
-    [archlinuxorg]
-    Server = http://repo.archlinux.org/$arch
-
-and then continue with:
-
-    pacman -Sy packer
-    packer -S nuspell
-
-<!--Install the [package](https://archlinux.org/packages/?q=nuspell) with:
-
-    pacman -Si nuspell-->
+    pacman -Si nuspell
 
 ### openSUSE
 
-Install the [package](https://software.opensuse.org/search?utf8=✓&q=nuspell) with:
+Install the [package](https://software.opensuse.org/search?utf8=%E2%9C%93&baseproject=ALL&q=nuspell) with:
 
     zypper install Nuspell
 
@@ -130,7 +118,7 @@ Install the [package](https://pkgs.alpinelinux.org/packages?name=nuspell) with:
 
 ### OpenMandriva
 
-Install the [package](https://github.com/OpenMandrivaAssociation/nuspell) with:
+Install the [package](https://abf.openmandriva.org/openmandriva/nuspell/build_lists) with:
 
     urpmi nuspell
 
@@ -140,19 +128,15 @@ Install the [package](https://nixos.org/nixos/packages.html?query=nuspell) with:
 
     nix-env -iA nixos.nuspell
 
-<!--https://github.com/NixOS/nixpkgs/tree/master/pkgs/development/libraries/nuspell-->
-
 ### Linuxbrew
 
 See [Homebrew](#homebrew) under macOS.
 
 ### Manjaro
 
-Help the [package request](https://forum.manjaro.org/t/package-request-nuspell/133619).
+Install the [package](https://discover.manjaro.org/packages/nuspell) from the testing repo with:
 
-<!--Install the [package](https://gitlab.manjaro.org/packages?filter=nuspell) with:
-
-    pacman -Si nuspell-->
+    pacman -Si nuspell
 
 ### SmartOS
 
@@ -162,21 +146,21 @@ Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
 
     pkgin in nuspell-->
 
-<!--### AppImage
+### AppImage
 
-TODO: refactor to AppImageHub
+<!--Update instructions and URL once available in AppImageHub.-->
 
-Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/appimage) with:
+Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.1) with:
 
-    wget TODO-->
+    wget https://github.com/nuspell/nuspell/releases/download/v3.1.1/Nuspell-3.1.1-x86_64.AppImage
 
-<!--###Flatpak
+### Flatpak
 
-TODO: refactor to Flathub
+<!--Once CLI is supported at https://flathub.org/apps/details/org.nuspell.Nuspell, use that URL below.-->
 
-Install the [package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/flatpak) with:
+Install the [package](https://github.com/flathub/org.nuspell.Nuspell) with:
 
-    TODO flatpak-builder --force-clean --install build-dir org.nuspell.Nuspell.yaml-->
+    flatpak install nuspell
 
 ### Snap
 
@@ -251,11 +235,9 @@ Also, help advance the [package request](https://github.com/Homebrew/homebrew-co
 
 ### MacPorts
 
-Help the [package request](https://trac.macports.org/ticket/60311).
+Install the [package](https://www.macports.org/ports.php?by=name&substr=nuspell) with:
 
-<!--Install the [package](https://www.macports.org/ports.php?by=name&substr=nuspell) with:
-
-    port install nuspell-->
+    port install nuspell
 
 ### Fink
 
