@@ -11,15 +11,15 @@ Install the [package](https://github.com/microsoft/vcpkg/tree/master/ports/nuspe
 
 ### Conan.io
 
-Help wanted.
+Contributions are welcome.
 
 ### Cget
 
-Help wanted.
+Contributions are welcome.
 
 ### Hunter
 
-Help wanted.
+Contributions are welcome.
 
 ### Software Network
 
@@ -185,7 +185,7 @@ Install the [package](https://pkgsrc.se/wip/nuspell) with:
 
 ### OpenBSD
 
-Help wanted.
+Contributions are welcome.
 
 <!-- Install the [open ports package](http://openports.se/textproc/nuspell) or the [ports package](http://ports.su/textproc/nuspell) with:
 
@@ -210,11 +210,11 @@ or
 
 ### Msys2
 
-Help wanted.
+Contributions are welcome.
 
 ### Chocolatey
 
-Help wanted.
+Contributions are welcome.
 
 
 ## 5 MacOS
