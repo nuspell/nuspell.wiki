@@ -1,10 +1,12 @@
-This page documents development of Nuspell integration in Firefox on Ubuntu
-20.04 LTS.
+This page documents development of Nuspell integration in Firefox
+
 
 # 1 Prerequisites
 
-Installed prerequisites as documented in the file README.md and
+Alls is done on Ubuntu 20.04 LTS. Installed the prerequisites as is documented
+in the file README.md and
 [[Enchant integration|Enchant-integration#1-build-and-install-nuspell]].
+
 
 # 2 Downloading Firefox source files
 
@@ -26,13 +28,18 @@ So that when needed, rebase with upstream is possible with:
 
 Best is to stick to a specific working upstream commit during development.
 
-The branch in which the final integration is kept is called `nuspell`. The
-legacy development branch is called `nuspell-old`. Th current development
-branch is `nuspell-dev` and was created with:
+The branches where the result can be found are called:
+- nuspell as main branch
+- nuspell-dev as development branch
+- nuspell-icu a branch using ICU file encoding converter instead of Rust libraries.
+
+The legacy development branch is called `nuspell-old`. Development branch are
+are created with e.g.:
 
     git checkout nuspell
     git checkout -b nuspell-dev nuspell
     git push --set-upstream origin nuspell-dev
+
 
 # 3 Installing build tools
 
@@ -103,6 +110,9 @@ and run the application with:
 
     ./mach run
 
+See also the text below called how to amend the ICU configuration.
+
+
 # 4 Documentation
 
 Documentation can be generated with:
@@ -121,6 +131,7 @@ See also online documentation:
 
 Doxygen can also be used to generate API documentation of the source files, but
 it is not supported in the repo.
+
 
 # 5 Testing
 
@@ -197,9 +208,12 @@ Unit tests can be run with:
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell.js
     ./mach test extensions/spellcheck/nuspell/tests/unit/test_nuspell_unicode_paths.js
 
-Here `test` can also be `xpcshell-test`. Note that these scripts for the
-Hunspell implementation had a bug and did not read the last line of the good and
-wrong files. This has been fixed here.
+Here `test` can also be `xpcshell-test`.
+
+Note that these scripts for the Hunspell implementation had a bug and did not
+read the last line of the test data input files (`.good` and `.wrong`). This has
+been fixed in by this project. Additionally, in order to complete the testing,
+testing of suggestions has also been implemented in this test script.
 
 ## 5.5 Integration tests
 
@@ -222,28 +236,7 @@ All tests can be run with:
 
     ./mach test extensions/spellcheck/
 
-# 6 Development
-
-Refactor existing spellchecker to use Nuspell. Use build and run command from
-above and and git to commit to the fork. Separate types of changes in commits,
-such as code, tests, comments, etc.. Use a PR to submit the work for review at
-Mozilla.
-
-Include in the commit the fix for Pop OS! in
-`python/mozboot/mozboot/bootstrap.py`. Skip in the commit these files (ask
-Mozilla contact for adding it to `.gitignore`?):
-* ipc/ipdl/ipdl/ipdl_lextab.py
-* ipc/ipdl/ipdl/ipdl_yacctab.py
-
-The files are located in `extensions/spellcheck/` and are divided over five
-directories. The interface is defined in `idl/`, not that the implementing
-methods' name all start with an uppercase character. The implementation is in
-`src/'. In `locales/` are the default `en_US` dictionary. Top-level tests for
-the extension are found in `tests/`.
-
-Most relevant directory is `nuspell/` which contains unit tests in `tests/`. The
-Nuspell code is found in `src/` and has an update script. with `update.sh`. Bulk
-of the integration is done in the `glue/`: directory.
+## 5.7 Print lines
 
 To enable debug messages to the command line, uncomment in
 `src/mozInlineSpellChecker.cpp` the line:
@@ -256,43 +249,108 @@ and in `src/mozInlineSpellWordUtil.h` uncomment the line:
 
 but are not that relevant for the integration.
 
-Temporary debug messages that have been added to source files and start with:
+Temporary debug messages can also be added to source files and start with:
 
       printf("DEBUG
 
-To update the Nuspell code, do:
-
-    cd extensions/spellcheck/nuspell/
-    ./update.sh 3.1.1 # or ./update.sh nothrows
-    cd ../../..
-
-Note that files in `config/external/lgpllibs/` has been changed to support
-`nuspell/src` to be included into `lgplslibs` instead of `libxul` because of
-license considerations.
-
-# 6 IDE Qt Creator
+## 5.8 Debugger
 
 See https://firefox-source-docs.mozilla.org/contributing/editor.html and
-https://developer.mozilla.org/en-US/docs/Developer_Guide/Editor_Configuration .
-Also activate the plugin called
-`CompilationDatabaseProjectManager (experimental)`. Use the following
-command (until configuration changes):
+https://developer.mozilla.org/en-US/docs/Developer_Guide/Editor_Configuration
+for debugging the application in an IDE. For Qt Creator, activate the plugin
+called `CompilationDatabaseProjectManager (experimental)`.
+
+Use the following command (until configuration changes) to create a compilation
+database:
 
     ./mach build-backend -b CompileDB
 
 This will generate `./obj-x86_64-pc-linux-gnu/compile_commands.json` which can
+is to be used in Qt Creator.
 
 
-# 7 Amending ICU config
+# 6 Development
 
-The following files influence the ICU config:
+The approach has been to refactor the existing spellchecker to use Nuspell. This
+is described here. Where needed, references to git branches and commits are made.
+The build, run and test commands discussed above have been used. The types of
+changes have been separated into different git commits. such as as code, tests,
+comments, etc.
+
+The files are located in `extensions/spellcheck/` and are divided over five
+directories. The interface is defined in `idl/`. Note that the implementing
+methods' name all start with an uppercase character. In `locales/` is the
+default `en_US` dictionary. Top-level tests for the extension are found in
+`tests/` and the implementation is in the `src/` and `nuspell/` directories.
+
+In the latter two, an update script for Nuspell has been added, work has been
+done in the integration called `glue` and functionality that was not needed
+anymore has been removed. Several changes and improvements have been made which
+will be discussed below.
+
+## 6.1 Branches
+
+The most relevant branch for the integration of Nuspell in Firefox for MOSS is
+[nuspell-icu](https://github.com/nuspell/gecko-dev/commits/nuspell-icu). It is
+based on
+[nuspell-dev](https://github.com/nuspell/gecko-dev/commits/nuspell-dev), which
+in its turn is based on
+[nuspell](https://github.com/nuspell/gecko-dev/commits/nuspell).
+See the individual commits for the work done. Since there are some remaining
+issues, the branches have not yet been merged on purpose.
+
+Some of the important refactoring commits are:
+- ["Initial Nuspell integration"](https://github.com/nuspell/gecko-dev/commit/a90c414e11b0281f1f8b3366870fa5695a3ca39f#)
+- ["Update comments in spellchecking code"](https://github.com/nuspell/gecko-dev/commit/9e726683c4a3cef01fd0e0b0fd66695f6ac9d822)
+- ["Update glue and build scripts for Nuspell"](https://github.com/nuspell/gecko-dev/commit/727b981055cf49bc0068d418c00055eaf2f3f137)
+- ["Update Nuspell unit tests and fix test runner"](https://github.com/nuspell/gecko-dev/commit/1a71db7b8d008c308210b1ff70afa854bab3e5c0)
+
+## 6.2 Build process in general
+
+1) In order to support building on [Pop! OS](https://en.wikipedia.org/wiki/Pop!_OS),
+`python/mozboot/mozboot/bootstrap.py` needed to be extended. See
+[addition in "Initial Nuspell integration"](https://github.com/nuspell/gecko-dev/commit/a90c414e11b0281f1f8b3366870fa5695a3ca39f#diff-d79d86e39e235ccc3fd505d0338c3fb1R176)
+
+2) See ["ignore for git generated Python files"](https://github.com/nuspell/gecko-dev/commit/218fa192cfc4fac5e59de2ac771d136f30043b05) to ignore the following generated
+Python files that have to remain outside of git:
+* ipc/ipdl/ipdl/ipdl_lextab.py
+* ipc/ipdl/ipdl/ipdl_yacctab.py
+
+3) ["ICU updater now works also without Mercurial"](https://github.com/nuspell/gecko-dev/commit/e4c5422ea13545de9beb9e7c90df93bf4a88fd70) is a relevant improvement for people
+working via git instead of Mercurial.
+
+## 6.3 Updating Nuspell
+
+An updater script has been added. To update the Nuspell source code, do:
+
+    cd extensions/spellcheck/nuspell/
+    ./update.sh nothrows
+
+This will use a special branch of Nuspell that cannot throw any exceptions, as
+is required by Firefox specifically. Other integrations of Nuspell, such as
+Enchant and our command-line tool, do handle exceptions.
+
+See ["removed unused finder for smaller lib"](https://github.com/nuspell/gecko-dev/commit/721acbe804f9135b3a8d9fcc2a863440f24d0953) to exclude the unused finder source
+files.
+
+## 6.4 Boost
+
+Nuspell uses Boost at compile-time. The needed changes to add the Boost header
+files to the build tree, via an update script, are found in
+["Boost header files support"](https://github.com/nuspell/gecko-dev/commit/53ec65e790eaf63c0ed87f705a3801a43c0d31c8) in `nuspell-icu`.
+
+## 6.5 Amending ICU configuration
+
+Nuspell uses at compile and run-time the ICU library for Unicode information and
+functionality. To minimize the file size of Firefox, Mozilla's developers have
+tuned down the size of ICU. The following files influence the ICU config here:
 - `intl/update-icu.sh`
 - `intl/icu_sources_data.py`
 - `intl/icu/data_filter.json`
 - `config/external/icu/defs.mozbuild`
 
-Note that in the JSON file, an `exclude` cannot be changed into an `include` but
-simply has to be removed. See also
+Note that in the JSON file, an `exclude` cannot be changed into an `include`.
+See also
 https://github.com/unicode-org/icu/blob/master/docs/userguide/icu_data/buildtool.md
 and https://searchfox.org/mozilla-central/source/intl/icu/README.md
 
@@ -304,16 +362,81 @@ A build with altered configuration is done with:
     cd ..
     ./mach build
 
-Changes to ICU are:
-- enabling break iterator to enable `toTitle()`
-- enabling legacy conversion to support non-UTF character encoding
+1) Two changes to ICU were relevant. The break iterator needed to be enabled in
+order to activate `toTitle()`. Nuspell uses capitalization while checking for
+the correct spelling of a word and when finding suggestions. This is
+[non-trivial](https://en.wikipedia.org/wiki/Letter_case#Exceptional_letters_and_digraphs)
+and to prevent differences in Nuspell behavior, only the ICU implementation is
+used. This results in a small increase in size of Firefox. See also
+["ICU with toTitle enabled"](https://github.com/nuspell/gecko-dev/commit/f85fbbd9c9b0a7f5867028e4bf035078a6ca4ed0)
 
-# 8 Moving to lgpllibs
+2) Some unit tests and real-world dictionaries use non-UTF character encoding in
+their files, such as ISO-8859-2, ISO-8859-15, etc. ICU can be reconfigured to
+support these. However, this leads to greater increase of Firefox's file size.
+Since Firefox already contains a Rust library called `encodings_rs` which
+supports these character encodings, that functionality must be used. More on
+this is found below.
 
-Moving `nuspell/src` to lgpllibs is needed for licensing. This is out of scope
-of the integration work. It needs: TODO
+Related tests are found in "Manual Non-ASCII user tests" above. for unit test
+`extensions/spellcheck/nuspell/tests/unit/test_nuspell.js`, the related tests
+are:
+- `condition`
+- `encoding`
+- `fullstrip`
+- `i54980`
 
-# 9 Clean up
+Note that using `encodings_rs` requires a specific patch to be applied in the
+Nuspell update script. This will amend the encoding conversion class.
+
+## 6.6 Licenses
+
+Commits regarding licensing are:
+- ["added Nuspell license"](https://github.com/nuspell/gecko-dev/commit/de49b900ba9bf0db9a002a05368b6dfe0f0faa63)
+- ["reundo nuspell license detail"](https://github.com/nuspell/gecko-dev/commit/a9172cbcad7ce385ed413cfa737befa0b3f4095a)
+- ["updated license header"](https://github.com/nuspell/gecko-dev/commit/8db0c52af3e44c5cbeac940b0b4bbfdd5fab2c7a)
+
+## 6.7 Lgpllibs
+
+Initially, Nuspell was implemented inside of the XUL library and interacted
+successfully with `encodings_rs`. Nuspell, which has an LGPL license, had to be
+moved to the lgpllibs library. See `config/external/lgpllibs/`. This had the
+following implications. The functionality of `encodings_rs` was no longer
+accessible and the Mozilla's string class was not allowed to be used anymore.
+
+The latter could be solved, but making `encodings_rs` accessible to the linker
+for lgpllibs fell outside of the scope of the MOSS project as the implications
+were too many. See also
+["moved nuspell src to lgpllibs"](https://github.com/nuspell/gecko-dev/commit/65ed8ed63363d8a9f070bdf336076e250d92cbc2)
+
+## 6.8 Remaining issues
+
+The following issues remain to make the step from the current implementation of
+Nuspell to a shippable implementation:
+1. Make `encodings_rs` available to lgpllibs for the linker.
+2. Explicitly expose ICU functionality only Needed by Nuspell from xul to lgpllibs.
+3. Expose Nuspell symbols in lgpllibs for Windows DLL.
+4. Minimize usage of Boost where possible and tune update script.
+5. Investigate and, if needed, optimize some specific string operations.
+6. Run fuzzing tests on Nuspell.
+
+## 6.9 Discussion for possible feature requests
+
+1) Nuspell's finder locates dictionaries installed on a system by the user,
+outside of Firefox. If, at a later stage, Mozilla would like use this, it can
+use the finder functionality of Nuspell. This can replace the currently used `spellchecker.dictionary_path=/usr/share/hunspell` in `runprefs` or even pass
+that setting to Nuspell's finder.
+
+2) Firefox is shipped with the `en_US` dictionary and users can install
+additional dictionaries. All of these dictionaries can also be installed by the
+user on the system, outside of Firefox. When Firefox encounters identical
+libraries, only one is offered to the user. Which one is offered is probably
+non-deterministic nor is a specific tactic used, other than no duplicates. This
+could be improved by preferring the dictionaries in Firefox over the
+dictionaries installed on the system, or perhaps exactly the reverse.
+
+# 7 Clean up
+
+A build environment can be cleaned up with:
 
     sudo npm uninstall -g jsdoc@3.5.5
     sudo dpkg -P npm
