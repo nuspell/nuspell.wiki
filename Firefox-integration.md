@@ -418,15 +418,19 @@ Nuspell to a shippable implementation:
 4. Minimize usage of Boost where possible and tune update script.
 5. Investigate and, if needed, optimize some specific string operations.
 6. Run fuzzing tests on Nuspell.
+7. Add Catch2 unit tests to updater and build
 
 ## 6.9 Discussion for possible feature requests
 
-1) Nuspell's finder locates dictionaries installed on a system by the user,
+1) Via Catch2 unit tests, the capitalization of Gecko can be tested and perhaps
+could be used instead of toTitle from ICU. This would reduce the extra size.
+
+2) Nuspell's finder locates dictionaries installed on a system by the user,
 outside of Firefox. If, at a later stage, Mozilla would like use this, it can
 use the finder functionality of Nuspell. This can replace the currently used `spellchecker.dictionary_path=/usr/share/hunspell` in `runprefs` or even pass
 that setting to Nuspell's finder.
 
-2) Firefox is shipped with the `en_US` dictionary and users can install
+3) Firefox is shipped with the `en_US` dictionary and users can install
 additional dictionaries. All of these dictionaries can also be installed by the
 user on the system, outside of Firefox. When Firefox encounters identical
 libraries, only one is offered to the user. Which one is offered is probably
