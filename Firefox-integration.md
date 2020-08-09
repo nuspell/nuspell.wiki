@@ -288,6 +288,14 @@ done in the integration called `glue` and functionality that was not needed
 anymore has been removed. Several changes and improvements have been made which
 will be discussed below.
 
+To create an installer tarbal, run:
+
+    ./mach package
+
+and the resulting file size can be shown with:
+
+    ls -lh obj-*/dist/firefox*.tar.bz2
+
 ## 6.1 Branches
 
 The most relevant branch for the integration of Nuspell in Firefox for MOSS is
