@@ -1,3 +1,7 @@
+<a href="https://repology.org/project/nuspell/versions">
+    <img src="https://repology.org/badge/vertical-allrepos/nuspell.svg" alt="Packaging Status" align="right">
+</a>
+
 Nuspell can be installed easily from a software package. This page provides an overview of all the currently supported platforms for a wide range of popular but also less common operating systems. If you would like to help supporting more packaging systems, please create an [issue](https://github.com/nuspell/nuspell/issues) for it.
 
 Ready to use descriptions of Nuspell can be found at on our [branding](https://github.com/nuspell/misc-nuspell/blob/master/packaging/Branding.md) page. Please, recheck the texts when updating packages for a major version upgrade.
