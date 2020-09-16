@@ -74,6 +74,10 @@ Simply run in the root directory of this project `doxygen` and it will generate
 documentation in `doxygen/html`.This can be viewed by opening in a web browser
 `doxygen/html/index.html`.
 
+# Command-line applications
+
+See POSIX Utility argument syntax http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap12.html for command-line applications such as `nuspell` and `verify`.
+
 # Analysing old Hunspell code
 
 * Generate call graphs with Doxygen
