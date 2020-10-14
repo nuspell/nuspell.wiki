@@ -87,6 +87,24 @@ See POSIX Utility argument syntax http://pubs.opengroup.org/onlinepubs/969991979
 * [Sourcetrail](https://www.sourcetrail.com) is a handy tool to analyze the code
   of version 1.
 
+# Performance Profiling on Linux
+
+1.  Install perf with (do it only once):
+    
+    ```
+    sudo apt install linux-tools-common linux-tools-generic
+    ```
+2.  Enable profiling for non-root users (do it after each restart):
+    
+    ```
+    $ sudo -i
+    # echo 0 > /proc/sys/kernel/perf_event_paranoid
+    # exit
+    ```
+3. Do a Release build with `CXXFLAGS=-fno-omit-frame-pointer`.
+4. Run `perf record -g -- ./src/tools/nuspell /usr/share/dict/wordlist`
+5. Analyze the output with the tool [Hotspot](https://github.com/KDAB/hotspot).
+
 # Guidelines for external contributors
 
 ## Opening issues
