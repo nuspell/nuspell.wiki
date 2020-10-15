@@ -39,15 +39,11 @@ See also [package search](https://pkgs.org/search/?q=nuspell) for Linux and Unix
 
 ### Debian
 
-Help the [package request](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=925921) get promoted out of [new](https://ftp-master.debian.org/new.html).
+Install the [package](https://packages.debian.org/source/bullseye/nuspell) with:
 
-<!--Install the [package](https://packages.debian.org/search?keywords=nuspell) with:
+    apt-get install nuspell libnuspell-dev
 
-    apt-get install nuspell
-
-Version upgrade requests should be done via `reportbug` on a Debian system.-->
-
-Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/deb) to build your own packges.
+Version upgrade requests should be done via `reportbug` on a Debian system.
 
 ### Ubuntu
 
@@ -55,19 +51,15 @@ Install the [PPA package](https://launchpad.net/~nuspell/+archive/ubuntu/ppa) wi
 
     add-apt-repository ppa:nuspell/ppa
     apt-get update
-    apt-get install nuspell
+    apt-get install nuspell libnuspell-dev
 
 <!--Install the [package](https://packages.ubuntu.com/search?keywords=nuspell) with:
 
     apt-get install nuspell-->
 
-Also see [Debian](#debian). Use Nuspell's [source package](https://github.com/nuspell/misc-nuspell/tree/master/packaging/deb) to build your own packges.
-
 ### Fedora
 
-<!-- Use https://apps.fedoraproject.org/packages/s/nuspell when it is online again.-->
-
-Install the [package](https://rpmfind.net/linux/rpm2html/search.php?query=nuspell) from Rawhide with:
+Install the [package](https://src.fedoraproject.org/rpms/nuspell) from Rawhide with:
 
     dnf install nuspell
 
@@ -89,13 +81,13 @@ See [Fedora](#fedora).
 
 ### Arch Linux
 
-Install the [package](https://archlinux.org/packages/?q=nuspell) with:
+Install the [package](https://www.archlinux.org/packages/extra/x86_64/nuspell/) with:
 
     pacman -Si nuspell
 
 ### openSUSE
 
-Install the [package](https://software.opensuse.org/search?utf8=%E2%9C%93&baseproject=ALL&q=nuspell) with:
+Install the [package](https://build.opensuse.org/package/show/openSUSE:Factory/nuspell) with:
 
     zypper install Nuspell
 
@@ -129,10 +121,6 @@ Install the [package](https://nixos.org/nixos/packages.html?query=nuspell) with:
 
     nix-env -iA nixos.nuspell
 
-### Linuxbrew
-
-See [Homebrew](#homebrew) under macOS.
-
 ### Manjaro
 
 Install the [package](https://discover.manjaro.org/packages/nuspell) from the testing repo with:
@@ -151,9 +139,9 @@ Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
 
 <!--Update instructions and URL once available in AppImageHub.-->
 
-Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.1) with:
+Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.2) with:
 
-    wget https://github.com/nuspell/nuspell/releases/download/v3.1.1/Nuspell-3.1.1-x86_64.AppImage
+    wget https://github.com/nuspell/nuspell/releases/download/v3.1.2/Nuspell-3.1.2-x86_64.AppImage
 
 ### Flatpak
 
@@ -211,7 +199,9 @@ or
 
 ### Msys2
 
-Contributions are welcome.
+Install the [package](https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-nuspell/PKGBUILD) with:
+
+    pacman -S mingw-w64-x86_64-nuspell
 
 ### Chocolatey
 
