@@ -33,11 +33,6 @@ Install the [package](https://software-network.org/org.sw.demo.nuspell) with:
 
     ./sw install org.sw.demo.nuspell
 
-### CPPAN
-
-Install the [package](https://cppan.org/pvt.nuspell.org.nuspell) by using `pvt.nuspell.org.nuspell` according to CPANN's documentation. CPPAN is still maintained but gradually being replaced by Software Network.
-
-
 ## 2 Linux
 
 See also [package search](https://pkgs.org/search/?q=nuspell) for Linux and Unix.
