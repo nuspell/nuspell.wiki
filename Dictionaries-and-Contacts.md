@@ -56,7 +56,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | en\_US          |                                                      |                                       |
 | en\_ZA          |                                                      |                                       |
 | es\_ES          | https://github.com/sbosio/rla-es                     | santiago.bosio@gmail.com              |
-| eu              |                                                      |                                       |
+| eu              | http://xuxen.eus/fr/telecharger                      | xuxen@elhuyar.eus                     |
 | fo              | http://fo.speling.org                                | jacob@flug.fo                         |
 | fr              | https://www.dicollecte.org/home.php?prj=fr           | [Olivier R.](mailto:dicollecte@free.fr) |
 | fy\_NL          | https://taalweb.frl/downloads                        | [Fryske Akademy](https://fryske-akademy.nl) |
@@ -144,6 +144,7 @@ Debian | Upstream | Email | Issues | Ubuntu
 [wswiss](https://packages.debian.org/stable/wswiss)               | https://www.j3e.de/ispell/igerman98/index_en.html                      | bjoern@j3e.de                     | OKAY ~~[901388](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=901388)~~ | [igerman98](https://launchpad.net/ubuntu/+source/igerman98)
 [wukrainian](https://packages.debian.org/stable/wukrainian)               |                                                     | eugen@debian.org                  | OKAY | [ispell-uk](https://launchpad.net/ubuntu/+source/ispell-uk)
 
+Requested word list for Basque at the makes of Hunspell dictionary for Basque.
 
 # 5 Reported issues
 
@@ -172,6 +173,7 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  | [#118344 No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
 | | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
 | | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
+| | | | reported /None issue hunspell-eu by email |
 
 Related issues:
 * https://bugs.documentfoundation.org/show_bug.cgi?id=108728
