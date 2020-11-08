@@ -7,7 +7,6 @@
 
 * [[Developer guidelines]]
 * [[IDE Setup]]
-* [[Code of Conduct]]
 
 # Dictionary Maintenance
 
