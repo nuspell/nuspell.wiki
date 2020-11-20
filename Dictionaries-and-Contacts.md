@@ -174,6 +174,10 @@ Note that bugs are not always reported upstream as community bug trackers might 
 | | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
 | | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
 | | | | reported /None issue hunspell-eu by email |
+| | | https://bugs.documentfoundation.org/show_bug.cgi?id=138368 | also send email to upstream author |
+| | | https://bugs.documentfoundation.org/show_bug.cgi?id=138369 | |
+| | | https://bugs.documentfoundation.org/show_bug.cgi?id=138370 | |
+| | | https://bugs.documentfoundation.org/show_bug.cgi?id=138371 | |
 
 Related issues:
 * https://bugs.documentfoundation.org/show_bug.cgi?id=108728
