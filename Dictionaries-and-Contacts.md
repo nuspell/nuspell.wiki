@@ -173,7 +173,7 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  | [#118344 No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
 | | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
 | | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
-| | | | reported /None issue hunspell-eu by email |
+| | | | reported /None issue hunspell-eu by email, confirmed to be fixed by upstream author |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138368 | also send email to upstream author |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138369 | |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138370 | |
