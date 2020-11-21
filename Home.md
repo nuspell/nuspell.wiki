@@ -30,6 +30,5 @@ Nuspell can be found on the following social media for announcement of releases 
 * [Nuspell](https://nuspell.github.io)
 
 Temporarily unused are:
-* [Reddit](https://reddit.com/r/nuspell)
 * [Instagram](https://instagram.com/nuspell)
 * [Pinterest](https://pinterest.com/nuspell)
