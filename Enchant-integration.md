@@ -38,7 +38,7 @@ Install manually created or download package files with
 
 If none of the other options work, install with
 
-    sudo apt-get install g++ cmake libboost-locale-dev libicu-dev ronn
+    sudo apt-get install g++ cmake libboost-locale-dev libicu-dev pandoc
     wget https://github.com/nuspell/nuspell/archive/v4.1.0.tar.gz
     tar xf v4.1.0.tar.gz
     cd nuspell-4.1.0
