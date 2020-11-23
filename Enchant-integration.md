@@ -30,18 +30,18 @@ installation command fom above.
 
 ## 1.c From package files
 
-Install manually created or download backage files with
+Install manually created or download package files with
 
-    sudo dpkg -i libnuspell-dev_3*.deb libnuspell3_3*.deb
+    sudo dpkg -i libnuspell-dev*.deb libnuspell*.deb
 
 ## 1.d From source
 
 If none of the other options work, install with
 
     sudo apt-get install g++ cmake libboost-locale-dev libicu-dev ronn
-    wget https://github.com/nuspell/nuspell/archive/v3.1.0.tar.gz
-    tar xf v3.1.0.tar.gz
-    cd nuspell-3.1.0
+    wget https://github.com/nuspell/nuspell/archive/v4.1.0.tar.gz
+    tar xf v4.1.0.tar.gz
+    cd nuspell-4.1.0
     mkdir build
     cd build
     cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF ..
@@ -56,14 +56,13 @@ Hence, `make test` contains no tests.
 
 Building with a specific version of a specific compiler can be done with e.g.
 
-    cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
+    cmake -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/gcc-7 -DCMAKE_CXX_COMPILER=/usr/bin/g++-7 ..
 
 or
 
-    cmake -DBUILD_SHARED_LIBS=ON -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
+    cmake -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=/usr/bin/clang-8 -DCMAKE_CXX_COMPILER=/usr/bin/clang++-8 ..
 
-Note that `-DBUILD_SHARED_LIBS=ON` is needed to build `nuspell.a` and
-`nuspell.so*`. `-DBUILD_TESTING=OFF` is needed to prevent testing and therefore
+Note that `-DBUILD_TESTING=OFF` is needed to prevent testing and therefore
 downloading of Catch2 via git.
 
 The installation can be tested with
