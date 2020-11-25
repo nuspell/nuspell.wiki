@@ -178,6 +178,7 @@ Note that bugs are not always reported upstream as community bug trackers might 
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138369 | |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138370 | |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138371 | |
+| | | https://bugs.documentfoundation.org/show_bug.cgi?id=138495 | |
 
 Related issues:
 * https://bugs.documentfoundation.org/show_bug.cgi?id=108728
