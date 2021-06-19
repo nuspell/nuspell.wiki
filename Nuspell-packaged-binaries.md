@@ -15,69 +15,44 @@ Install the [package](https://github.com/microsoft/vcpkg/tree/master/ports/nuspe
 
     ./vcpkg install nuspell
 
-### Conan.io
-
-Contributions are welcome.
-
-### Cget
-
-Contributions are welcome.
-
-### Hunter
-
-Contributions are welcome.
-
 ### Software Network
 
 Install the [package](https://software-network.org/org.sw.demo.nuspell) with:
 
     ./sw install org.sw.demo.nuspell
 
+<!-- Other package managers, maybe TODO: Conan.io, Cget, Hunter  -->
+
 ## 2 Linux
 
 See also [package search](https://pkgs.org/search/?q=nuspell) for Linux and Unix.
+
+### Ubuntu
+
+On Ubuntu 21.04+ install simply with:
+
+     apt install nuspell libnuspell-dev
+
+On older Ubuntu versions install via the
+[PPA package](https://launchpad.net/~nuspell/+archive/ubuntu/ppa) with:
+
+    add-apt-repository ppa:nuspell/ppa
+    apt update
+    apt install nuspell libnuspell-dev
 
 ### Debian
 
 Install the [package](https://packages.debian.org/source/bullseye/nuspell) with:
 
-    apt-get install nuspell libnuspell-dev
+    apt install nuspell libnuspell-dev
 
 Version upgrade requests should be done via `reportbug` on a Debian system.
 
-### Ubuntu
-
-Install the [PPA package](https://launchpad.net/~nuspell/+archive/ubuntu/ppa) with :
-
-    add-apt-repository ppa:nuspell/ppa
-    apt-get update
-    apt-get install nuspell libnuspell-dev
-
-<!--Install the [package](https://packages.ubuntu.com/search?keywords=nuspell) with:
-
-    apt-get install nuspell-->
-
 ### Fedora
 
-Install the [package](https://src.fedoraproject.org/rpms/nuspell) from Rawhide with:
+Install the [package](https://src.fedoraproject.org/rpms/nuspell) with:
 
     dnf install nuspell
-
-### Red Hat
-
-See [Fedora](#fedora).
-
-<!--Install the [package](https://access.redhat.com/search/#/?q=nuspell) with:
-
-    yum install nuspell-->
-
-### CentOS
-
-See [Fedora](#fedora).
-
-<!--Install the [package](https://access.redhat.com/search/#/?q=nuspell) with:
-
-    yum install nuspell-->
 
 ### Arch Linux
 
@@ -127,21 +102,11 @@ Install the [package](https://discover.manjaro.org/packages/nuspell) from the te
 
     pacman -Si nuspell
 
-### SmartOS
-
-Help the [package request](https://github.com/joyent/pkgsrc/issues/250).
-
-<!--Install the [package](https://github.com/OpenMandrivaAssociation/nuspell) with:
-
-    pkgin in nuspell-->
-
 ### AppImage
 
 <!--Update instructions and URL once available in AppImageHub.-->
 
-Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases/tag/v3.1.2) with:
-
-    wget https://github.com/nuspell/nuspell/releases/download/v3.1.2/Nuspell-3.1.2-x86_64.AppImage
+Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases).
 
 ### Flatpak
 
@@ -162,7 +127,8 @@ Install the [package](https://snapcraft.io/nuspell) with:
 
 ### FreeBSD
 
-Install the [package](https://www.freebsd.org/cgi/ports.cgi?query=nuspell) ([details](https://www.freshports.org/textproc/nuspell)) with:
+Install the [package](https://www.freebsd.org/cgi/ports.cgi?query=nuspell)
+([details](https://www.freshports.org/textproc/nuspell)) with:
 
     pkg install nuspell
 
@@ -172,41 +138,23 @@ Install the [package](https://pkgsrc.se/wip/nuspell) with:
 
     pkg_add nuspell
 
-### OpenBSD
-
-Contributions are welcome.
-
-<!-- Install the [open ports package](http://openports.se/textproc/nuspell) or the [ports package](http://ports.su/textproc/nuspell) with:
-
-    pkg_add nuspell-->
-
 
 ## 4 Windows
 
-See also [Vcpkg](#vcpkg) under Platform-independent.
+Using [Vcpkg](#vcpkg) is the recommended way to use the library on Windows,
+especially for MSVC.
 
-### Cygwin
-
-Help the [package request](https://cygwin.com/pipermail/cygwin/2020-April/244303.html).
-
-<!--Install the [package](https://cygwin.com/cgi-bin2/package-grep.cgi?grep=nuspell) with:
-
-    setup-x86_64.exe -q -P nuspell
-
-or
-
-    setup-x86.exe -q -P nuspell-->
 
 ### Msys2
+
+Using MSYS2 is the recommended way to get the CLI tool. The package for Nuspell
+in MSYS2 also provides the library ready to be used by the GCC in MSYS2.
 
 Install the [package](https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-nuspell/PKGBUILD) with:
 
     pacman -S mingw-w64-x86_64-nuspell
 
-### Chocolatey
-
-Contributions are welcome.
-
+<!-- Maybe todo: cygwin https://cygwin.com/packages.html, chocolatey, scoop  -->
 
 ## 5 MacOS
 
@@ -218,11 +166,8 @@ Install the formula from our [tap](https://github.com/nuspell/homebrew-nuspell) 
     brew update
     brew reinstall -v -s nuspell && brew test -v nuspell
 
-Also, help advance the [package request](https://github.com/Homebrew/homebrew-core/pull/50685#issuecomment-591614333).
-
-<!--Install the [formula](https://formulae.brew.sh/formula/nuspell) with:
-
-    brew install nuspell-->
+<!-- See https://github.com/Homebrew/homebrew-core/pull/50685#issuecomment-591614333
+about including into official Homebrew. -->
 
 ### MacPorts
 
@@ -239,8 +184,6 @@ Install the [package](http://pdb.finkproject.org/pdb/browse.php?summary=nuspell)
 
 ## 6 Haiku
 
-Help [packaging](https://github.com/haikuports/haikuports/issues/4718).
+Install the [package](https://depot.haiku-os.org/#!/?srchexpr=nuspell) with:
 
-<!--Install the [package](https://depot.haiku-os.org/#!/?srchexpr=nuspell) with:
-
-    pkgman install nuspell-->
+    pkgman install nuspell
