@@ -15,13 +15,14 @@ Install the [package](https://github.com/microsoft/vcpkg/tree/master/ports/nuspe
 
     ./vcpkg install nuspell
 
-### Software Network
+<!--
+### Software Network (OUTDATED)
 
 Install the [package](https://software-network.org/org.sw.demo.nuspell) with:
 
     ./sw install org.sw.demo.nuspell
 
-<!-- Other package managers, maybe TODO: Conan.io, Cget, Hunter  -->
+Other package managers, maybe TODO: Conan.io, Cget, Hunter  -->
 
 ## 2 Linux
 
@@ -58,7 +59,7 @@ Install the [package](https://src.fedoraproject.org/rpms/nuspell) with:
 
 Install the [package](https://www.archlinux.org/packages/extra/x86_64/nuspell/) with:
 
-    pacman -Si nuspell
+    pacman -S nuspell
 
 ### openSUSE
 
