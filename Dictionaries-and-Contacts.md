@@ -41,8 +41,8 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | bn\_BD          |                                                      | santhosh.thottingal@gmail.com         |
 | br\_FR          |                                                      | http://drouizig.org/index.php/en/skrivit-deomp-en |
 | bs\_BA          |                                                      | https://forum.linux.org.ba/           |
-| ca              |                                                      | jmo@softcatala.org, aumeortola@gmail.com |
-| ca\_ES-valencia |                                                      |                                       |
+| ca              | https://www.softcatala.org/ , https://github.com/Softcatala/catalan-dict-tools/                                                      | jmo@softcatala.org, aumeortola@gmail.com |
+| ca\_ES-valencia | see above                                            |                                       |
 | cs\_CZ          |                                                      | kendy@collabora.com, Pavel@Janik.cz   |
 | da\_DK          |https://extensions.libreoffice.org/extensions/stavekontrolden-danish-dictionary                                                      | http://listarchives.libreoffice.org/da/stavekontrol/ |
 | de\_AT          |                                                      | [Karl Zeiler](mailto:karl.zeiler@t-online.de) |
