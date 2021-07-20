@@ -74,6 +74,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | lb              | https://github.com/spellchecker-lu/dictionary-lb-lu  | michel@spellchecker.lu                |
 | lo\_LA          |                                                      |                                       |
 | lt\_LT          |                                                      |                                       |
+| lv\_LV          | https://sourceforge.net/projects/openoffice-lv/      |                                       |
 | ml\_IN          |                                                      |                                       |
 | nb\_NO          |                                                      |                                       |
 | ne\_NP          |                                                      |                                       |
