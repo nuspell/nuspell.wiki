@@ -61,7 +61,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | fr              | https://www.dicollecte.org/home.php?prj=fr           | [Olivier R.](mailto:dicollecte@free.fr) |
 | fy\_NL          | https://taalweb.frl/downloads                        | [Fryske Akademy](https://fryske-akademy.nl) |
 | gd\_GB          |                                                      | kscanne@gmail.com                     |
-| gl\_ES          | https://github.com/meixome/hunspell-gl               |                                       |
+| gl\_ES          | New: https://gitlab.com/proxecto-trasno/hunspell-gl , Old: https://github.com/meixome/hunspell-gl |             |
 | gu\_IN          | http://www.utkarsh.org/dictionary                    | [Kartik Mistry](mailto:kartik.mistry@gmail.com) |
 | he\_IL          | http://hspell.ivrix.org.il/                          | nyh@math.technion.ac.il, danken@cs.technion.ac.il |
 | hi\_IN          | http://www.janabhaaratii.org.in                      | [The janabhaaratii Team](mailto:janabhaaratii@ncst.ernet.in) |
