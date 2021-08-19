@@ -161,10 +161,10 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  | [#117408 Clean up dictionary file headers from licenses and whitespace](https://bugs.documentfoundation.org/show_bug.cgi?id=117408) |  |
 |  | ~~[#898709 myspell-bg: Convert into dummy transitional package depending on hunspell-bg](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898709)~~ |  |  |
 |  | [#898710 myspell-cs: Convert into dummy transitional package depending on hunspell-cs](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898710) |  |  |
-|  | [#898711 myspell-da: Convert into dummy transitional package depending on hunspell-da](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711) |  |  |
+|  | ~~[#898711 myspell-da: Convert into dummy transitional package depending on hunspell-da](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898711)~~ |  |  |
 |  | [#898712 myspell-el-gr: Convert into dummy transitional package depending on hunspell-el-gr](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898712) |  |  |
 |  | [#898713 myspell-en-au: Convert into dummy transitional package depending on hunspell-en-au](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898713) |  |  |
-|  | [#898714 myspell-es: Convert into dummy transitional package depending on hunspell-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898714) |  |  |
+|  | ~~[#898714 myspell-es: Convert into dummy transitional package depending on hunspell-es](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898714)~~ |  |  |
 |  | [#898717 myspell-gd: Convert into dummy transitional package depending on hunspell-gd](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=898717) |  |  |
 |  | [#908041 myspell-hy: Convert into dummy transitional package depending on hunspell-hy](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=908041) |  |  |
 |  |  |  | ~~[#3219 hunspell-gd: Improvements for Gaelic spell checker](http://www.foramnagaidhlig.net/foram/viewtopic.php?f=28&t=3219)~~ |
@@ -172,8 +172,8 @@ Note that bugs are not always reported upstream as community bug trackers might 
 |  |  |  | ~~[#576 Hungarian:  Parameters for COMPOUNDWORDMAX](https://github.com/hunspell/hunspell/issues/576)~~ |
 |  |  | ~~[#118343 Correct affix error in German spelling dictionaries](https://bugs.documentfoundation.org/show_bug.cgi?id=118343)~~ |  |
 |  |  | [#118344 No suggest flag for African English is used incorrectly](https://bugs.documentfoundation.org/show_bug.cgi?id=118344) |  |
-| | | | [#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256) |
-| | | | [#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257) |
+| | | | ~~[#256 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/256)~~ Fixed in new upstream on Gitlab |
+| | | | ~~[#257 hunspell-gl](https://github.com/meixome/hunspell-gl/issues/257)~~ Fixed in new upstream on Gitlab |
 | | | | reported /None issue hunspell-eu by email, confirmed to be fixed by upstream author |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138368 | also send email to upstream author |
 | | | https://bugs.documentfoundation.org/show_bug.cgi?id=138369 | |
