@@ -41,6 +41,8 @@ On older Ubuntu versions install via the
     apt update
     apt install nuspell libnuspell-dev
 
+This PPA won't be updated anymore. Use official Ubuntu repositories if possible or build from source.
+
 ### Debian
 
 Install the [package](https://packages.debian.org/source/bullseye/nuspell) with:
