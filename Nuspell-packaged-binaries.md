@@ -34,15 +34,6 @@ On Ubuntu 21.04+ install simply with:
 
      apt install nuspell libnuspell-dev
 
-On older Ubuntu versions install via the
-[PPA package](https://launchpad.net/~nuspell/+archive/ubuntu/ppa) with:
-
-    add-apt-repository ppa:nuspell/ppa
-    apt update
-    apt install nuspell libnuspell-dev
-
-This PPA won't be updated anymore. Use official Ubuntu repositories if possible or build from source.
-
 ### Debian
 
 Install the [package](https://packages.debian.org/source/bullseye/nuspell) with:
