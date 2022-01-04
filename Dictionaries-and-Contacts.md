@@ -78,9 +78,9 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | ml\_IN          |                                                      |                                       |
 | nb\_NO          |                                                      |                                       |
 | ne\_NP          |                                                      |                                       |
-| nl\_NL, Dutch   | http://opentaal.org                                  | [OpenTaal](mailto:info@opentaal.org) |
+| nl\_NL, Dutch   | http://opentaal.org                                  | [OpenTaal](mailto:info@opentaal.org)  |
 | nn\_NO          |                                                      |                                       |
-| oc\_FR          |                                                      |                                       |
+| oc\_FR          | https://gitlab.com/taissou/hunspell-files-for-occitan-lengadocian/                           |
 | pl\_PL          |                                                      |                                       |
 | pt\_BR          |                                                      |                                       |
 | pt\_PT          |                                                      |                                       |
