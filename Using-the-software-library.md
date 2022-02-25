@@ -17,7 +17,9 @@ That is all.
 
 If you are using other build system, you can link this library with the help of [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/). The build-systems Autotools and Meson directly support this tool. Pkg-config also helps to link to libraries when one is directly invoking the compiler on the command line, like in this example:
 
-    g++ example.cxx -std=c++17 $(pkg-config --cflags --libs nuspell)
+```sh
+g++ example.cxx -std=c++17 $(pkg-config --cflags --libs nuspell)
+```
 
 # 3. Implementing
 
@@ -25,25 +27,44 @@ If you are using other build system, you can link this library with the help of 
 
 In your C++ file, add the following lines for including Nuspell:
 
-    #include <nuspell/dictionary.hxx>
-    #include <nuspell/finder.hxx>
+```cpp
+#include <nuspell/dictionary.hxx>
+#include <nuspell/finder.hxx>
+```
 
 ## Finding dictionaries
 
 Dictionaries installed on your system or on the system of your end-user can be searched and found with the following code:
 
-    auto dict_finder = nuspell::Finder::search_all_dirs_for_dicts();
-    auto path = dict_finder.get_dictionary_path("en_US");
+```cpp
+auto dirs = vector<filesystem::path>();
+nuspell::append_default_dir_paths(dirs);
+auto dict_path = nuspell::search_dirs_for_one_dict(dirs, "en_US");
+if (empty(dict_path))
+	return 1; // Return error because we can not find the requested
+	          // dictionary.
+```
 
 We strongly recommend that you do not write your own software for searching and finding installed dictionaries. The methods provided by Nuspell support many operating systems and dictionary locations. To get a list of all available dictionaries, use:
 
-    auto dict_list = dict_finder.get_dictionaries();
+```cpp
+auto dict_list = nuspell::search_default_dirs_for_dicts();
+```
 
 ## Loading dictionary
 
 From the found paths now a dictionary can be loaded with:
 
-    auto dict = nuspell::Dictionary::load_from_path(path);
+```cpp
+auto dict = nuspell::Dictionary();
+try {
+	dict.load_aff_dic(dict_path);
+}
+catch (const nuspell::Dictionary_Loading_Error& e) {
+	cerr << e.what() << '\n';
+	return 1;
+}
+```
 
 Of course, searching, finding and loading dictionaries should be done as little as possible.
 
@@ -51,8 +72,10 @@ Of course, searching, finding and loading dictionaries should be done as little 
 
 The following C++ code will return a boolean of value true the supplied word is spelled correctly:
 
-    auto word = string("word");
-    auto correct = dict.spell(word);
+```cpp
+auto word = string("word");
+auto correct = dict.spell(word);
+```
 
 Spell checking is done on a word by word basis and each time the spell checker is agnostic of the context of the word. When you are checking text, you need to split the text to words and call Nuspell functions word by word. The recommended way to get the words of a text is [Unicode text segmentation](https://www.unicode.org/reports/tr29/) which is already implemented in [ICU](http://userguide.icu-project.org/boundaryanalysis), [QT](https://doc.qt.io/qt-5//qtextboundaryfinder.html) and [Boost::Locale](https://www.boost.org/doc/libs/1_72_0/libs/locale/doc/html/boundary_analysys.html) (internally uses ICU). 
 
@@ -60,8 +83,10 @@ Spell checking is done on a word by word basis and each time the spell checker i
 
 To get a list of suggestions for a word, use the following:
 
-    auto suggestions = vector<string>();
-    dict.suggest(word, suggestions);
+```cpp
+auto suggestions = vector<string>();
+dict.suggest(word, suggestions);
+```
 
 ## Examples
 
@@ -76,11 +101,21 @@ using namespace std;
 
 int main()
 {
-	auto dict_finder = nuspell::Finder::search_all_dirs_for_dicts();
-	auto path = dict_finder.get_dictionary_path("en_US");
+	auto dirs = vector<filesystem::path>();
+	nuspell::append_default_dir_paths(dirs);
+	auto dict_path = nuspell::search_dirs_for_one_dict(dirs, "en_US");
+	if (empty(dict_path))
+		return 1; // Return error because we can not find the requested
+		          // dictionary.
 
-	auto dict = nuspell::Dictionary::load_from_path(path);
-
+	auto dict = nuspell::Dictionary();
+	try {
+		dict.load_aff_dic(dict_path);
+	}
+	catch (const nuspell::Dictionary_Loading_Error& e) {
+		cerr << e.what() << '\n';
+		return 1;
+	}
 	auto word = string();
 	auto sugs = vector<string>();
 	while (cin >> word) {
@@ -101,7 +136,7 @@ int main()
 }
 ``` 
 
-Example of using Unicode segmentation can be found in the file `src/nuspell/main.cxx` in the function `segment_loop()`.
+Example of using Unicode segmentation can be found in the file `src/tools/main.cxx`.
 
 # 4. Attribution
 
