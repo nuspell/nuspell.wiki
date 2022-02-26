@@ -154,8 +154,7 @@ Install the [package](https://github.com/msys2/MINGW-packages/blob/master/mingw-
 Install the formula from our [tap](https://github.com/nuspell/homebrew-nuspell) with:
 
     brew tap nuspell/nuspell
-    brew update
-    brew reinstall -v -s nuspell && brew test -v nuspell
+    brew install nuspell
 
 <!-- See https://github.com/Homebrew/homebrew-core/pull/50685#issuecomment-591614333
 about including into official Homebrew. -->
