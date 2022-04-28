@@ -1,11 +1,7 @@
-Please read the page called [[Documentation]] first.
-
-# 1 Format
-
 A dictionary or .dic file is a word list. The first line contains a number of words. Then, each line contains a single word with optional meta-data about the word.
 
 
-# 1.1 EBNF syntax
+## EBNF syntax
 
 Below is an attempt to describe its syntax formally in EBNF.
 
@@ -47,17 +43,16 @@ The number at the top does not have to be exact to the number of words, it can b
 The encoding of the `.dic` should the same as the `.aff` and as noted in the command `SET <encoding>` in the aff. If it is UTF-8, it may contain byte order mark.
 
 Note: do **not** use a slash character `/` at the end of a word when that
-word does not have any flags. This interferes with the parsing of the flags
-and results in an error.
+word does not have any flags. This will emit a warning and it should be fixed.
 
 Note: do **not** use a slash character `/` in morphological fields as `po:noun / verb` will interfere with the parsing of the flags and result in an error. Also, do **not** combine in other ways such as `po:noun + verb`.
 
-# 1.2 Examples
+## Examples
 
 The word list file may be as simple as this:
 
 ```
-3
+4
 hello
 friend
 Git
@@ -67,18 +62,16 @@ NAME
 or more complex:
 
 ```
-# A line with only comment
-5
+5          # Comment are allowed only at the end of the FIRST line after the useful data (the number).
 one
 two	po:number
-three # comment at end of a line
+three      # Comment at end of a line. Currently are ignored and can stay there, but avoid if possible.
 four/T
 friend/ABt po:noun
-    # A line with whitespace and comment
 ```
 
 
-# 2 Capitalization
+## Capitalization
 
 Each word can be categorized in 5 disjunct categories:
 
@@ -95,7 +88,7 @@ Each word can be categorized in 5 disjunct categories:
 
 To achieve 1 and 2, when we receive word in uppercase or title case, we can easily lower its casing and check for those variants. To achieve 3 and 4, we can not to that. For example, if we receive IPHONE, we may reduce it to IPhone, ipHOne, or maybe IpHone. Therefore, when we read the file and store it in memory, in memory we need to add second word knows as "hidden capitalized homonym".
 
-The hidden homonym shares the same flags as the mixed case word and is stored in title case. The hidden homonym has one additional flag whose value is hard-coded. We can avoid adding this flag if we keep the hidden homonyms in separate table.
+The hidden homonym shares the same flags as the mixed case word and is stored in title case. The hidden homonym has one additional flag whose value is hard-coded.
 
 Example (assume that the flag Z is the flag for hidden homonyms):
 
@@ -109,26 +102,13 @@ GitHub/zxc
 Github/zxcZ
 ```
 
-If a mixed case word is present and its title case variant is present in the file with different flags, the second word should override the hidden homonym.
+## Issues
 
-Example:
-
-```
-GitHub/zxc
-Github/abc
----->
-will generete the same, the hidden homonym Github/zxcZ should not be added.
-```
-
-
-# 3 Issues
-
-
-## 3.1 Empty lines
+### Empty lines
 
 Finding dictionary files with empty lines:
 
-    cd ../misc-hunspell/1-support/packages
+    cd /usr/share/hunspell
     find . -type f -name '*dic' -exec grep -Hc '^$' {} \;|grep -v ':0$'
     ./gl/1%3a5.2.5-1/usr/share/hunspell/gl_ES.dic:1
     ./ne/1%3a5.2.5-1/usr/share/hunspell/ne_NP.dic:1
@@ -138,12 +118,11 @@ Finding dictionary files with empty lines:
 
 Maintainers of these files should be notified to remove these unneeded empty lines. This will increase the quality of their process for creating dictionary files.
 
-
-## 3.2 Comments
+### Comments
 
 Finding dictionary files with comments:
 
-    cd ../misc-hunspell/1-support/packages
+    cd /usr/share/hunspell
     find . -type f -name '*dic' -exec grep -Hc '#' {} \;|grep -v ':0$'
     ./gl/1%3a5.2.5-1/usr/share/hunspell/gl_ES.dic:30
     ./da/1%3a5.2.5-1/usr/share/hunspell/da_DK.dic:1
@@ -155,10 +134,9 @@ Finding dictionary files with comments:
     ./hu/1%3a5.2.5-1/usr/share/hunspell/hu_HU.dic:1
     ./de-ch-frami/1%3a5.2.5-1/usr/share/hunspell/de_CH_frami.dic:15
 
-Full comment lines should be avoided. Comments at the very end of lines with pound sign (#) are OK.
+Full comment lines Are forbidden. Comments at the very end of lines with pound sign (#) are OK.
 
-
-## 3.3 Correct word count
+### Correct word count
 
 A script for inserting a line with word count into a dictionary file is:
 
@@ -167,7 +145,7 @@ A script for inserting a line with word count into a dictionary file is:
     cat dictionary-without-word-count >> dictionary.dic
     head dictionary.dic
 
-## 3.4 Don't use tab as morpholgical field separator
+### Don't use tab as morpholgical field separator
 
     find -name *.dic | xargs readlink -f | uniq | xargs grep -Pl '^([^/\t]|\\/)+ +[a-z]{2}:' --color=auto
     
@@ -175,9 +153,7 @@ A script for inserting a line with word count into a dictionary file is:
     ./gl-es/13.10-1/usr/share/hunspell/gl_ES.dic
     ./br/0.12-2/usr/share/hunspell/br_FR.dic
 
-
-
-## 3.5 Invalid UTF-8
+### Invalid UTF-8
 
     find . \( -name  *.dic -o -name *.aff \) -type f | xargs file -i | fgrep $'unknown\nbinary'
     
