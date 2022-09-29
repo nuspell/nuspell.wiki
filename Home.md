@@ -1,6 +1,7 @@
 # Using Nuspell
 
 * [[Using the software library]]
+* [[Nuspell packaged binaries]]
 
 # Developing Nuspell
 
