@@ -88,7 +88,7 @@ A list of dictionaries – language support for Hunspell – and contact informa
 | ru\_RU          |                                                      |                                       |
 | se              |                                                      |                                       |
 | si\_LK          |                                                      |                                       |
-| sk\_SK          |                                                      |                                       |
+| sk\_SK          | https://sk-spell.sk.cx/                              |                                       |
 | sl\_SI          |                                                      |                                       |
 | sr\_Latn\_RS    |                                                      |                                       |
 | sr\_RS          |                                                      |                                       |
