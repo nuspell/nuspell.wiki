@@ -1,5 +1,6 @@
 # Using Nuspell
 
+* [Using the command-line tool](/nuspell/nuspell/blob/master/docs/nuspell.1.md)
 * [[Using the software library]]
 * [[Nuspell packaged binaries]]
 
