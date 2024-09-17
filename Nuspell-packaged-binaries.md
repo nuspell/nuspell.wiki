@@ -8,7 +8,7 @@ Nuspell can be installed easily from a software package. This page provides an o
 
 ### Vcpkg
 
-Install the [package](https://github.com/microsoft/vcpkg/tree/master/ports/nuspell) with:
+Install the [package](https://vcpkg.io/en/package/nuspell) with:
 
     ./vcpkg install nuspell
 
@@ -27,13 +27,13 @@ See also [package search](https://pkgs.org/search/?q=nuspell) for Linux and Unix
 
 ### Ubuntu
 
-On Ubuntu 21.04+ install simply with:
+Install the [package](https://packages.ubuntu.com/source/noble/nuspell) with:
 
      apt install nuspell libnuspell-dev
 
 ### Debian
 
-Install the [package](https://packages.debian.org/source/bullseye/nuspell) with:
+Install the [package](https://packages.debian.org/source/bookworm/nuspell) with:
 
     apt install nuspell libnuspell-dev
 
@@ -93,17 +93,9 @@ Install the [package](https://discover.manjaro.org/packages/nuspell) from the te
 
     pacman -Si nuspell
 
-### AppImage
-
-<!--Update instructions and URL once available in AppImageHub.-->
-
-Download the AppImage from our [release page](https://github.com/nuspell/nuspell/releases).
-
 ### Flatpak
 
-<!--Once CLI is supported at https://flathub.org/apps/details/org.nuspell.Nuspell, use that URL below.-->
-
-Install the [package](https://github.com/flathub/org.nuspell.Nuspell) with:
+Install the [package](https://flathub.org/apps/org.nuspell.Nuspell) with:
 
     flatpak install nuspell
 
@@ -141,7 +133,7 @@ especially for MSVC.
 Using MSYS2 is the recommended way to get the CLI tool. The package for Nuspell
 in MSYS2 also provides the library ready to be used by the GCC in MSYS2.
 
-Install the [package](https://github.com/msys2/MINGW-packages/blob/master/mingw-w64-nuspell/PKGBUILD) with:
+Install the [package](https://packages.msys2.org/base/mingw-w64-nuspell) with:
 
     pacman -S mingw-w64-x86_64-nuspell
 
@@ -151,13 +143,9 @@ Install the [package](https://github.com/msys2/MINGW-packages/blob/master/mingw-
 
 ### Homebrew
 
-Install the formula from our [tap](https://github.com/nuspell/homebrew-nuspell) with:
+Install the [formula](https://formulae.brew.sh/formula/nuspell) with:
 
-    brew tap nuspell/nuspell
     brew install nuspell
-
-<!-- See https://github.com/Homebrew/homebrew-core/pull/50685#issuecomment-591614333
-about including into official Homebrew. -->
 
 ### MacPorts
 
